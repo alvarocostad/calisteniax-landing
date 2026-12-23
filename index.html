@@ -6,7 +6,7 @@
 <title>CalisteniaX · Fuerza a largo plazo</title>
 <meta name="description" content="Coaching online de calistenia 1 a 1: calibración física, 90 días en 3 bloques y seguimiento personal. Empezá con el diagnóstico 1 a 1 gratis.">
 <link rel="icon" href="favicon.ico" sizes="any">
-<link rel="icon" type="image/png" href="img/icono-512.png">
+<link rel="icon" type="image/svg+xml" href="img/favicon.svg">
 <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
 <meta name="theme-color" content="#07080d">
 <link rel="canonical" href="https://alvarocx.online/">
@@ -15,6 +15,7 @@
 <meta property="og:image" content="https://alvarocx.online/img/alvaro.jpg">
 <meta property="og:url" content="https://alvarocx.online/">
 <link rel="preload" href="fonts/CreatoDisplay-Black.otf" as="font" type="font/otf" crossorigin>
+<script>document.documentElement.classList.add("js")</script>
 <style>
 @font-face{font-family:Creato;src:url(fonts/CreatoDisplay-Regular.otf);font-weight:400;font-display:swap}
 @font-face{font-family:Creato;src:url(fonts/CreatoDisplay-Medium.otf);font-weight:500;font-display:swap}
@@ -49,7 +50,8 @@ a:focus-visible,summary:focus-visible{outline:3px solid var(--cel);outline-offse
 .top{position:sticky;top:0;z-index:20;background:rgba(7,8,13,.85);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
 .top .wrap{display:flex;align-items:center;gap:32px;min-height:66px}
 .brand{display:inline-flex;align-items:center;gap:10px;text-decoration:none;font-weight:900;font-size:19px}
-.brand img{height:22px;width:auto}
+.brand img{height:22px;width:auto;flex:none;display:block}
+.brand span{line-height:1;display:block;padding-top:2px}
 .top nav{display:flex;gap:28px;margin-left:auto;font-size:15px;font-weight:500}
 .top nav a{text-decoration:none;color:var(--soft)}.top nav a:hover{color:#fff}
 .top .btn{min-height:42px;padding:0 20px;font-size:15px;white-space:nowrap}
@@ -59,7 +61,7 @@ a:focus-visible,summary:focus-visible{outline:3px solid var(--cel);outline-offse
 .hero{padding:0;border:0;position:relative;overflow:hidden}
 .hero .wrap{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(24px,4vw,56px);align-items:center;min-height:min(88vh,820px);padding-top:clamp(40px,6vw,72px);padding-bottom:clamp(40px,6vw,72px)}
 .hero h1{font-size:clamp(58px,9.2vw,132px);text-transform:uppercase;letter-spacing:-.035em;line-height:.88}
-.hero h1 em{font-style:normal;color:var(--cel)}
+.hero h1 em{font-style:normal;color:#fff;background:#00095c;padding:0 .1em .02em;margin-left:-.04em;border-radius:.06em;box-shadow:0 0 0 1px rgba(141,180,255,.18),0 18px 60px -12px rgba(0,9,92,.9);display:inline-block}
 .hero .bajada{font-size:clamp(19px,1.8vw,22px);line-height:1.45;color:#c7cad6;max-width:25em;margin:30px 0 36px}
 .hero .cta{display:flex;flex-wrap:wrap;gap:12px}
 .hero .photo{position:relative;aspect-ratio:4/5;border-radius:20px;overflow:hidden;background:#111}
@@ -228,6 +230,62 @@ details p{padding:0 0 22px;color:var(--soft);max-width:38em}
 .story blockquote{margin-top:36px;font-size:clamp(22px,2.4vw,30px);font-weight:700;line-height:1.25}
 @media(max-width:860px){.story{grid-template-columns:minmax(0,1fr)}.story .photo{position:static;max-width:420px}}
 
+
+/* ===== animaciones ===== */
+@keyframes up{from{opacity:0;transform:translateY(40px)}to{opacity:1;transform:none}}
+@keyframes zoomin{from{opacity:0;transform:scale(1.08)}to{opacity:1;transform:none}}
+@keyframes glow{0%,100%{box-shadow:0 0 0 1px rgba(141,180,255,.18),0 18px 60px -12px rgba(0,9,92,.9)}50%{box-shadow:0 0 0 1px rgba(141,180,255,.4),0 18px 80px -8px rgba(59,99,255,.55)}}
+@keyframes marq{to{transform:translateX(-50%)}}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(37,211,102,.55)}70%{box-shadow:0 0 0 16px rgba(37,211,102,0)}100%{box-shadow:0 0 0 0 rgba(37,211,102,0)}}
+.js .hero .tag,.js .hero h1 .ln,.js .hero .bajada,.js .hero .cta,.js .hero .micro{opacity:0;animation:up .9s cubic-bezier(.2,.7,.2,1) forwards}
+.hero h1 .ln{display:block}
+.js .hero h1 .ln:nth-child(1){animation-delay:.08s}.js .hero h1 .ln:nth-child(2){animation-delay:.2s}.js .hero h1 .ln:nth-child(3){animation-delay:.32s}
+.js .hero .tag{animation-delay:0s}.js .hero .bajada{animation-delay:.45s}.js .hero .cta{animation-delay:.58s}.js .hero .micro{animation-delay:.7s}
+.js .hero .photo{opacity:0;animation:zoomin 1.3s cubic-bezier(.2,.7,.2,1) .15s forwards}
+.hero h1 em{animation:glow 4s ease-in-out 1.2s infinite}
+.hero .photo img{transition:transform .2s linear;will-change:transform}
+.js .rv{opacity:0;transform:translateY(34px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1);transition-delay:calc(var(--i,0)*90ms)}
+.js .rv.in{opacity:1;transform:none}
+.pil li,.blk,.steps li,.fit>div,.offer,.cols li{transition:transform .35s cubic-bezier(.2,.7,.2,1),border-color .35s,box-shadow .35s}
+.pil li:hover,.blk:hover,.steps li:hover{transform:translateY(-6px);border-color:#3a4570;box-shadow:0 24px 60px -30px rgba(59,99,255,.6)}
+.btn{position:relative;overflow:hidden}
+.btn::after{content:"";position:absolute;top:0;bottom:0;left:-60%;width:40%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.45),transparent);transform:skewX(-20deg);transition:left .6s}
+.btn:hover::after{left:120%}
+.tl2{position:relative;border-left-color:transparent}
+.tl2::after{content:"";position:absolute;left:-2px;top:0;width:2px;height:100%;background:linear-gradient(var(--cel),#3b63ff);transform-origin:top;transform:scaleY(var(--prog,0));transition:transform .15s linear}
+.tl2::before{content:"";position:absolute;left:-2px;top:0;width:2px;height:100%;background:var(--line)}
+/* cinta */
+.marq{overflow:hidden;border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:#00095c;padding:22px 0}
+.marq .tr{display:flex;width:max-content;animation:marq 38s linear infinite}
+.marq span{font-weight:900;text-transform:uppercase;font-size:clamp(22px,3vw,38px);letter-spacing:-.01em;white-space:nowrap;padding-right:48px;color:#fff}
+.marq span i{font-style:normal;color:var(--cel);padding-left:48px}
+/* pasos con línea */
+.steps{position:relative}
+.steps li{position:relative;padding-top:34px}
+.steps li::before{width:64px;height:64px;border-radius:50%;display:grid;place-items:center;font-size:24px;background:#00095c;color:#fff;border:1px solid #2e3a7a;margin-bottom:24px}
+.steps .opts a{display:flex;align-items:center;gap:10px;padding:12px 14px;border-radius:12px;border:1px solid var(--line);color:#fff;text-decoration:none;font-weight:700;transition:border-color .25s,background .25s}
+.steps .opts a:hover{border-color:var(--cel);background:rgba(141,180,255,.06)}
+.steps .opts svg{flex:none}
+@media(min-width:861px){.steps::before{content:"";position:absolute;left:60px;right:60px;top:66px;height:2px;background:linear-gradient(90deg,#00095c,#3b63ff,#00095c);opacity:.7}}
+/* para quién, más premium */
+.fit .si{background:linear-gradient(160deg,#0f1530,#0a0c16 60%);border-color:#2e3550}
+.fit .no{border-style:dashed}
+.fit h3{display:flex;align-items:center;gap:12px}
+.fit h3 i{font-style:normal;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;font-size:18px;background:#00095c;color:#fff}
+.fit .no h3 i{background:transparent;border:1px solid var(--line);color:var(--soft)}
+/* comunidad en tarjeta */
+.comm{border-radius:28px;border:1px solid #2e3550;background:radial-gradient(120% 140% at 100% 0%,rgba(59,99,255,.18),transparent 55%),var(--card);padding:clamp(28px,5vw,64px)}
+.comm li b{display:flex;align-items:center;gap:10px}
+.comm li b::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--cel);box-shadow:0 0 12px var(--cel)}
+/* whatsapp */
+.btn.wa{background:#25d366;border-color:#25d366;color:#062b14}
+.wa-float{position:fixed;right:20px;bottom:20px;z-index:30;width:60px;height:60px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 12px 30px -8px rgba(0,0,0,.6);animation:pulse 2.4s infinite;transition:transform .2s}
+.wa-float:hover{transform:scale(1.08)}
+.wa-float span{position:absolute;right:72px;white-space:nowrap;background:#fff;color:#07080d;font-weight:700;font-size:14px;padding:8px 12px;border-radius:10px;opacity:0;transform:translateX(8px);transition:.25s;pointer-events:none}
+.wa-float:hover span{opacity:1;transform:none}
+.end .cta{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.js .rv,.js .hero *{opacity:1!important;transform:none!important}}
+
 /* cierre */
 .end{text-align:center;background:var(--azul);border:0}
 .end h2{font-size:clamp(46px,7.6vw,104px);letter-spacing:-.03em;line-height:.9}
@@ -265,7 +323,7 @@ footer a{text-decoration:none}footer a:hover{color:#fff}
   <div class="wrap">
     <div>
       <span class="tag">Coaching online de calistenia</span>
-      <h1>Fuerza a largo <em>plazo.</em></h1>
+      <h1><span class="ln">Fuerza</span><span class="ln">a largo</span><span class="ln"><em>plazo.</em></span></h1>
       <p class="bajada">Coaching online de calistenia 1 a 1. Un plan de 90 días construido desde las bases, hecho para tu cuerpo y tu semana, y yo revisando cada paso con vos.</p>
       <div class="cta">
         <a class="btn cel quiz" href="#">Aplicar al coaching 1 a 1 →</a>
@@ -397,6 +455,8 @@ footer a{text-decoration:none}footer a:hover{color:#fff}
   </div>
 </section>
 
+<div class="marq" aria-hidden="true"><div class="tr"><span>Técnica antes que acrobacia<i>✕</i></span><span>Progresión antes que ego<i>✕</i></span><span>Fuerza a largo plazo<i>✕</i></span><span>Técnica antes que acrobacia<i>✕</i></span><span>Progresión antes que ego<i>✕</i></span><span>Fuerza a largo plazo<i>✕</i></span><span>Técnica antes que acrobacia<i>✕</i></span><span>Progresión antes que ego<i>✕</i></span><span>Fuerza a largo plazo<i>✕</i></span><span>Técnica antes que acrobacia<i>✕</i></span><span>Progresión antes que ego<i>✕</i></span><span>Fuerza a largo plazo<i>✕</i></span></div></div>
+
 <section class="alt" id="aplicar" aria-labelledby="t-pasos">
   <div class="wrap">
     <div class="head">
@@ -406,11 +466,11 @@ footer a{text-decoration:none}footer a:hover{color:#fff}
     </div>
     <ol class="steps">
       <li><h3>Hacés el diagnóstico 1 a 1</h3><p>2 minutos desde el celular. Al terminar ves qué te está frenando y cuál es tu primer paso. Es gratis.</p></li>
-      <li><h3>Hablamos</h3><p>Leo tus respuestas y, si encaja, elegís cómo seguir:</p><div class="opts"><span>Agendás una llamada conmigo</span><span>O te escribo por WhatsApp</span></div><p>Si no es para vos, te lo digo y te paso otra opción.</p></li>
+      <li><h3>Hablamos</h3><p>Leo tus respuestas y, si encaja, elegís cómo seguir:</p><div class="opts"><a href="https://calendly.com/costaalvaromanuel/calisteniax">📅 Agendás una llamada conmigo</a><a class="wa-link" href="#"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 12 12 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.7-1.2s.2-1.1.1-1.2-.2-.1-.5-.3Z"/></svg> O me escribís por WhatsApp</a></div><p>Si no es para vos, te lo digo y te paso otra opción.</p></li>
       <li><h3>Arrancás</h3><p>Grabás los 9 tests de la calibración, te explico tu plan en la llamada de inicio y empezás tu primer bloque.</p></li>
     </ol>
     <div class="apply">
-      <p>Empieza por el diagnóstico 1 a 1.<span>2 minutos, gratis y sin compromiso.</span></p>
+      <p>Empezá por el diagnóstico 1 a 1.<span>2 minutos, gratis y sin compromiso.</span></p>
       <a class="btn cel quiz" href="#">Hacer el diagnóstico →</a>
     </div>
   </div>
@@ -423,14 +483,14 @@ footer a{text-decoration:none}footer a:hover{color:#fff}
       <h2 id="t-fit">No es para todos.</h2>
     </div>
     <div class="fit">
-      <div class="si"><h3>Es para vos si…</h3><ul>
+      <div class="si"><h3><i>✓</i>Es para vos si…</h3><ul>
         <li>Trabajás muchas horas o tenés muchas responsabilidades.</li>
         <li>Ya entrenaste antes, pero nunca lo pudiste sostener.</li>
         <li>Querés fuerza que te dure años.</li>
         <li>Podés darle entre 3 y 4 horas por semana.</li>
         <li>Querés que alguien revise lo que hacés.</li>
       </ul></div>
-      <div class="no"><h3>No es para vos si…</h3><ul>
+      <div class="no"><h3><i>×</i>No es para vos si…</h3><ul>
         <li>Buscás solo figuras sin construir la base.</li>
         <li>No podés dedicarle 3 o 4 horas por semana.</li>
         <li>No querés que nadie te haga seguimiento.</li>
@@ -467,7 +527,7 @@ footer a{text-decoration:none}footer a:hover{color:#fff}
     <div>
       <span class="tag">Preguntas</span>
       <h2 id="t-faq">Antes de empezar.</h2>
-      <p class="soft" style="margin-top:20px">¿Otra duda? Escribime por <a href="https://www.instagram.com/alvarocosta.fit/">Instagram</a> y te respondo yo.</p>
+      <p class="soft" style="margin-top:20px">¿Otra duda? Escribime por <a class="wa-link" href="#">WhatsApp</a> o por <a href="https://www.instagram.com/alvarocosta.fit/">Instagram</a> y te respondo yo.</p>
     </div>
     <div id="faqs"></div>
   </div>
@@ -476,15 +536,17 @@ footer a{text-decoration:none}footer a:hover{color:#fff}
 <section class="end" aria-labelledby="t-fin">
   <div class="wrap">
     <h2 id="t-fin">Fuerza a largo plazo.</h2>
-    <p>Empieza por saber dónde estás. En 2 minutos ves qué te frena y cuál es tu primer paso.</p>
+    <p>Empezá por saber dónde estás. En 2 minutos ves qué te frena y cuál es tu primer paso.</p>
     <div class="cta">
       <a class="btn cel quiz" href="#">Hacer el diagnóstico 1 a 1 →</a>
+      <a class="btn wa wa-link" href="#"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 12 12 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.7-1.2s.2-1.1.1-1.2-.2-.1-.5-.3Z"/></svg> Escribime por WhatsApp</a>
     </div>
     <p class="micro">¿Ya hablamos? <a href="https://calendly.com/costaalvaromanuel/calisteniax">Agendá tu llamada</a></p>
   </div>
 </section>
 
 </main>
+<a class="wa-float wa-link" href="#" aria-label="Escribime por WhatsApp"><span>Escribime por WhatsApp</span><svg width="30" height="30" viewBox="0 0 24 24" aria-hidden="true"><path fill="#fff" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm4.5 12.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 12 12 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.7-1.2s.2-1.1.1-1.2-.2-.1-.5-.3Z"/></svg></a>
 
 <footer>
   <div class="wrap">
@@ -494,7 +556,7 @@ footer a{text-decoration:none}footer a:hover{color:#fff}
       <a href="#">Política de privacidad</a>
       <a href="#">Términos</a>
     </nav>
-    <span>© 2026 CalisteniaX</span>
+    <span>© 2027 CalisteniaX</span>
   </div>
 </footer>
 
@@ -504,13 +566,44 @@ footer a{text-decoration:none}footer a:hover{color:#fff}
   const ESPERA = 'https://tally.so/r/Dqe0yl'; // lista de espera de la comunidad (Tally)
   document.querySelectorAll('a.quiz').forEach(a => { a.href = QUIZ; });
   document.querySelectorAll('a.espera').forEach(a => { a.href = ESPERA; });
+  const WA = 'https://wa.me/message/FP63SZPFXCGZG1'; // WhatsApp directo de Álvaro (link de WhatsApp Business)
+  document.querySelectorAll('a.wa-link').forEach(a => { a.href = WA; a.target = '_blank'; a.rel = 'noopener'; });
+
+  // aparición al hacer scroll
+  const sel = '.head,.prin li,.pil li,.blk,.ends>div,.offer,.cols li,.story .photo,.tl2 li,.story blockquote,.steps li,.apply,.fit>div,.comm>div,.comm li,.faq details,.end h2,.end p,.end .cta,.strip li';
+  document.querySelectorAll(sel).forEach(el => {
+    el.classList.add('rv');
+    const sib = [...el.parentElement.children].filter(x => x.matches(sel));
+    el.style.setProperty('--i', Math.min(sib.indexOf(el), 6));
+  });
+  const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), {rootMargin: '0px 0px -8% 0px'});
+  document.querySelectorAll('.rv').forEach(el => io.observe(el));
+
+  // números que cuentan
+  const fmt = n => n.toLocaleString('es-AR');
+  const cio = new IntersectionObserver(es => es.forEach(e => {
+    if (!e.isIntersecting) return; cio.unobserve(e.target);
+    const b = e.target, m = b.textContent.match(/^\+?([\d.]+)(.*)$/); if (!m) return;
+    const end = parseInt(m[1].replace(/\./g, '')), rest = m[2], t0 = performance.now(), d = 1400;
+    const step = t => { const k = Math.min((t - t0) / d, 1), v = Math.round(end * (1 - Math.pow(1 - k, 3))); b.textContent = '+' + fmt(v) + rest; if (k < 1) requestAnimationFrame(step); };
+    requestAnimationFrame(step);
+  }), {threshold: .6});
+  document.querySelectorAll('.strip b').forEach(b => { if (/^\+/.test(b.textContent)) cio.observe(b); });
+
+  // línea de la historia y foto de portada
+  const tl = document.querySelector('.tl2'), ph = document.querySelector('.hero .photo img');
+  const onScroll = () => {
+    if (tl) { const r = tl.getBoundingClientRect(), vh = innerHeight; tl.style.setProperty('--prog', Math.max(0, Math.min(1, (vh * .75 - r.top) / r.height))); }
+    if (ph && scrollY < 900) ph.style.transform = `scale(1.06) translateY(${scrollY * .05}px)`;
+  };
+  if (!matchMedia('(prefers-reduced-motion: reduce)').matches) { addEventListener('scroll', onScroll, {passive: true}); onScroll(); }
 
   const faqs = [
     ['¿Qué es el diagnóstico 1 a 1?', 'Un test de 2 minutos sobre tu entrenamiento, tu descanso, tu comida y tu tiempo. Al terminar ves qué te está frenando y cuál es tu primer paso. Es gratis y no te compromete a nada.'],
     ['No hago ni una dominada. ¿Llego?', 'Sí. Arrancás con variantes más fáciles y progresiones hasta llegar.'],
     ['¿Necesito gimnasio o equipo?', 'No. Alcanza con una barra, una plaza o tu casa. El plan se arma con lo que tengas.'],
     ['¿Cuánto tiempo le tengo que dedicar?', 'Entre 3 y 4 horas por semana. En semanas pesadas usás una versión corta del plan, de 25 a 35 minutos, o una mínima de 10 a 20.'],
-    ['¿Tengo que contar calorías?', 'No. Armás cada plato con tu mano: una palma de proteína, un puño de carbohidratos, un pulgar de grasa y medio plato de verduras.'],
+    ['¿Tengo que contar calorías?', 'No hace falta. Armás cada plato con tu mano: una palma de proteína, un puño de carbohidratos, un pulgar de grasa y medio plato de verduras. Si más adelante querés más precisión, lo vemos juntos.'],
     ['¿Tengo que grabar videos?', 'Sí: los 9 tests de la calibración y los ejercicios que revisamos cada 2 semanas. Con el celular alcanza.'],
     ['¿Qué diferencia hay entre el coaching y la comunidad?', 'En el coaching 1 a 1 te armo el plan a partir de tus tests y lo reviso con vos. En la comunidad aprendés a decidir tu propio entrenamiento con un programa base, clases y un grupo.'],
     ['¿Y después de los 90 días?', 'Desde la llamada de inicio armamos tu mapa de 6 a 12 meses. Seguir es la siguiente etapa, no empezar de nuevo. El objetivo final es que aprendas a entrenarte solo.'],
