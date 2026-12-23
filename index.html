@@ -337,6 +337,33 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:60;opa
 .rg .pill{display:inline-flex;gap:8px;align-items:center;font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#062b14;background:#25d366;border-radius:999px;padding:6px 12px;margin-bottom:20px}
 @media(max-width:860px){.rg{grid-template-columns:minmax(0,1fr)}}
 
+
+/* comunidad estilo ecosistema */
+.comm2{border-radius:28px;border:1px solid #2e3550;background:radial-gradient(110% 120% at 100% 0%,rgba(59,99,255,.20),transparent 55%),var(--card);padding:clamp(28px,5vw,64px)}
+.c-head{max-width:46em}
+.live{display:inline-flex;align-items:center;gap:10px;font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--cel)}
+.live i{width:8px;height:8px;border-radius:50%;background:#25d366;box-shadow:0 0 0 0 rgba(37,211,102,.6);animation:pulse 2s infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 10px rgba(37,211,102,0)}100%{box-shadow:0 0 0 0 rgba(37,211,102,0)}}
+.c-name{font-weight:900;font-size:clamp(20px,2.4vw,26px);color:#fff;margin-top:14px}
+.c-lead{font-size:18px;margin:14px 0 0}
+.c-sub{margin:44px 0 16px;font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--soft)}
+.path{counter-reset:p;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;position:relative}
+.path li{counter-increment:p;position:relative;padding:22px 20px;border-radius:18px;background:rgba(5,7,42,.7);border:1px solid #232a58;transition:transform .3s,border-color .3s}
+.path li:hover{transform:translateY(-4px);border-color:var(--cel)}
+.path li::before{content:"0" counter(p);display:block;font-weight:900;font-size:28px;color:var(--cel);margin-bottom:10px}
+.path li b{display:block;font-size:18px;margin-bottom:6px}
+.path li span{color:var(--soft);font-size:15px}
+.c-inc{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:28px;padding-top:28px;border-top:1px solid var(--line)}
+.c-inc b{display:flex;align-items:center;gap:10px;font-size:16px}
+.c-inc b::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--cel);box-shadow:0 0 12px var(--cel)}
+.c-inc span{display:block;color:var(--soft);font-size:15px;margin-top:4px}
+.c-wait{margin-top:36px;display:flex;flex-wrap:wrap;gap:20px 40px;align-items:center;justify-content:space-between;padding:26px 28px;border-radius:20px;background:linear-gradient(120deg,#00095c,#0b1a7a);border:1px solid rgba(141,180,255,.35)}
+.c-wait b{display:block;font-size:22px;font-weight:900}
+.c-wait span{color:#d4d6df;font-size:16px}
+.c-wait .micro{margin-top:10px}
+@media(max-width:960px){.path,.c-inc{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.path,.c-inc{grid-template-columns:minmax(0,1fr)}.c-wait{padding:22px}.c-cta,.c-cta .btn{width:100%}.c-cta .btn{justify-content:center}}
+
 /* cierre */
 .end{text-align:center;background:var(--azul);border:0}
 .end h2{font-size:clamp(46px,7.6vw,104px);letter-spacing:-.03em;line-height:.9}
@@ -573,20 +600,36 @@ footer a{text-decoration:none}footer a:hover{color:#fff}
 
 <section class="alt" id="comunidad" aria-labelledby="t-com">
   <div class="wrap">
-    <div class="comm">
-      <div>
-        <span class="tag">Comunidad · Lista de espera</span>
+    <div class="comm2">
+      <div class="c-head">
+        <span class="live"><i></i>Lista de espera abierta</span>
         <h2 id="t-com">¿Preferís entrenar por tu cuenta?</h2>
-        <p class="soft" style="font-size:19px;margin:20px 0 30px">La comunidad usa el mismo método, pero vos aprendés a decidir tu entrenamiento con un grupo al lado. Abre por tandas y los de la lista entran primero.</p>
-        <a class="btn espera" href="#">Anotarme en la lista de espera →</a>
-        <p class="micro">1 minuto. Te aviso cuando abra la próxima tanda.</p>
+        <p class="c-name">Comunidad CalisteniaX</p>
+        <p class="soft c-lead">Estoy creando lo que me hubiese encantado tener cuando empecé: un ecosistema que te guíe, te evite el estancamiento y que sea personal y cercano. Recibís un programa base y, con mi guía y un grupo en el mismo camino, aprendés a decidir tu propio entrenamiento.</p>
       </div>
-      <ul>
-        <li><b>Programa base</b><span>Para arrancar con orden, sin adivinar qué hacer cada día.</span></li>
-        <li><b>Clases</b><span>Para entender cómo progresar y qué comer.</span></li>
-        <li><b>Hábitos</b><span>Pensados para tu semana real.</span></li>
-        <li><b>Grupo privado</b><span>Gente en el mismo camino que vos.</span></li>
-      </ul>
+      <p class="c-sub">El camino que vas a recorrer</p>
+      <ol class="path">
+        <li><b>Dominar los básicos</b><span>Flexiones, remos, sentadillas y plancha bien hechos, con la técnica que sostiene todo lo demás.</span></li>
+        <li><b>Tu primera dominada</b><span>De colgarte de la barra a subir limpio, paso a paso y sin saltarte escalones.</span></li>
+        <li><b>Pasar a habilidades</b><span>Cuándo estás listo para lo difícil y cómo progresar sin lesionarte ni estancarte.</span></li>
+        <li><b>Aprender a decidir</b><span>Armar y ajustar tu entrenamiento y tu comida 80/20 según tus metas, por tu cuenta.</span></li>
+      </ol>
+      <div class="c-inc">
+        <div><b>Programa base</b><span>Para arrancar con orden, sin adivinar qué hacer cada día.</span></div>
+        <div><b>Clases</b><span>Para entender cómo progresar y qué comer.</span></div>
+        <div><b>Hábitos</b><span>Pensados para tu semana real.</span></div>
+        <div><b>Grupo privado</b><span>Gente en el mismo camino que vos.</span></div>
+      </div>
+      <div class="c-wait">
+        <div>
+          <b>Próxima comunidad</b>
+          <span>Abre por tandas. Los de la lista entran primero y te aviso antes que a nadie.</span>
+        </div>
+        <div class="c-cta">
+          <a class="btn cel espera" href="#">Unirme a la lista de espera →</a>
+          <p class="micro">1 minuto. Mientras tanto, entrás gratis a la comunidad de WhatsApp.</p>
+        </div>
+      </div>
     </div>
   </div>
 </section>
@@ -666,7 +709,7 @@ footer a{text-decoration:none}footer a:hover{color:#fff}
   document.querySelectorAll('a.wa-link').forEach(a => { a.href = WA; a.target = '_blank'; a.rel = 'noopener'; });
 
   // aparición al hacer scroll
-  const sel = '.head,.prin li,.pil li,.blk,.ends>div,.offer,.cols li,.story .photo,.tl2 li,.story blockquote,.steps li,.apply,.fit>div,.comm>div,.comm li,.cmp .row,.vs .nota,.rg li,.rg>div>*,.faq details,.end h2,.end p,.end .cta,.strip li';
+  const sel = '.head,.prin li,.pil li,.blk,.ends>div,.offer,.cols li,.story .photo,.tl2 li,.story blockquote,.steps li,.apply,.fit>div,.comm>div,.comm li,.path li,.c-inc>div,.c-wait,.c-head,.cmp .row,.vs .nota,.rg li,.rg>div>*,.faq details,.end h2,.end p,.end .cta,.strip li';
   document.querySelectorAll(sel).forEach(el => {
     el.classList.add('rv');
     const sib = [...el.parentElement.children].filter(x => x.matches(sel));
