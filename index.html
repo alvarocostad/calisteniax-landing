@@ -302,6 +302,41 @@ details p{padding:0 0 22px;color:var(--soft);max-width:38em}
 .vs .nota{margin-top:24px;font-size:19px;max-width:40em;color:#d4d6df}
 @media(max-width:760px){.cmp .row{grid-template-columns:minmax(0,1fr)}.cmp .row>*{border-top:0;padding:8px 20px}.cmp .row{border-top:1px solid var(--line);padding:12px 0}.cmp .row:first-child{display:none}.cmp .gy::before{content:"Gimnasio sin plan: ";color:#6f7488;font-size:13px;display:block}.cmp .cx::before{content:"✓ CalisteniaX: ";display:block;font-size:13px}}
 
+
+/* ===== nivel premium ===== */
+.top .free{font-size:14px;font-weight:700;color:var(--cel);text-decoration:none;margin-left:24px;padding:8px 14px;border-radius:999px;border:1px solid rgba(141,180,255,.35);transition:background .25s,border-color .25s;white-space:nowrap}
+.top .free:hover{background:rgba(141,180,255,.1);border-color:var(--cel)}
+@media(max-width:900px){.top .free{margin-left:auto;margin-right:8px;padding:7px 10px;font-size:13px}.top .free+.btn{margin-left:0}}
+@media(max-width:380px){.top .free{font-size:12px;padding:6px 8px}}
+/* fotos con tinte de marca */
+.hero .photo::before,.story .photo::after{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(165deg,rgba(0,9,92,.0) 30%,rgba(0,9,92,.55) 100%),linear-gradient(0deg,rgba(59,99,255,.10),rgba(59,99,255,.10))}
+.hero .photo figcaption{z-index:2}
+.story .photo{position:sticky}
+.hero .photo,.story .photo{box-shadow:0 40px 120px -40px rgba(0,9,92,.9),0 0 0 1px rgba(141,180,255,.12)}
+/* brillo de fondo en la portada */
+.hero::before{content:"";position:absolute;width:900px;height:900px;right:-260px;top:-320px;background:radial-gradient(closest-side,rgba(59,99,255,.22),transparent);pointer-events:none}
+.hero::after{content:"";position:absolute;width:700px;height:700px;left:-300px;bottom:-380px;background:radial-gradient(closest-side,rgba(0,9,92,.6),transparent);pointer-events:none}
+.hero .wrap{position:relative;z-index:1}
+/* grano sutil */
+body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:60;opacity:.05;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>")}
+/* recursos gratis */
+.free-sec{background:radial-gradient(80% 120% at 100% 0%,rgba(59,99,255,.20),transparent 60%),linear-gradient(180deg,#05072a,#07080d)}
+.rg{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center}
+.rg h2 em{font-style:normal;color:var(--cel)}
+.rg .lead{font-size:19px;color:#d4d6df;margin:22px 0 30px;max-width:30em}
+.rg .ctas{display:flex;flex-wrap:wrap;gap:12px}
+.rg ol{counter-reset:r;display:grid;gap:10px}
+.rg li{counter-increment:r;display:grid;grid-template-columns:52px minmax(0,1fr);gap:16px;align-items:center;padding:16px 18px;border-radius:16px;background:rgba(14,18,54,.7);border:1px solid #232a58;transition:transform .3s,border-color .3s}
+.rg li:hover{transform:translateX(6px);border-color:var(--cel)}
+.rg li::before{content:"0" counter(r);font-weight:900;font-size:22px;color:var(--cel)}
+.rg li::before{grid-row:1 / span 2;align-self:center}
+.rg li b,.rg li span{grid-column:2}
+.rg li{row-gap:2px}
+.rg li b{display:block;font-size:17px}
+.rg li span{color:var(--soft);font-size:15px}
+.rg .pill{display:inline-flex;gap:8px;align-items:center;font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#062b14;background:#25d366;border-radius:999px;padding:6px 12px;margin-bottom:20px}
+@media(max-width:860px){.rg{grid-template-columns:minmax(0,1fr)}}
+
 /* cierre */
 .end{text-align:center;background:var(--azul);border:0}
 .end h2{font-size:clamp(46px,7.6vw,104px);letter-spacing:-.03em;line-height:.9}
@@ -329,6 +364,7 @@ footer a{text-decoration:none}footer a:hover{color:#fff}
       <a href="#comunidad">Comunidad</a>
       <a href="#preguntas">Preguntas</a>
     </nav>
+    <a class="free" href="#recursos">Recursos gratis</a>
     <a class="btn quiz" href="#">Aplicar</a>
   </div>
 </header>
@@ -557,6 +593,31 @@ footer a{text-decoration:none}footer a:hover{color:#fff}
 
 
 
+<section class="free-sec" id="recursos" aria-labelledby="t-free">
+  <div class="wrap">
+    <div class="rg">
+      <div>
+        <span class="pill">Gratis</span>
+        <h2 id="t-free">21 días de calistenia <em>sin improvisar.</em></h2>
+        <p class="lead">¿Todavía no es momento para el 1 a 1? Arrancá gratis. Encontrás tu nivel, seguís un plan de 3 sesiones por semana y entrás a mi comunidad de WhatsApp, donde nos mantenemos activos con retos, rutinas y respuestas a tus dudas.</p>
+        <div class="ctas">
+          <a class="btn cel" href="https://tally.so/r/9NdYeY?recurso=landing">Quiero los recursos gratis →</a>
+          <a class="btn ghost" href="recursos/">Ver qué incluye</a>
+        </div>
+        <p class="micro">Dejás tu nombre y tu WhatsApp, y entrás directo a la comunidad, donde está la carpeta.</p>
+      </div>
+      <ol>
+        <li><b>Encontrá tu nivel</b><span>Cinco pruebas para saber desde qué ejercicio arrancar.</span></li>
+        <li><b>Tu plan de 21 días</b><span>Tres sesiones por semana que se arman con tu test.</span></li>
+        <li><b>Tu escalera de flexiones</b><span>De la pared a las declinadas, en seis niveles.</span></li>
+        <li><b>Tu primera dominada</b><span>Siete escalones, de colgarte de la barra a subir limpio.</span></li>
+        <li><b>Bajar grasa con el 80/20</b><span>El plato armado con la mano, sin contar calorías.</span></li>
+        <li><b>Más pasos sin sacar tiempo</b><span>Cómo sumar movimiento en un día ocupado.</span></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
 <section class="faq" id="preguntas" aria-labelledby="t-faq">
   <div class="wrap">
     <div>
@@ -605,7 +666,7 @@ footer a{text-decoration:none}footer a:hover{color:#fff}
   document.querySelectorAll('a.wa-link').forEach(a => { a.href = WA; a.target = '_blank'; a.rel = 'noopener'; });
 
   // aparición al hacer scroll
-  const sel = '.head,.prin li,.pil li,.blk,.ends>div,.offer,.cols li,.story .photo,.tl2 li,.story blockquote,.steps li,.apply,.fit>div,.comm>div,.comm li,.cmp .row,.vs .nota,.faq details,.end h2,.end p,.end .cta,.strip li';
+  const sel = '.head,.prin li,.pil li,.blk,.ends>div,.offer,.cols li,.story .photo,.tl2 li,.story blockquote,.steps li,.apply,.fit>div,.comm>div,.comm li,.cmp .row,.vs .nota,.rg li,.rg>div>*,.faq details,.end h2,.end p,.end .cta,.strip li';
   document.querySelectorAll(sel).forEach(el => {
     el.classList.add('rv');
     const sib = [...el.parentElement.children].filter(x => x.matches(sel));
