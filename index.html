@@ -4,14 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>CalisteniaX · Fuerza a largo plazo</title>
-<meta name="description" content="Coaching online de calistenia con un sistema que se adapta a tu semana. Hacé el diagnóstico gratis de 2 minutos y elegí cómo trabajar: coaching 1 a 1 o comunidad.">
+<meta name="description" content="90 días de coaching online de calistenia: calibración física, un plan en 3 bloques que se adapta a tu semana y seguimiento personal. O sumate a la lista de espera de la comunidad.">
 <link rel="icon" href="favicon.ico" sizes="any">
 <link rel="icon" type="image/png" href="img/icono-512.png">
 <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
 <meta name="theme-color" content="#00095c">
 <link rel="canonical" href="https://alvarocx.online/">
 <meta property="og:title" content="CalisteniaX · Fuerza a largo plazo">
-<meta property="og:description" content="Un sistema de calistenia que se adapta a tu semana, para que no vuelvas a empezar de cero.">
+<meta property="og:description" content="90 días para dejar de empezar de cero, con un plan que se adapta a tu semana.">
 <meta property="og:image" content="https://alvarocx.online/img/alvaro.jpg">
 <meta property="og:url" content="https://alvarocx.online/">
 <link rel="preload" href="fonts/CreatoDisplay-Black.otf" as="font" type="font/otf" crossorigin>
@@ -20,16 +20,15 @@
 @font-face{font-family:Creato;src:url(fonts/CreatoDisplay-Medium.otf);font-weight:500;font-display:swap}
 @font-face{font-family:Creato;src:url(fonts/CreatoDisplay-Bold.otf);font-weight:700;font-display:swap}
 @font-face{font-family:Creato;src:url(fonts/CreatoDisplay-Black.otf);font-weight:900;font-display:swap}
-
 :root{
   color-scheme:light dark;
-  --azul:#00095c;--cel:#8db4ff;
+  --azul:#00095c;--hondo:#00043a;--cel:#8db4ff;
   --bg:light-dark(#ffffff,#05071c);
-  --bg2:light-dark(#f4f5f9,#0a0d2b);
+  --bg2:light-dark(#f3f5fb,#0a0d2b);
   --ink:light-dark(#0a0c1d,#eef0fa);
   --soft:light-dark(#5b6079,#a3aacb);
-  --line:light-dark(#e3e5ee,#1b2050);
-  --acc:light-dark(#00095c,#8db4ff);      /* color de acento: azul en claro, celeste en oscuro */
+  --line:light-dark(#e1e4ef,#1b2050);
+  --acc:light-dark(#00095c,#8db4ff);
   --on-acc:light-dark(#ffffff,#00095c);
 }
 *{box-sizing:border-box}
@@ -38,108 +37,151 @@ body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.6 Creato,"He
 img{max-width:100%;display:block}
 a{color:inherit}
 h1,h2,h3{margin:0;font-weight:900;letter-spacing:-.025em;line-height:1.02}
-h2{font-size:clamp(32px,4.6vw,56px)}
+h2{font-size:clamp(34px,5vw,62px);letter-spacing:-.035em}
 h3{font-size:21px;letter-spacing:-.01em;line-height:1.2}
 p,ul,ol,figure,blockquote{margin:0}
 ul,ol{padding:0;list-style:none}
 .wrap{max-width:1180px;margin:0 auto;padding:0 clamp(20px,5vw,48px)}
-section{padding:clamp(72px,10vw,136px) 0}
+section{padding:clamp(72px,10vw,128px) 0}
 .alt{background:var(--bg2)}
+.navy{background:var(--azul);color:#fff}
+.navy .soft{color:#bfc9f2}
 .soft{color:var(--soft)}
-.label{display:block;font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--soft);margin-bottom:20px}
-.label b{color:var(--acc);font-weight:700;margin-right:10px}
-.intro{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.8fr);gap:24px 64px;align-items:end;margin-bottom:clamp(40px,6vw,72px)}
-.intro p{font-size:19px;max-width:30em}
-@media(max-width:860px){.intro{grid-template-columns:minmax(0,1fr)}.intro p{font-size:18px}}
-
-/* botones */
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:0 28px;border-radius:12px;background:var(--acc);color:var(--on-acc);font-weight:700;font-size:17px;text-decoration:none;border:1.5px solid var(--acc);transition:transform .15s,opacity .15s;text-align:center}
+.eyebrow{display:inline-block;font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--acc);margin-bottom:18px}
+.navy .eyebrow,.hero .eyebrow{color:var(--cel)}
+.head{max-width:760px;margin-bottom:clamp(40px,5vw,64px)}
+.head p{font-size:19px;margin-top:18px}
+.center{text-align:center;margin-left:auto;margin-right:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:56px;padding:0 30px;border-radius:999px;background:var(--acc);color:var(--on-acc);font-weight:700;font-size:17px;text-decoration:none;border:1.5px solid var(--acc);transition:transform .15s,opacity .15s;text-align:center}
 .btn:hover{transform:translateY(-1px);opacity:.92}
+.btn.cel{background:var(--cel);border-color:var(--cel);color:#00095c}
+.btn.ghost{background:transparent;color:inherit;border-color:currentColor}
 .btn.line{background:transparent;color:var(--ink);border-color:var(--line)}
-.btn.line:hover{border-color:var(--ink);opacity:1}
-.btn .ar{transition:transform .15s}.btn:hover .ar{transform:translateX(3px)}
-a:focus-visible,summary:focus-visible{outline:3px solid var(--cel);outline-offset:3px;border-radius:6px}
-.micro{font-size:14px;color:var(--soft);margin-top:14px}
+a:focus-visible,summary:focus-visible,button:focus-visible{outline:3px solid var(--cel);outline-offset:3px}
+.micro{font-size:14px;margin-top:14px;opacity:.75}
 
-/* barra superior */
-.top{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:saturate(1.4) blur(12px);-webkit-backdrop-filter:saturate(1.4) blur(12px);border-bottom:1px solid var(--line)}
+/* barra */
+.top{position:sticky;top:0;z-index:20;background:rgba(0,9,92,.92);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);color:#fff;border-bottom:1px solid rgba(255,255,255,.1)}
 .top .wrap{display:flex;align-items:center;gap:32px;min-height:68px}
 .brand{display:inline-flex;align-items:center;gap:10px;text-decoration:none;font-weight:900;font-size:20px;letter-spacing:-.02em}
 .brand img{height:24px;width:auto}
-.brand .w{display:none}
 .top nav{display:flex;gap:28px;margin-left:auto;font-size:15px;font-weight:500}
-.top nav a{text-decoration:none;color:var(--soft)}.top nav a:hover{color:var(--ink)}
-.top .btn{min-height:42px;padding:0 18px;font-size:15px}
-@media(max-width:860px){.top nav{display:none}.top .btn{margin-left:auto}}
-.top .btn{white-space:nowrap}
+.top nav a{text-decoration:none;opacity:.75}.top nav a:hover{opacity:1}
+.top .btn{min-height:42px;padding:0 20px;font-size:15px;white-space:nowrap}
 .top .btn .s{display:none}
+@media(max-width:900px){.top nav{display:none}.top .btn{margin-left:auto}}
 @media(max-width:520px){.top .btn .l{display:none}.top .btn .s{display:inline}.hero .cta .btn{width:100%}}
 
 /* portada */
-.hero{padding:clamp(48px,7vw,96px) 0 clamp(64px,8vw,112px)}
-.hero .wrap{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(36px,6vw,88px);align-items:center}
-.kick{font-size:15px;font-weight:500;color:var(--soft);margin-bottom:22px;display:flex;align-items:center;gap:10px}
-.kick::before{content:"";width:28px;height:2px;background:var(--acc)}
-.hero h1{font-size:clamp(52px,8.6vw,118px);line-height:.95;letter-spacing:-.04em}
-.hero h1 span{color:var(--acc)}
-.hero .bajada{font-size:clamp(19px,1.9vw,23px);line-height:1.45;color:var(--soft);max-width:22em;margin:28px 0 36px}
-.hero .cta{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
-.photo{position:relative;aspect-ratio:4/5;border-radius:20px;overflow:hidden;background:var(--bg2)}
-.photo img{width:100%;height:100%;object-fit:cover;filter:grayscale(1) contrast(1.05)}
-.photo figcaption{position:absolute;left:16px;bottom:16px;right:16px;display:flex;justify-content:space-between;gap:12px;font-size:14px;color:#fff;font-weight:500}
-.photo figcaption span{background:rgba(0,9,92,.78);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);padding:8px 12px;border-radius:999px}
-@media(max-width:900px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.hero .photo{max-width:460px;aspect-ratio:1/1}}
+.hero{background:var(--azul);color:#fff;padding:clamp(40px,6vw,80px) 0 0;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(32px,5vw,72px);align-items:end}
+.hero .txt{padding-bottom:clamp(48px,7vw,104px)}
+.hero h1{font-size:clamp(54px,8.8vw,124px);line-height:.93;letter-spacing:-.045em}
+.hero h1 span{color:var(--cel)}
+.hero .bajada{font-size:clamp(19px,1.9vw,23px);line-height:1.45;color:#c9d2f6;max-width:24em;margin:28px 0 36px}
+.hero .cta{display:flex;flex-wrap:wrap;gap:12px}
+.hero .photo{position:relative;aspect-ratio:4/5;border-radius:24px 24px 0 0;overflow:hidden}
+.hero .photo img{width:100%;height:100%;object-fit:cover;filter:grayscale(1) contrast(1.08)}
+.hero .badge{position:absolute;left:16px;right:16px;bottom:16px;background:rgba(255,255,255,.95);color:#00095c;border-radius:16px;padding:14px 16px;display:flex;gap:14px;align-items:center;font-size:14px;line-height:1.35}
+.hero .badge b{font-size:28px;font-weight:900;letter-spacing:-.03em;flex:none}
+@media(max-width:900px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.hero .txt{padding-bottom:8px}.hero .photo{max-width:480px;aspect-ratio:1/1}}
+.strip{background:var(--hondo);color:#fff}
+.strip ul{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+.strip li{padding:22px 18px;border-left:1px solid rgba(255,255,255,.12);font-size:15px;color:#bfc9f2}
+.strip li:first-child{border-left:0;padding-left:0}
+.strip b{display:block;color:#fff;font-size:18px}
+@media(max-width:760px){.strip ul{grid-template-columns:repeat(2,minmax(0,1fr))}.strip li:nth-child(3){border-left:0;padding-left:0}.strip li:nth-child(n+3){border-top:1px solid rgba(255,255,255,.12)}}
 
-/* problema */
-.pains{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border-top:1px solid var(--line)}
-.pains li{padding:28px 28px 28px 0;border-bottom:1px solid var(--line);font-size:clamp(18px,1.7vw,21px);font-weight:500;display:flex;gap:18px;line-height:1.4}
-.pains li:nth-child(even){padding-left:28px;border-left:1px solid var(--line)}
-.pains li::before{content:"";flex:none;width:8px;height:8px;margin-top:.55em;border-radius:50%;background:var(--acc)}
-@media(max-width:720px){.pains{grid-template-columns:minmax(0,1fr)}.pains li:nth-child(even){padding-left:0;border-left:0}.pains li{padding-right:0}}
+/* selector */
+.pick{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(24px,4vw,56px);align-items:start}
+.opts{display:grid;gap:10px}
+.opt{all:unset;box-sizing:border-box;cursor:pointer;display:flex;align-items:center;gap:14px;padding:18px 20px;border:1.5px solid var(--line);border-radius:16px;font-weight:500;font-size:17px;background:var(--bg);transition:border-color .15s}
+.opt::before{content:"";flex:none;width:18px;height:18px;border-radius:50%;border:2px solid var(--line)}
+.opt:hover{border-color:var(--soft)}
+.opt[aria-pressed=true]{border-color:var(--acc)}
+.opt[aria-pressed=true]::before{border-color:var(--acc);background:radial-gradient(circle,var(--acc) 45%,transparent 50%)}
+.res{border-radius:24px;padding:clamp(26px,3.4vw,44px);background:var(--azul);color:#fff;min-height:100%}
+.res .et{font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--cel)}
+.res h3{font-size:clamp(30px,3.4vw,44px);letter-spacing:-.03em;margin:10px 0 6px}
+.res .lv{color:#bfc9f2;font-size:15px}
+.res dl{margin:24px 0 28px;display:grid;gap:14px}
+.res dt{font-size:13px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#8fa0e6}
+.res dd{margin:2px 0 0;font-size:17px}
+.res small{display:block;margin-top:14px;font-size:14px;color:#aab5e8}
+@media(max-width:860px){.pick{grid-template-columns:minmax(0,1fr)}}
 
-/* sistema */
-.sys{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(24px,3vw,40px)}
-.sys li{border-top:2px solid var(--ink);padding-top:22px}
-.sys .n{font-size:14px;font-weight:700;color:var(--acc);display:block;margin-bottom:28px}
-.sys p{margin-top:10px;color:var(--soft);font-size:16px}
-@media(max-width:960px){.sys{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:560px){.sys{grid-template-columns:minmax(0,1fr)}.sys .n{margin-bottom:14px}}
+/* dolor + mitos */
+.pain{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,5vw,72px);align-items:start}
+.pain ul{display:grid;gap:12px}
+.pain li{padding:18px 20px 18px 52px;border-radius:14px;background:var(--bg);border:1px solid var(--line);position:relative;font-weight:500}
+.pain li::before{content:"";position:absolute;left:20px;top:24px;width:14px;height:14px;border-radius:50%;border:2px solid var(--acc)}
+.pain .big{font-size:clamp(26px,3vw,38px);font-weight:900;letter-spacing:-.03em;line-height:1.1;margin-top:26px}
+.pain .big span{color:var(--acc)}
+@media(max-width:860px){.pain{grid-template-columns:minmax(0,1fr)}}
+.myths{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:clamp(48px,6vw,72px)}
+.myth{border-top:3px solid var(--acc);padding-top:20px}
+.myth .no{font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--soft)}
+.myth h3{margin:8px 0 12px;font-size:22px}
+.myth p{color:var(--soft);font-size:16px}
+@media(max-width:860px){.myths{grid-template-columns:minmax(0,1fr)}}
 
-/* dos formas */
-.plans{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
-.plan{border:1px solid var(--line);border-radius:20px;padding:clamp(28px,3.4vw,44px);display:flex;flex-direction:column;gap:22px;background:var(--bg)}
-.plan.main{background:#00095c;border-color:#00095c;color:#fff}
-.plan .tag{align-self:flex-start;font-size:13px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:7px 12px;border-radius:999px;border:1px solid var(--line);color:var(--soft)}
-.plan.main .tag{border-color:rgba(141,180,255,.5);color:#8db4ff}
-.plan h3{font-size:clamp(26px,2.6vw,34px);letter-spacing:-.025em;line-height:1.08}
-.plan .for{font-size:16px;color:var(--soft)}
-.plan.main .for{color:#c3ccf3}
-.plan ul{display:grid;gap:12px;border-top:1px solid var(--line);padding-top:22px}
-.plan.main ul{border-color:rgba(255,255,255,.16)}
-.plan li{padding-left:28px;position:relative;font-size:16px}
-.plan li::before{content:"";position:absolute;left:2px;top:7px;width:12px;height:7px;border-left:2px solid var(--acc);border-bottom:2px solid var(--acc);transform:rotate(-45deg)}
-.plan.main li::before{border-color:#8db4ff}
-.plan .foot{margin-top:auto;display:grid;gap:12px}
-.plan .foot small{font-size:14px;color:var(--soft)}
-.plan.main .foot small{color:#c3ccf3}
-.plan.main .btn{background:#fff;color:#00095c;border-color:#fff}
-.plan .btn{width:100%}
-.help{margin-top:28px;display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;justify-content:center;font-size:16px;color:var(--soft);text-align:center}
-.help a{color:var(--ink);font-weight:700;text-underline-offset:4px}
-@media(max-width:860px){.plans{grid-template-columns:minmax(0,1fr)}}
+/* línea de tiempo */
+.tl{position:relative;display:grid;gap:0}
+.tl::before{content:"";position:absolute;left:23px;top:12px;bottom:12px;width:2px;background:rgba(141,180,255,.35)}
+.tl li{display:grid;grid-template-columns:48px minmax(0,1fr) minmax(0,1fr);gap:8px 28px;padding:0 0 40px;position:relative}
+.tl li:last-child{padding-bottom:0}
+.tl .dot{width:48px;height:48px;border-radius:50%;background:var(--cel);color:#00095c;display:grid;place-items:center;font-weight:900;font-size:15px;position:relative;z-index:1}
+.tl .when{font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--cel);display:block;margin:4px 0 4px}
+.tl h3{font-size:clamp(22px,2.4vw,28px);color:#fff}
+.tl p{color:#bfc9f2;font-size:16px}
+.tl .wk{display:flex;flex-wrap:wrap;gap:6px;align-self:center}
+.tl .wk span{font-size:13px;font-weight:700;padding:6px 10px;border-radius:999px;border:1px solid rgba(141,180,255,.45);color:#dbe4ff}
+@media(max-width:760px){.tl li{grid-template-columns:48px minmax(0,1fr)}.tl li>:nth-child(3),.tl .wk{grid-column:2}}
 
-/* pasos */
-.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;counter-reset:s;border-top:1px solid var(--line)}
-.steps li{counter-increment:s;padding:28px 24px 0 0}
-.steps li+li{padding-left:24px;border-left:1px solid var(--line)}
-.steps li::before{content:"0" counter(s);display:block;font-weight:900;font-size:40px;letter-spacing:-.03em;color:var(--acc);margin-bottom:20px;line-height:1}
-.steps p{margin-top:8px;color:var(--soft);font-size:16px}
-@media(max-width:860px){.steps{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:36px}.steps li:nth-child(3){padding-left:0;border-left:0}}
-@media(max-width:520px){.steps{grid-template-columns:minmax(0,1fr)}.steps li,.steps li+li{padding:24px 0 0;border-left:0}.steps li+li{border-top:1px solid var(--line)}.steps li{padding-bottom:4px}}
+/* stack */
+.stack{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.it{border:1px solid var(--line);border-radius:18px;padding:24px;background:var(--bg);display:flex;flex-direction:column;gap:10px}
+.it .n{font-size:13px;font-weight:700;color:var(--acc);letter-spacing:.1em}
+.it p{color:var(--soft);font-size:16px}
+.it.bono{border-style:dashed}
+.it.bono .n::after{content:" · Bono";}
+@media(max-width:960px){.stack{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.stack{grid-template-columns:minmax(0,1fr)}}
+.apply{margin-top:40px;display:flex;flex-wrap:wrap;gap:16px 24px;align-items:center;justify-content:space-between;border-radius:20px;padding:24px 28px;background:var(--azul);color:#fff}
+.apply p{font-size:18px;font-weight:500;max-width:30em}
+.apply p span{display:block;font-size:15px;color:#bfc9f2;font-weight:400}
+
+/* garantía */
+.guar{display:grid;grid-template-columns:auto minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center;border:2px solid var(--acc);border-radius:28px;padding:clamp(28px,4vw,56px)}
+.seal{width:clamp(120px,14vw,170px);aspect-ratio:1;border-radius:50%;background:var(--acc);color:var(--on-acc);display:grid;place-items:center;text-align:center;font-weight:900;line-height:1.05;font-size:clamp(17px,1.8vw,21px);padding:14px}
+.guar h2{font-size:clamp(30px,3.8vw,46px)}
+.guar p{margin-top:14px;font-size:18px;color:var(--soft);max-width:34em}
+.guar p b{color:var(--ink)}
+.pend{margin-top:18px;border:1px dashed var(--soft);border-radius:12px;padding:12px 16px;font-size:14px;color:var(--soft)}
+@media(max-width:700px){.guar{grid-template-columns:minmax(0,1fr)}}
+
+/* para quién */
+.fit{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.fit>div{border-radius:20px;padding:clamp(26px,3vw,40px);background:var(--bg);border:1px solid var(--line)}
+.fit h3{margin-bottom:16px;font-size:24px}
+.fit li{padding:11px 0 11px 30px;position:relative;border-top:1px solid var(--line)}
+.fit li:first-child{border-top:0}
+.fit li::before{position:absolute;left:0;top:10px;font-weight:900}
+.fit .si li::before{content:"✓";color:var(--acc)}
+.fit .no li::before{content:"×";color:var(--soft);font-size:20px;top:6px}
+@media(max-width:760px){.fit{grid-template-columns:minmax(0,1fr)}}
+
+/* comunidad */
+.comm{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center}
+.comm ul{display:grid;gap:0;border-top:1px solid var(--line)}
+.comm li{padding:16px 0;border-bottom:1px solid var(--line);display:grid;grid-template-columns:150px minmax(0,1fr);gap:16px}
+.comm li b{font-size:16px}
+.comm li span{color:var(--soft);font-size:16px}
+@media(max-width:860px){.comm{grid-template-columns:minmax(0,1fr)}.comm li{grid-template-columns:minmax(0,1fr);gap:2px}}
 
 /* alumnos */
 .tests{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
-.t{border:1px dashed var(--line);border-radius:16px;padding:24px;display:flex;flex-direction:column;gap:18px;min-height:220px;background:var(--bg)}
+.t{border:1px dashed var(--line);border-radius:16px;padding:24px;display:flex;flex-direction:column;gap:18px;min-height:210px;background:var(--bg)}
 .t p{color:var(--soft);font-size:15px}
 .t .who{margin-top:auto;display:flex;align-items:center;gap:12px;font-size:15px}
 .t .av{width:40px;height:40px;border-radius:50%;background:var(--acc);color:var(--on-acc);display:grid;place-items:center;font-weight:900;flex:none}
@@ -150,59 +192,82 @@ a:focus-visible,summary:focus-visible{outline:3px solid var(--cel);outline-offse
 
 /* quién soy */
 .yo .wrap{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(36px,6vw,96px);align-items:center}
-.yo .photo{aspect-ratio:4/5}
+.yo .photo{aspect-ratio:4/5;border-radius:24px;overflow:hidden}
+.yo .photo img{width:100%;height:100%;object-fit:cover;filter:grayscale(1)}
 .yo blockquote{font-size:clamp(24px,2.7vw,34px);font-weight:700;line-height:1.25;letter-spacing:-.015em}
-.yo .txt p{margin-top:22px;font-size:18px;color:var(--soft);max-width:32em}
-.yo .sig{margin-top:28px;display:flex;align-items:center;gap:14px;font-weight:700}
-.yo .sig img{height:22px;width:auto}
-.vals{display:flex;flex-wrap:wrap;gap:8px;margin-top:28px}
-.vals span{padding:7px 14px;border-radius:999px;border:1px solid var(--line);font-size:14px;font-weight:500;color:var(--soft)}
+.yo p{margin-top:22px;font-size:18px;color:var(--soft);max-width:32em}
 @media(max-width:860px){.yo .wrap{grid-template-columns:minmax(0,1fr)}.yo .photo{max-width:420px}}
 
 /* preguntas */
 .faq .wrap{display:grid;grid-template-columns:minmax(0,.75fr) minmax(0,1.25fr);gap:clamp(32px,6vw,96px)}
 details{border-bottom:1px solid var(--line)}
 details:first-child{border-top:1px solid var(--line)}
-summary{cursor:pointer;list-style:none;padding:24px 44px 24px 0;font-weight:700;font-size:18px;position:relative}
+summary{cursor:pointer;list-style:none;padding:22px 44px 22px 0;font-weight:700;font-size:18px;position:relative}
 summary::-webkit-details-marker{display:none}
-summary::after{content:"";position:absolute;right:6px;top:50%;width:12px;height:12px;margin-top:-8px;border-right:2px solid var(--acc);border-bottom:2px solid var(--acc);transform:rotate(45deg);transition:transform .2s}
-details[open] summary::after{transform:rotate(-135deg);margin-top:-2px}
-details p{padding:0 0 24px;color:var(--soft);max-width:38em}
+summary::after{content:"+";position:absolute;right:4px;top:14px;font-size:28px;font-weight:400;color:var(--acc);transition:transform .2s}
+details[open] summary::after{transform:rotate(45deg)}
+details p{padding:0 0 22px;color:var(--soft);max-width:38em}
 @media(max-width:860px){.faq .wrap{grid-template-columns:minmax(0,1fr)}}
 
-/* cierre */
-.end{background:#00095c;color:#fff;text-align:center}
-.end h2{font-size:clamp(40px,6.4vw,84px);letter-spacing:-.04em}
-.end p{margin:22px auto 36px;max-width:30em;font-size:19px;color:#c3ccf3}
-.end .btn{background:#fff;color:#00095c;border-color:#fff}
-.end .micro{color:#aab5e8}
-.end .micro a{color:#fff;text-underline-offset:4px}
-footer{border-top:1px solid var(--line);padding:32px 0;font-size:14px;color:var(--soft)}
-footer .wrap{display:flex;flex-wrap:wrap;gap:16px 32px;align-items:center;justify-content:space-between}
-footer nav{display:flex;flex-wrap:wrap;gap:12px 24px}
-footer a{text-decoration:none}footer a:hover{color:var(--ink)}
+/* semana real */
+.week{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:8px}
+.day{border:1px solid var(--line);border-radius:14px;padding:14px 12px;background:var(--bg);display:flex;flex-direction:column;gap:6px;min-height:170px}
+.day .d{font-size:13px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--soft)}
+.day .ev{font-size:14px;color:var(--soft);line-height:1.35}
+.day .pl{margin-top:auto;font-weight:700;font-size:15px;display:flex;align-items:center;gap:6px}
+.day .pl i{width:12px;height:12px;border-radius:50%;flex:none}
+.day.rest{background:transparent;border-style:dashed}
+.g{background:light-dark(#127a46,#5fd39a)}.y{background:light-dark(#a46a00,#f2c14e)}.r{background:light-dark(#b3261e,#ff8a80)}
+.wsum{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px;margin-top:20px}
+.wsum div{border-radius:16px;padding:20px 22px;font-size:16px}
+.wsum .sin{border:1px solid var(--line);color:var(--soft)}
+.wsum .con{background:var(--azul);color:#fff}
+.wsum b{display:block;font-size:26px;letter-spacing:-.02em;margin-bottom:2px}
+.rule{margin-top:18px;font-size:15px;color:var(--soft)}
+@media(max-width:860px){.week{grid-template-columns:repeat(2,minmax(0,1fr))}.day{min-height:0}.week .day:last-child{grid-column:1/-1}.wsum{grid-template-columns:minmax(0,1fr)}}
+/* pilares */
+.ppsc{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:40px}
+.ppsc li{border-top:2px solid var(--ink);padding-top:16px}
+.ppsc .k{font-size:44px;font-weight:900;line-height:.9;color:var(--acc)}
+.ppsc b{display:block;font-size:18px;margin:8px 0 2px}
+.ppsc p{font-size:15px;color:var(--soft)}
+@media(max-width:760px){.ppsc{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:24px}}
+.sub2{font-size:clamp(22px,2.2vw,28px);margin-top:clamp(48px,6vw,72px)}
+/* pasos */
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));counter-reset:s;border-top:1px solid var(--line)}
+.steps li{counter-increment:s;padding:28px 24px 0 0}
+.steps li+li{padding-left:24px;border-left:1px solid var(--line)}
+.steps li::before{content:"0" counter(s);display:block;font-weight:900;font-size:40px;letter-spacing:-.03em;color:var(--acc);margin-bottom:18px;line-height:1}
+.steps p{margin-top:8px;color:var(--soft);font-size:16px}
+@media(max-width:860px){.steps{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:36px}.steps li:nth-child(3){padding-left:0;border-left:0}}
+@media(max-width:520px){.steps{grid-template-columns:minmax(0,1fr)}.steps li,.steps li+li{padding:24px 0 4px;border-left:0}.steps li+li{border-top:1px solid var(--line)}}
 
-/* logo según tema */
-@media(prefers-color-scheme:dark){.brand .a{display:none}.brand .w{display:block}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn,.btn .ar,summary::after{transition:none}}
+/* cierre */
+.end{text-align:center}
+.end h2{font-size:clamp(42px,6.6vw,88px);letter-spacing:-.045em}
+.end p{margin:22px auto 36px;max-width:30em;font-size:19px}
+.end .cta{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
+.end .micro a{color:#fff;text-underline-offset:4px}
+footer{background:var(--hondo);color:#aab5e8;padding:32px 0;font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:16px 32px;align-items:center;justify-content:space-between}
+footer .brand{color:#fff}
+footer nav{display:flex;flex-wrap:wrap;gap:12px 24px}
+footer a{text-decoration:none}footer a:hover{color:#fff}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn,summary::after,.opt{transition:none}}
 </style>
 </head>
 <body>
 
 <header class="top">
   <div class="wrap">
-    <a class="brand" href="#inicio" aria-label="CalisteniaX, inicio">
-      <img class="a" src="img/logo-azul.png" alt="" width="30" height="24">
-      <img class="w" src="img/logo-blanco.png" alt="" width="30" height="24">
-      <span>CalisteniaX</span>
-    </a>
+    <a class="brand" href="#inicio" aria-label="CalisteniaX, inicio"><img src="img/logo-blanco.png" alt="" width="30" height="24"><span>CalisteniaX</span></a>
     <nav aria-label="Principal">
-      <a href="#sistema">El sistema</a>
-      <a href="#formas">Coaching 1 a 1</a>
-      <a href="#formas">Comunidad</a>
+      <a href="#arranque">Tu punto de partida</a>
+      <a href="#90-dias">Los 90 días</a>
+      <a href="#comunidad">Comunidad</a>
       <a href="#preguntas">Preguntas</a>
     </nav>
-    <a class="btn quiz" href="#"><span class="l">Hacer el diagnóstico</span><span class="s">Diagnóstico gratis</span></a>
+    <a class="btn cel quiz" href="#"><span class="l">Hacer el diagnóstico</span><span class="s">Diagnóstico gratis</span></a>
   </div>
 </header>
 
@@ -210,133 +275,232 @@ footer a{text-decoration:none}footer a:hover{color:var(--ink)}
 
 <section class="hero" id="inicio">
   <div class="wrap">
-    <div>
-      <p class="kick">Coaching online de calistenia</p>
+    <div class="txt">
+      <span class="eyebrow">Coaching online de calistenia</span>
       <h1>Fuerza a largo plazo<span>.</span></h1>
-      <p class="bajada">Un sistema que se adapta a tu semana, para que no vuelvas a empezar de cero.</p>
+      <p class="bajada">90 días para dejar de empezar de cero: un plan que se adapta a tu semana y alguien que lo revisa con vos.</p>
       <div class="cta">
-        <a class="btn quiz" href="#">Hacer el diagnóstico gratis <span class="ar" aria-hidden="true">→</span></a>
-        <a class="btn line" href="#formas">Ver las 2 formas de trabajar</a>
+        <a class="btn cel quiz" href="#">Aplicar al coaching 1 a 1 →</a>
+        <a class="btn ghost" href="#arranque">Ver desde dónde arranco</a>
       </div>
-      <p class="micro">2 minutos · Gratis · Sin compromiso</p>
+      <p class="micro">Empieza con un diagnóstico gratis de 2 minutos · Sin compromiso</p>
     </div>
     <figure class="photo">
       <img src="img/alvaro.jpg" alt="Álvaro Costa, coach de CalisteniaX, en una barra de calistenia al aire libre" width="1000" height="1250" fetchpriority="high">
-      <figcaption><span>Álvaro Costa</span><span>Coach · CalisteniaX</span></figcaption>
+      <figcaption class="badge"><b>3 bloques</b><span>Construir base, progresar y consolidar. Un plan que se ajusta a lo que pasa en tu semana.</span></figcaption>
     </figure>
   </div>
 </section>
 
-<section class="alt" aria-labelledby="t-problema">
+<div class="strip">
   <div class="wrap">
-    <div class="intro">
-      <div>
-        <span class="label"><b>01</b>El problema</span>
-        <h2 id="t-problema">No te falta fuerza de voluntad. Te falta un sistema.</h2>
-      </div>
-      <p class="soft">Si te pasa alguna de estas, no es falta de ganas. Es entrenar sin un plan que sepa qué hacer cuando algo cambia.</p>
-    </div>
-    <ul class="pains">
-      <li>Arrancás con todo y a las 3 semanas lo dejás.</li>
-      <li>Copiás rutinas sueltas y no sabés si estás avanzando.</li>
-      <li>Una semana complicada y se cae todo el plan.</li>
-      <li>Querés hacer dominadas o una skill, pero no tenés la base.</li>
-      <li>Pasás muchas horas sentado y sentís el cuerpo cada vez más duro.</li>
-      <li>Te duele algo y no sabés si entrenar o parar.</li>
+    <ul>
+      <li><b>Sin gimnasio</b>Barra, plaza o tu casa</li>
+      <li><b>3 a 4 h por semana</b>Repartidas en 3 o 4 sesiones</li>
+      <li><b>Plan A, B y C</b>Para las semanas difíciles</li>
+      <li><b>Comida 80/20</b>Sin contar calorías</li>
     </ul>
   </div>
-</section>
+</div>
 
-<section id="sistema" aria-labelledby="t-sistema">
+<section id="arranque" aria-labelledby="t-arr">
   <div class="wrap">
-    <div class="intro">
-      <div>
-        <span class="label"><b>02</b>El sistema</span>
-        <h2 id="t-sistema">Un plan que sabe qué hacer cuando la vida se complica.</h2>
-      </div>
-      <p class="soft">Calistenia sin improvisar. Primero vemos dónde estás y después armamos el camino.</p>
+    <div class="head">
+      <span class="eyebrow">01 · Tu punto de partida</span>
+      <h2 id="t-arr">¿Desde dónde arrancás?</h2>
+      <p class="soft">Tocá la opción que más se parece a vos y mirá qué priorizamos en tu primer bloque.</p>
     </div>
-    <ol class="sys">
-      <li><span class="n">01</span><h3>Calibración física</h3><p>Tests por video de empuje, tirón, piernas y core. Arrancás desde tu nivel real, no desde una rutina genérica.</p></li>
-      <li><span class="n">02</span><h3>90 días en 3 bloques</h3><p>Construir base, progresar y consolidar. Siempre sabés qué toca y por qué.</p></li>
-      <li><span class="n">03</span><h3>Plan A, B y C</h3><p>Si la semana viene pesada, bajás de plan en vez de abandonar. Seguís sumando aunque tengas menos tiempo.</p></li>
-      <li><span class="n">04</span><h3>Comida flexible 80/20</h3><p>Proteína, estructura y fines de semana resueltos. Sin dietas imposibles ni prohibiciones.</p></li>
-    </ol>
+    <div class="pick">
+      <div class="opts" role="group" aria-label="Elegí tu punto de partida">
+        <button class="opt" type="button" data-k="0" aria-pressed="true">No hago ninguna dominada o hace mucho que no entreno</button>
+        <button class="opt" type="button" data-k="1" aria-pressed="false">Hago algunas, pero me estanqué</button>
+        <button class="opt" type="button" data-k="2" aria-pressed="false">Tengo buena base y quiero más dificultad</button>
+        <button class="opt" type="button" data-k="3" aria-pressed="false">Quiero una skill concreta (muscle up, vertical, front lever)</button>
+      </div>
+      <div class="res" id="res" aria-live="polite"></div>
+    </div>
   </div>
 </section>
 
-<section class="alt" id="formas" aria-labelledby="t-formas">
+<section class="alt" aria-labelledby="t-dolor">
   <div class="wrap">
-    <div class="intro">
+    <div class="pain">
       <div>
-        <span class="label"><b>03</b>Cómo trabajar conmigo</span>
-        <h2 id="t-formas">Dos formas de entrenar con el sistema.</h2>
+        <span class="eyebrow">02 · El problema</span>
+        <h2 id="t-dolor">No es falta de ganas.</h2>
+        <p class="big">Es entrenar <span>sin un sistema</span> que sepa qué hacer cuando la vida se complica.</p>
       </div>
-      <p class="soft">Las dos usan el mismo método. Cambia cuánto te acompaño yo.</p>
+      <ul>
+        <li>Arrancás con todo y a las 3 semanas lo dejás.</li>
+        <li>Copiás rutinas sueltas y no sabés si estás avanzando.</li>
+        <li>Una semana complicada y se cae todo el plan.</li>
+        <li>Querés una skill, pero no tenés la base.</li>
+        <li>Te duele algo y no sabés si entrenar o parar.</li>
+      </ul>
     </div>
-    <div class="plans">
-      <article class="plan main">
-        <span class="tag">Coaching 1 a 1</span>
-        <h3>Te acompaño de cerca, de punta a punta.</h3>
-        <p class="for">Para vos si querés avanzar más rápido y que alguien te ordene todo el camino.</p>
-        <ul>
-          <li>Calibración física y plan hecho para vos</li>
-          <li>Programa de 90 días en 3 bloques</li>
-          <li>Alimentación flexible 80/20</li>
-          <li>WhatsApp conmigo, respuesta en 24 a 48 horas</li>
-          <li>Ajustes cada semana según cómo te va</li>
-        </ul>
-        <div class="foot">
-          <a class="btn quiz" href="#">Aplicar al coaching 1 a 1</a>
-          <small>Primero hacés el diagnóstico y después hablamos.</small>
-        </div>
-      </article>
-      <article class="plan">
-        <span class="tag">Comunidad · Lista de espera</span>
-        <h3>Aprendé a entrenarte solo, con un grupo que empuja.</h3>
-        <p class="for">Para vos si preferís aprender a decidir tu propio entrenamiento.</p>
-        <ul>
-          <li>Programa base de calistenia para arrancar con orden</li>
-          <li>Clases para entender cómo progresar y qué comer</li>
-          <li>Hábitos pensados para tu semana real</li>
-          <li>Grupo privado con gente en el mismo camino</li>
-        </ul>
-        <div class="foot">
-          <a class="btn line quiz" href="#">Anotarme en la lista</a>
-          <small>Abre por tandas. Los de la lista entran primero.</small>
-        </div>
-      </article>
+    <div class="myths">
+      <article class="myth"><span class="no">Lo que se repite</span><h3>"Si no hago la rutina entera, no sirve."</h3><p>Diez minutos con un empuje, un tirón, piernas y core mantienen el hábito vivo. Lo que te hace volver a cero es cortar del todo.</p></article>
+      <article class="myth"><span class="no">Lo que se repite</span><h3>"Voy directo a la skill."</h3><p>Primero los básicos, después la técnica, después la fuerza. Saltear pasos es el camino más largo.</p></article>
+      <article class="myth"><span class="no">Lo que se repite</span><h3>"Para bajar grasa hay que sufrir."</h3><p>80% comida real y 20% flexible. La dieta que no podés sostener un mes no te sirve.</p></article>
     </div>
-    <p class="help">¿No sabés cuál te conviene? <a class="quiz" href="#">El diagnóstico te lo dice en 2 minutos</a></p>
+  </div>
+</section>
+
+<section aria-labelledby="t-sem">
+  <div class="wrap">
+    <div class="head">
+      <span class="eyebrow">03 · Sistema Semáforo</span>
+      <h2 id="t-sem">Así se ve una semana complicada.</h2>
+      <p class="soft">Arrancás bien el lunes y para el jueves el trabajo te pasó por arriba. Con un plan normal, esa semana se pierde. Con el Semáforo, bajás de plan en vez de cortar.</p>
+    </div>
+    <ol class="week" aria-label="Ejemplo de una semana con el Sistema Semáforo">
+      <li class="day"><span class="d">Lun</span><span class="ev">Día tranquilo.</span><span class="pl"><i class="g"></i>Plan A</span></li>
+      <li class="day rest"><span class="d">Mar</span><span class="ev">Descanso. Pasos y buena comida.</span></li>
+      <li class="day"><span class="d">Mié</span><span class="ev">Reunión larga, llegás tarde.</span><span class="pl"><i class="y"></i>Plan B · 30 min</span></li>
+      <li class="day rest"><span class="d">Jue</span><span class="ev">Descanso.</span></li>
+      <li class="day"><span class="d">Vie</span><span class="ev">Viaje de trabajo, entrenás en el hotel.</span><span class="pl"><i class="r"></i>Plan C · 15 min</span></li>
+      <li class="day"><span class="d">Sáb</span><span class="ev">Tenés tiempo de nuevo.</span><span class="pl"><i class="g"></i>Plan A</span></li>
+      <li class="day rest"><span class="d">Dom</span><span class="ev">Descanso y check-in de la semana.</span></li>
+    </ol>
+    <div class="wsum">
+      <div class="sin"><b>0 o 1 sesión</b>Sin sistema: el miércoles no llegás, el viernes viajás y el lunes siguiente "arrancás de nuevo".</div>
+      <div class="con"><b>4 sesiones</b>Con el Semáforo: dos completas, una corta y una mínima. El hábito sigue vivo y la semana que viene no empezás de cero.</div>
+    </div>
+    <p class="rule">Una regla: "no tengo ganas" no es motivo para el plan B. El Semáforo es para cuando falta tiempo o energía de verdad. Es un ejemplo: tu semana se arma con tus horarios.</p>
+  </div>
+</section>
+
+<section class="navy" id="90-dias" aria-labelledby="t-90">
+  <div class="wrap">
+    <div class="head">
+      <span class="eyebrow">04 · Coaching 1 a 1</span>
+      <h2 id="t-90">Así son tus 90 días.</h2>
+      <p class="soft">No es una rutina en PDF. Te veo entrenar, ajusto el plan y estoy del otro lado del WhatsApp.</p>
+    </div>
+    <ol class="tl">
+      <li><span class="dot">1</span><div><span class="when">Día 1</span><h3>Calibración y llamada de inicio</h3></div><p>Grabás 9 tests en tu casa o en una plaza. En la llamada te explico tu plan y el porqué de cada decisión.</p></li>
+      <li><span class="dot">30</span><div><span class="when">Bloque 1 · Días 1 a 30</span><h3>Construir la base</h3></div><div><p>Técnica, dosis justa y hábito. Las dos primeras semanas confirmamos que el plan entra en tu vida real.</p></div></li>
+      <li><span class="dot">60</span><div><span class="when">Bloque 2 · Días 31 a 60</span><h3>Progresar</h3></div><div><p>Subimos repeticiones, volumen o dificultad según cómo respondés.</p></div></li>
+      <li><span class="dot">90</span><div><span class="when">Bloque 3 · Días 61 a 90</span><h3>Consolidar</h3></div><div><p>Fijamos lo logrado y medimos cuánto avanzaste en cada zona.</p></div></li>
+      <li><span class="dot">→</span><div><span class="when">Después</span><h3>Tu mapa de 6 a 12 meses</h3></div><p>Desde la llamada de inicio sabés hacia dónde vamos. Seguir es la siguiente etapa, no empezar de nuevo.</p></li>
+    </ol>
+    <p class="soft" style="margin-top:36px;font-size:16px">Cada bloque dura 4 semanas: <b style="color:#fff">Base</b>, <b style="color:#fff">Ritmo</b>, <b style="color:#fff">Impulso</b> y <b style="color:#fff">Reset</b>. La cuarta semana bajás para recuperar y medir.</p>
+  </div>
+</section>
+
+<section aria-labelledby="t-stack">
+  <div class="wrap">
+    <div class="head">
+      <span class="eyebrow">05 · Qué incluye</span>
+      <h2 id="t-stack">Todo lo que tenés en el coaching 1 a 1.</h2>
+      <p class="soft">Rutina, dieta y WhatsApp te lo da cualquiera. Esto es un sistema completo para que lo sostengas.</p>
+    </div>
+    <ul class="stack">
+      <li class="it"><span class="n">01</span><h3>Calibración física</h3><p>9 tests por video. Tu nivel real en pecho, espalda, tríceps, piernas y core.</p></li>
+      <li class="it"><span class="n">02</span><h3>Llamada de inicio</h3><p>Te explico tu plan y el porqué de cada decisión, para que entiendas lo que hacés.</p></li>
+      <li class="it"><span class="n">03</span><h3>Programa de 90 días</h3><p>3 bloques de 4 semanas, con tus ejercicios, series y descansos.</p></li>
+      <li class="it"><span class="n">04</span><h3>Sistema Semáforo</h3><p>Plan A completo, B de 25 a 35 minutos y C de 10 a 20, para no cortar nunca.</p></li>
+      <li class="it"><span class="n">05</span><h3>Biblioteca del movimiento</h3><p>Los ejercicios explicados en un solo lugar, para que siempre sepas qué hacer.</p></li>
+      <li class="it"><span class="n">06</span><h3>Alimentación 80/20</h3><p>Platos armados con tu mano, sin contar calorías ni prohibir comidas.</p></li>
+      <li class="it"><span class="n">07</span><h3>Revisión cada 2 semanas</h3><p>Miro tus videos, te muestro los avances y ajusto la planificación.</p></li>
+      <li class="it"><span class="n">08</span><h3>WhatsApp conmigo</h3><p>Para tus dudas entre una revisión y la siguiente.</p></li>
+      <li class="it bono"><span class="n">09</span><h3>Mentalidad y hábitos</h3><p>Un módulo para que el cambio sea de hábitos e identidad, no solo de kilos.</p></li>
+    </ul>
+    <h3 class="sub2">Y lo que pasa fuera del entrenamiento también cuenta.</h3>
+    <ul class="ppsc">
+      <li><span class="k">P</span><b>Pasos</b><p>Entre 8.000 y 10.000 por día.</p></li>
+      <li><span class="k">P</span><b>Proteína</b><p>Alrededor de 2 g por kilo. Una palma por comida.</p></li>
+      <li><span class="k">S</span><b>Sueño</b><p>De 7 a 9 horas, con horario estable.</p></li>
+      <li><span class="k">C</span><b>Calistenia</b><p>De 3 a 4 sesiones por semana.</p></li>
+    </ul>
+    <div class="apply">
+      <p>Primero hacés el diagnóstico gratis y después hablamos.<span>Si no es para vos, te lo digo en la llamada.</span></p>
+      <a class="btn cel quiz" href="#">Aplicar al coaching 1 a 1 →</a>
+    </div>
+  </div>
+</section>
+
+<!-- GARANTÍA: oculta hasta que Álvaro defina las condiciones (PENDIENTE).
+<section class="alt" aria-labelledby="t-gar">
+  <div class="wrap">
+    <div class="guar">
+      <div class="seal">Garantía de proceso</div>
+      <div>
+        <h2 id="t-gar">Si cumplís tu parte y no ves cambios, seguimos sin que pagues.</h2>
+        <p>Si entrenás, hacés los check-ins y no ves cambios, <b>seguimos el bloque siguiente sin costo</b>. El riesgo queda donde tiene que estar: en el trabajo, no en tu bolsillo.</p>
+        <p class="pend">PENDIENTE antes de publicar: definir el mínimo de entrenamientos y check-ins, qué se mide para "ver cambios" y cuánto dura el bloque gratis.</p>
+      </div>
+    </div>
+  </div>
+</section>
+-->
+
+<section class="alt" aria-labelledby="t-fit">
+  <div class="wrap">
+    <div class="head">
+      <span class="eyebrow">06 · Respuesta honesta</span>
+      <h2 id="t-fit">No es para todos.</h2>
+    </div>
+    <div class="fit">
+      <div class="si"><h3>Es para vos si…</h3><ul>
+        <li>Trabajás muchas horas o tenés muchas responsabilidades.</li>
+        <li>Ya entrenaste antes, pero nunca lo pudiste sostener.</li>
+        <li>Querés fuerza que te dure años.</li>
+        <li>Podés darle entre 3 y 4 horas por semana.</li>
+        <li>Querés que alguien revise lo que hacés.</li>
+      </ul></div>
+      <div class="no"><h3>No es para vos si…</h3><ul>
+        <li>Buscás solo figuras sin construir la base.</li>
+        <li>No podés dedicarle 3 o 4 horas por semana.</li>
+        <li>No querés que nadie te haga seguimiento.</li>
+        <li>Querés un resultado rápido aunque no dure.</li>
+      </ul></div>
+    </div>
   </div>
 </section>
 
 <section aria-labelledby="t-pasos">
   <div class="wrap">
-    <div class="intro">
-      <div>
-        <span class="label"><b>04</b>Cómo empezar</span>
-        <h2 id="t-pasos">De cero a tu plan en 4 pasos.</h2>
-      </div>
+    <div class="head">
+      <span class="eyebrow">07 · Cómo empezar</span>
+      <h2 id="t-pasos">Qué pasa después de que aplicás.</h2>
+      <p class="soft">Sin sorpresas. Así son los primeros pasos, de la aplicación a tu primera semana de entrenamiento.</p>
     </div>
     <ol class="steps">
-      <li><h3>Hacés el diagnóstico</h3><p>9 preguntas de tocar, 2 minutos. Ves al instante qué te frena y tu primer paso.</p></li>
-      <li><h3>Hablamos</h3><p>Te escribo por WhatsApp. Si querés, hacemos una llamada corta para ver si encajamos.</p></li>
-      <li><h3>Calibración física</h3><p>Tests por video para saber en qué nivel arrancás.</p></li>
-      <li><h3>Arrancás tu plan</h3><p>Entrenás con un plan que se ajusta a tu vida, no al revés.</p></li>
+      <li><h3>Hacés el diagnóstico</h3><p>2 minutos, desde el celular. Ves al instante qué te frena y tu primer paso.</p></li>
+      <li><h3>Hablamos</h3><p>Te escribo por WhatsApp y, si querés, hacemos una llamada corta. Si no es para vos, te lo digo.</p></li>
+      <li><h3>Calibración física</h3><p>Grabás los 9 tests y en la llamada de inicio te explico tu plan.</p></li>
+      <li><h3>Arrancás tu plan</h3><p>Las 2 primeras semanas confirmamos que el plan entra en tu vida real y ajustamos.</p></li>
     </ol>
   </div>
 </section>
 
-<section class="alt" id="alumnos" aria-labelledby="t-alumnos">
+<section class="alt" id="comunidad" aria-labelledby="t-com">
   <div class="wrap">
-    <div class="intro">
+    <div class="comm">
       <div>
-        <span class="label"><b>05</b>Alumnos</span>
-        <h2 id="t-alumnos">Lo que dicen los que ya entrenan conmigo.</h2>
+        <span class="eyebrow">08 · La otra forma de trabajar</span>
+        <h2 id="t-com">¿Preferís entrenar por tu cuenta?</h2>
+        <p class="soft" style="font-size:19px;margin:18px 0 28px">La comunidad usa el mismo método, pero vos aprendés a decidir tu entrenamiento con un grupo al lado. Abre por tandas y los de la lista entran primero.</p>
+        <a class="btn quiz" href="#">Anotarme en la lista de espera</a>
       </div>
+      <ul>
+        <li><b>Programa base</b><span>Para arrancar con orden, sin adivinar qué hacer cada día.</span></li>
+        <li><b>Clases</b><span>Para entender cómo progresar y qué comer.</span></li>
+        <li><b>Hábitos</b><span>Pensados para tu semana real.</span></li>
+        <li><b>Grupo privado</b><span>Gente en el mismo camino que vos.</span></li>
+      </ul>
     </div>
-    <!-- PENDIENTE: reemplazar cada texto por el testimonio real del alumno, con sus palabras y su permiso. No inventar. -->
+  </div>
+</section>
+
+<section id="alumnos" aria-labelledby="t-alumnos">
+  <div class="wrap">
+    <div class="head">
+      <span class="eyebrow">Alumnos</span>
+      <h2 id="t-alumnos">Ellos ya empezaron.</h2>
+    </div>
+    <!-- PENDIENTE: testimonios reales con nombre, logro concreto y tiempo (ej.: "de X a Y dominadas en Z meses"). No inventar. -->
     <div class="tests" id="tests"></div>
     <p class="disc">Los resultados varían según tu punto de partida y tu constancia.</p>
   </div>
@@ -344,15 +508,12 @@ footer a{text-decoration:none}footer a:hover{color:var(--ink)}
 
 <section class="yo" aria-labelledby="t-yo">
   <div class="wrap">
-    <figure class="photo">
-      <img src="img/alvaro-2.jpg" alt="Álvaro Costa en su escritorio, con un mate, revisando planes de alumnos" width="1000" height="1250" loading="lazy">
-    </figure>
-    <div class="txt">
-      <span class="label"><b>06</b>Quién soy</span>
-      <h2 id="t-yo" style="margin-bottom:28px">Soy Álvaro Costa.</h2>
+    <figure class="photo"><img src="img/alvaro-2.jpg" alt="Álvaro Costa en su escritorio, con un mate, revisando planes de alumnos" width="1000" height="1250" loading="lazy"></figure>
+    <div>
+      <span class="eyebrow">09 · Quién te entrena</span>
+      <h2 id="t-yo" style="margin-bottom:26px">Soy Álvaro Costa.</h2>
       <blockquote>Hace 7 años empecé con la disciplina de entrenar y me cambió la vida. No aparento perfección: muestro evolución.</blockquote>
-      <p>Mi trabajo es mirar tu punto de partida, ordenar el camino y evitar que pierdas meses improvisando. Un cuerpo que te acompañe muchos años, no uno que dure un verano.</p>
-      <div class="vals"><span>Adaptación</span><span>Progresión</span><span>Conciencia</span><span>Adherencia</span><span>Autonomía</span></div>
+      <p>Armé CalisteniaX para que no pierdas meses improvisando. Mi objetivo no es que dependas de mí: es que entiendas por qué hacés cada cosa y, al final, puedas decidir solo.</p>
     </div>
   </div>
 </section>
@@ -360,19 +521,21 @@ footer a{text-decoration:none}footer a:hover{color:var(--ink)}
 <section class="alt faq" id="preguntas" aria-labelledby="t-faq">
   <div class="wrap">
     <div>
-      <span class="label"><b>07</b>Preguntas</span>
-      <h2 id="t-faq">Antes de empezar.</h2>
-      <p class="soft" style="margin-top:18px">¿Te queda otra duda? Escribime por <a href="https://www.instagram.com/alvarocosta.fit/">Instagram</a> y te respondo yo.</p>
+      <span class="eyebrow">10 · Preguntas</span>
+      <h2 id="t-faq">Lo que me preguntan antes de empezar.</h2>
+      <p class="soft" style="margin-top:18px">¿Otra duda? Escribime por <a href="https://www.instagram.com/alvarocosta.fit/">Instagram</a> y te respondo yo.</p>
     </div>
     <div id="faqs"></div>
   </div>
 </section>
 
-<section class="end" aria-labelledby="t-fin">
+<section class="navy end" aria-labelledby="t-fin">
   <div class="wrap">
     <h2 id="t-fin">Fuerza a largo plazo.</h2>
-    <p>Empieza por saber dónde estás. En 2 minutos ves qué te frena y cuál es tu primer paso.</p>
-    <a class="btn quiz" href="#">Hacer el diagnóstico gratis <span class="ar" aria-hidden="true">→</span></a>
+    <p class="soft">Empieza por saber dónde estás. En 2 minutos ves qué te frena y cuál es tu primer paso.</p>
+    <div class="cta">
+      <a class="btn cel quiz" href="#">Hacer el diagnóstico gratis →</a>
+    </div>
     <p class="micro">¿Ya hablamos? <a href="https://calendly.com/costaalvaromanuel/calisteniax">Agendá tu llamada</a></p>
   </div>
 </section>
@@ -381,11 +544,7 @@ footer a{text-decoration:none}footer a:hover{color:var(--ink)}
 
 <footer>
   <div class="wrap">
-    <a class="brand" href="#inicio" aria-label="CalisteniaX, inicio">
-      <img class="a" src="img/logo-azul.png" alt="" width="30" height="24">
-      <img class="w" src="img/logo-blanco.png" alt="" width="30" height="24">
-      <span>CalisteniaX</span>
-    </a>
+    <a class="brand" href="#inicio" aria-label="CalisteniaX, inicio"><img src="img/logo-blanco.png" alt="" width="30" height="24"><span>CalisteniaX</span></a>
     <nav aria-label="Pie">
       <a href="https://www.instagram.com/alvarocosta.fit/">Instagram</a>
       <a href="#">Política de privacidad</a>
@@ -397,32 +556,57 @@ footer a{text-decoration:none}footer a:hover{color:var(--ink)}
 
 <script>
 {
-  // Link del quiz en Tally: se cambia acá y vale para todos los botones con clase "quiz"
   const QUIZ = 'https://tally.so/r/PR0lP1';
   document.querySelectorAll('a.quiz').forEach(a => { a.href = QUIZ; });
 
-  // Testimonios: PENDIENTE de textos reales. Cambiar "texto" y "dato" cuando el alumno lo mande.
+  // Selector de punto de partida (sale de las 4 etapas del sistema N0-N8 de CalisteniaX)
+  const etapas = [
+    { et: 'Etapa 1', nom: 'Reinicio', lv: 'Nivel N0', prio: 'Técnica, tolerancia al esfuerzo y crear el hábito.', bloque: '2 o 3 sesiones de cuerpo completo por semana, con variantes más fáciles y poco volumen.' },
+    { et: 'Etapa 2', nom: 'Principiante', lv: 'Niveles N1 a N3', prio: 'Aprender bien los patrones y acumular trabajo limpio.', bloque: '3 sesiones por semana repitiendo patrones, subiendo repeticiones sin perder la forma.' },
+    { et: 'Etapa 3', nom: 'Intermedio', lv: 'Niveles N4 a N6', prio: 'Calidad, rango completo y fortalecer tus zonas débiles.', bloque: 'Variantes más exigentes: palanca, pausas y tempo, no solo más repeticiones.' },
+    { et: 'Etapa 4', nom: 'Avanzado', lv: 'Niveles N7 y N8', prio: 'Si tu base ya es alta, priorizar 1 o 2 objetivos y mantener el resto.', bloque: 'Si la calibración muestra que falta base, primero la construimos. Las skills llegan cuando el cuerpo está listo.' }
+  ];
+  const res = document.getElementById('res');
+  const show = k => {
+    const e = etapas[k];
+    res.innerHTML = `<span class="et">${e.et}</span><h3>${e.nom}</h3><span class="lv">${e.lv}</span>
+      <dl><div><dt>Qué priorizamos</dt><dd>${e.prio}</dd></div><div><dt>Tu primer bloque</dt><dd>${e.bloque}</dd></div></dl>
+      <a class="btn cel quiz" href="${QUIZ}">Confirmar mi nivel con el diagnóstico →</a>
+      <small>Tu nivel exacto en cada zona sale de la calibración física.</small>`;
+  };
+  document.querySelectorAll('.opt').forEach(b => b.addEventListener('click', () => {
+    document.querySelectorAll('.opt').forEach(o => o.setAttribute('aria-pressed', o === b));
+    show(+b.dataset.k);
+  }));
+  show(0);
+
+  // Testimonios: PENDIENTE de textos reales
   const alumnos = [
-    { nombre: 'Mati',   texto: '', dato: '' },
-    { nombre: 'Nico',   texto: '', dato: '' },
-    { nombre: 'César',  texto: '', dato: '' },
+    { nombre: 'Mati', texto: '', dato: '' },
+    { nombre: 'Nico', texto: '', dato: '' },
+    { nombre: 'César', texto: '', dato: '' },
     { nombre: 'Víctor', texto: '', dato: '' }
   ];
+  if (alumnos.every(a => !a.texto)) document.getElementById('alumnos').hidden = true;
   document.getElementById('tests').innerHTML = alumnos.map(a => `
     <figure class="t">
-      <p>${a.texto || 'Testimonio PENDIENTE: cómo estaba cuando arrancó y qué cambió, con sus palabras.'}</p>
-      <figcaption class="who"><span class="av" aria-hidden="true">${a.nombre[0]}</span><div><b>${a.nombre}</b><span>${a.dato || 'Objetivo · PENDIENTE'}</span></div></figcaption>
+      <p>${a.texto || 'Testimonio PENDIENTE: de dónde arrancó, qué logró y en cuánto tiempo, con sus palabras.'}</p>
+      <figcaption class="who"><span class="av" aria-hidden="true">${a.nombre[0]}</span><div><b>${a.nombre}</b><span>${a.dato || 'Logro · tiempo · PENDIENTE'}</span></div></figcaption>
     </figure>`).join('');
 
   const faqs = [
     ['¿El diagnóstico tiene costo?', 'No. Son 2 minutos, ves tu resultado al instante y no te compromete a nada.'],
-    ['¿Cuál es la diferencia entre el coaching y la comunidad?', 'En el coaching 1 a 1 te armo el plan, lo reviso y te acompaño por WhatsApp. En la comunidad aprendés a decidir tu propio entrenamiento con un programa base, clases y un grupo. El método es el mismo.'],
-    ['¿Necesito gimnasio?', 'No. Alcanza con una barra, un parque o tu casa. El plan se arma con lo que tengas.'],
-    ['¿Sirve si nunca hice calistenia?', 'Sí. Arrancamos desde tu nivel real, con progresiones que se adaptan a tu cuerpo.'],
-    ['¿Cuánto tiempo necesito por semana?', 'Entre 3 y 4 horas. Si tenés menos, el diagnóstico te lo dice y te muestra por dónde empezar.'],
+    ['No hago ni una dominada. ¿Llego?', 'Sí. Arrancás en la etapa de Reinicio, con variantes más fáciles y progresiones hasta llegar.'],
+    ['¿Necesito gimnasio o equipo?', 'No. Alcanza con una barra, una plaza o tu casa. El plan se arma con lo que tengas.'],
+    ['¿Cuánto tiempo le tengo que dedicar?', 'Entre 3 y 4 horas por semana. En semanas pesadas usás el plan B, de 25 a 35 minutos, o el C, de 10 a 20.'],
+    ['¿Y si viajo o tengo una semana complicada?', 'Bajás de plan en vez de cortar: una sesión de 25 a 35 minutos o una mínima de 10 a 20. Para eso existe el Sistema Semáforo.'],
+    ['¿Tengo que contar calorías?', 'No. Armás cada plato con tu mano: una palma de proteína, un puño de carbohidratos, un pulgar de grasa y medio plato de verduras.'],
+    ['¿Qué diferencia hay entre el coaching y la comunidad?', 'En el coaching 1 a 1 te armo el plan a partir de tus tests y lo reviso con vos. En la comunidad aprendés a decidir tu propio entrenamiento con un programa base, clases y un grupo.'],
+    ['¿Tengo que grabar videos?', 'Sí: los 9 tests de la calibración y los ejercicios que revisamos cada 2 semanas. Con el celular alcanza.'],
+    ['¿Y después de los 90 días?', 'Desde la llamada de inicio armamos tu mapa de 6 a 12 meses. Seguir es la siguiente etapa, no empezar de nuevo. Y el objetivo final es que aprendas a entrenarte solo.'],
+    ['¿Qué no incluye?', 'Una dieta cerrada con gramos y prohibiciones, o una rutina genérica en PDF. Tampoco es para quien busca un resultado rápido aunque no dure.'],
     ['¿Y si me duele algo?', 'Primero lo consultás con tu médico. Con su visto bueno, adaptamos el plan a eso.'],
-    ['¿Por qué me piden el WhatsApp?', 'Para mandarte tu diagnóstico y responder tus dudas. Sin llamadas que no pidas.'],
-    ['¿Cuánto cuesta?', 'Depende de la forma de trabajar. Te lo cuento después del diagnóstico, cuando sepamos cuál te sirve.']
+    ['¿Cuánto cuesta?', 'Te lo digo después del diagnóstico, cuando sepamos qué forma de trabajar te sirve. Es un solo precio, sin regateos.']
   ];
   document.getElementById('faqs').innerHTML = faqs.map(([q, r]) => `<details><summary>${q}</summary><p>${r}</p></details>`).join('');
 }
