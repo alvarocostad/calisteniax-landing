@@ -286,6 +286,22 @@ details p{padding:0 0 22px;color:var(--soft);max-width:38em}
 .end .cta{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.js .rv,.js .hero *{opacity:1!important;transform:none!important}}
 
+
+/* gimnasio vs calistenia */
+.vs{background:radial-gradient(90% 120% at 0% 0%,rgba(0,9,92,.55),transparent 60%),var(--bg)}
+.cmp{border-radius:24px;border:1px solid #2e3550;overflow:hidden}
+.cmp .row{display:grid;grid-template-columns:minmax(0,.7fr) minmax(0,1fr) minmax(0,1.1fr)}
+.cmp .row>*{padding:20px 24px;border-top:1px solid var(--line)}
+.cmp .row:first-child>*{border-top:0}
+.cmp .hd>*{font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--soft)}
+.cmp .hd .us{color:#fff;background:#00095c}
+.cmp .k{font-weight:700}
+.cmp .gy{color:var(--soft)}
+.cmp .cx{background:rgba(0,9,92,.35);color:#fff;font-weight:500}
+.cmp .cx::before{content:"✓ ";color:var(--cel);font-weight:900}
+.vs .nota{margin-top:24px;font-size:19px;max-width:40em;color:#d4d6df}
+@media(max-width:760px){.cmp .row{grid-template-columns:minmax(0,1fr)}.cmp .row>*{border-top:0;padding:8px 20px}.cmp .row{border-top:1px solid var(--line);padding:12px 0}.cmp .row:first-child{display:none}.cmp .gy::before{content:"Gimnasio sin plan: ";color:#6f7488;font-size:13px;display:block}.cmp .cx::before{content:"✓ CalisteniaX: ";display:block;font-size:13px}}
+
 /* cierre */
 .end{text-align:center;background:var(--azul);border:0}
 .end h2{font-size:clamp(46px,7.6vw,104px);letter-spacing:-.03em;line-height:.9}
@@ -364,6 +380,25 @@ footer a{text-decoration:none}footer a:hover{color:#fff}
   </div>
 </section>
 
+<section class="vs" aria-labelledby="t-vs">
+  <div class="wrap">
+    <div class="head">
+      <span class="tag">Por qué calistenia</span>
+      <h2 id="t-vs">El gimnasio no es el problema. Ir sin plan, sí.</h2>
+      <p>La mayoría paga la cuota, va dos semanas, hace máquinas sueltas y deja. No es falta de ganas: es que nadie te dijo qué hacer, ni te corrigió, ni te bajó la dosis cuando la semana se complicó.</p>
+    </div>
+    <div class="cmp" role="table" aria-label="Gimnasio sin plan comparado con calistenia con CalisteniaX">
+      <div class="row hd" role="row"><span role="columnheader"></span><span role="columnheader">Gimnasio sin plan</span><span class="us" role="columnheader">Calistenia con CalisteniaX</span></div>
+      <div class="row" role="row"><span class="k" role="cell">Dónde entrenás</span><span class="gy" role="cell">Donde está el gimnasio, en su horario y con el viaje</span><span class="cx" role="cell">En una barra, una plaza o tu casa, cuando te queda bien</span></div>
+      <div class="row" role="row"><span class="k" role="cell">Qué hacés cada día</span><span class="gy" role="cell">Máquinas sueltas o una rutina de internet</span><span class="cx" role="cell">Un plan por peldaños armado a partir de tus tests</span></div>
+      <div class="row" role="row"><span class="k" role="cell">Quién te corrige</span><span class="gy" role="cell">Nadie, o un profe con 30 personas a la vez</span><span class="cx" role="cell">Yo, revisando tus videos cada 2 semanas</span></div>
+      <div class="row" role="row"><span class="k" role="cell">Cuando la semana se complica</span><span class="gy" role="cell">Dejás de ir y volvés a cero</span><span class="cx" role="cell">Hacés la versión corta del plan, de 10 a 35 minutos</span></div>
+      <div class="row" role="row"><span class="k" role="cell">Qué construís</span><span class="gy" role="cell">Músculos sueltos, sin saber si estás mejorando</span><span class="cx" role="cell">Fuerza con tu propio cuerpo que se nota y que medís</span></div>
+    </div>
+    <p class="nota">Si ya vas al gimnasio y te funciona, seguí. Si lo dejaste más de una vez, el problema no eras vos: era no tener un plan hecho para tu vida.</p>
+  </div>
+</section>
+
 <section class="alt" aria-labelledby="t-pil">
   <div class="wrap">
     <div class="head">
@@ -419,7 +454,7 @@ footer a{text-decoration:none}footer a:hover{color:#fff}
         </ul></div>
         <div><h4>Tu plan</h4><ul>
           <li><b>Programa de 90 días</b><span>3 bloques de 4 semanas con tus ejercicios, series y descansos.</span></li>
-          <li><b>Progresiones por peldaños</b><span>El camino hacia tu dominada, tu muscle up o la skill que buscás.</span></li>
+          <li><b>Progresiones por peldaños</b><span>Desde tu primera flexión bien hecha hasta tu primera dominada, sin saltarte pasos.</span></li>
           <li><b>Plan para semanas difíciles</b><span>Versiones de 25 a 35 y de 10 a 20 minutos para no cortar nunca.</span></li>
           <li><b>Alimentación 80/20</b><span>Platos armados con tu mano, sin balanza ni prohibiciones.</span></li>
           <li><b>Biblioteca del movimiento</b><span>Cada ejercicio explicado en un solo lugar.</span></li>
@@ -491,7 +526,7 @@ footer a{text-decoration:none}footer a:hover{color:#fff}
         <li>Querés que alguien revise lo que hacés.</li>
       </ul></div>
       <div class="no"><h3><i>×</i>No es para vos si…</h3><ul>
-        <li>Buscás solo figuras sin construir la base.</li>
+        <li>Querés saltearte lo básico para llegar rápido a los movimientos difíciles.</li>
         <li>No podés dedicarle 3 o 4 horas por semana.</li>
         <li>No querés que nadie te haga seguimiento.</li>
         <li>Querés un resultado rápido aunque no dure.</li>
@@ -570,7 +605,7 @@ footer a{text-decoration:none}footer a:hover{color:#fff}
   document.querySelectorAll('a.wa-link').forEach(a => { a.href = WA; a.target = '_blank'; a.rel = 'noopener'; });
 
   // aparición al hacer scroll
-  const sel = '.head,.prin li,.pil li,.blk,.ends>div,.offer,.cols li,.story .photo,.tl2 li,.story blockquote,.steps li,.apply,.fit>div,.comm>div,.comm li,.faq details,.end h2,.end p,.end .cta,.strip li';
+  const sel = '.head,.prin li,.pil li,.blk,.ends>div,.offer,.cols li,.story .photo,.tl2 li,.story blockquote,.steps li,.apply,.fit>div,.comm>div,.comm li,.cmp .row,.vs .nota,.faq details,.end h2,.end p,.end .cta,.strip li';
   document.querySelectorAll(sel).forEach(el => {
     el.classList.add('rv');
     const sib = [...el.parentElement.children].filter(x => x.matches(sel));
