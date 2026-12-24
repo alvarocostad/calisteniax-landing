@@ -393,6 +393,11 @@ h2 .l2{display:block;margin-top:.06em;font-weight:500;text-transform:none;letter
 .head::before{content:"";position:absolute;left:-8%;top:-30%;width:60%;height:160%;background:radial-gradient(closest-side,rgba(59,99,255,.16),transparent);pointer-events:none;z-index:-1}
 .eye{letter-spacing:.32em}
 
+.c-more{margin-top:28px}.c-more ul{list-style:none;margin:12px 0 0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 24px}
+.c-more li{position:relative;padding-left:22px;color:var(--soft);font-size:16px}.c-more li::before{content:"+";position:absolute;left:0;color:var(--cel);font-weight:900}
+.swipe{display:none;font-size:13px;letter-spacing:.08em;color:var(--cel);margin:0 0 10px}
+@media(max-width:760px){.c-more ul{grid-template-columns:minmax(0,1fr)}.swipe{display:block}}
+@media(max-width:900px){.hero .photo .glass{display:none}.hero .photo img{object-position:50% 20%}}
 /* cierre */
 .end{text-align:center;background:radial-gradient(60% 80% at 50% 0%,rgba(141,180,255,.25),transparent 70%),var(--azul);overflow:hidden}
 .end h2{font-size:clamp(52px,9vw,140px);letter-spacing:-.045em;line-height:.86}
@@ -621,6 +626,7 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:60;opa
       <h2 id="t-ts"><span class="l1">Si te ves en alguno,</span> <span class="l2">esto es para vos.</span></h2>
       <p>Diez situaciones que escucho todas las semanas, y qué hacemos con cada una.</p>
     </div>
+    <p class="swipe">Deslizá para ver los 10 →</p>
     <div class="avs">
         <article class="av rv"><span class="av-n">01</span><h3>Oficina, 9 horas sentado</h3><p class="av-q">“Llegás a casa sin energía y el gimnasio te come dos horas que no tenés.”</p><p class="av-h"><b>Qué hacemos:</b> 3 sesiones de 45 minutos y 8.000 pasos por día, metidos en tu semana.</p><p class="av-r"><b>Lo posible en 90 días:</b> Más energía en el día y fuerza que sube cada semana.</p></article>
         <article class="av rv"><span class="av-n">02</span><h3>Viajás por trabajo</h3><p class="av-q">“Cada viaje te corta la racha y volvés a empezar de cero.”</p><p class="av-h"><b>Qué hacemos:</b> Plan A, B y C: la versión que entra en un hotel, una plaza o 20 minutos.</p><p class="av-r"><b>Lo posible en 90 días:</b> Sostener 3 sesiones por semana aunque estés afuera.</p></article>
@@ -749,7 +755,7 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:60;opa
       <p class="c-sub">El camino que vas a recorrer</p>
       <ol class="path">
         <li><b>Dominar los básicos</b><span>Flexiones, remos, sentadillas y plancha bien hechos, con la técnica que sostiene todo lo demás.</span></li>
-        <li><b>Tu primera dominada</b><span>De colgarte de la barra a subir limpio, paso a paso y sin saltarte escalones.</span></li>
+        <li><b>Tu primera dominada</b><span>De colgarte de la barra a subir limpio, paso a paso y sin saltarte ninguno.</span></li>
         <li><b>Pasar a habilidades</b><span>Cuándo estás listo para lo difícil y cómo progresar sin lesionarte ni estancarte.</span></li>
         <li><b>Aprender a decidir</b><span>Armar y ajustar tu entrenamiento y tu comida 80/20 según tus metas, por tu cuenta.</span></li>
       </ol>
@@ -758,6 +764,19 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:60;opa
         <div><b>Clases</b><span>Para entender cómo progresar y qué comer.</span></div>
         <div><b>Hábitos</b><span>Pensados para tu semana real.</span></div>
         <div><b>Grupo privado</b><span>Gente en el mismo camino que vos.</span></div>
+      </div>
+      <div class="c-more">
+        <p class="c-sub">Y mucho más que vamos a ir creando con la comunidad</p>
+        <ul>
+          <li>La técnica de los ejercicios más importantes, explicada paso a paso</li>
+          <li>Qué métodos de entrenamiento existen y cuándo conviene cada uno</li>
+          <li>Cómo planificar tu semana y ajustarla cuando se complica</li>
+          <li>Cómo hacer que la rutina sea divertida y no la abandones</li>
+          <li>Qué tener en cuenta para arrancar: calentar, cuántos días, cuánto descansar</li>
+          <li>Cómo ganar músculo con tu peso corporal y cuándo sumar dificultad</li>
+          <li>Cómo entrenar piernas sin máquinas</li>
+          <li>Cómo combinarlo con el gimnasio, correr o tu deporte</li>
+        </ul>
       </div>
       <div class="c-wait">
         <div><b>Próxima comunidad</b><span>Abre por tandas. Los de la lista entran primero y te aviso antes que a nadie.</span></div>
@@ -826,7 +845,8 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:60;opa
     <a class="brand" href="#inicio" aria-label="CalisteniaX, inicio"><img src="img/logo-blanco.png" alt="" width="28" height="22"><span>CalisteniaX</span></a>
     <nav aria-label="Pie">
       <a href="gratis/">Recursos gratis</a>
-      <a href="https://www.instagram.com/alvarocosta.fit/">Instagram</a>
+      <a href="https://www.instagram.com/alvarocosta.fit/" target="_blank" rel="noopener">Instagram</a>
+      <a href="https://www.linkedin.com/in/alvarocalistenia/" target="_blank" rel="noopener">LinkedIn</a>
       <a href="#">Política de privacidad</a>
       <a href="#">Términos</a>
     </nav>
@@ -899,6 +919,11 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:60;opa
     ['¿Tengo que grabar videos?', 'Sí: los 9 tests de la calibración y los ejercicios que revisamos cada semana en el chequeo. Con el celular alcanza.'],
     ['¿Qué diferencia hay entre el coaching, la comunidad y los recursos gratis?', 'En el coaching 1 a 1 te armo el plan a partir de tus tests y lo reviso con vos. En la comunidad aprendés a decidir tu propio entrenamiento con un programa base, clases y un grupo. Los recursos gratis son una carpeta de 21 días para arrancar por tu cuenta, dentro de la comunidad gratuita de WhatsApp.'],
     ['¿Y después de los 90 días?', 'Desde la llamada de inicio armamos tu mapa de 6 a 12 meses. Seguir es la siguiente etapa, no empezar de nuevo. El objetivo final es que aprendas a entrenarte solo.'],
+    ['¿Con calistenia se gana músculo?', 'Sí. La clave es que cada semana le sumes un poco de dificultad: más repeticiones, más lento o una variante más difícil. Comer suficiente proteína y dormir bien hacen el resto.'],
+    ['¿Cuántos días entreno al principio?', 'Con 3 días de cuerpo completo por semana y un día de descanso entre medio alcanza. Más no es mejor si todavía no lo podés sostener.'],
+    ['¿Y las piernas?', 'También se entrenan sin máquinas: sentadillas, estocadas, sentadilla búlgara y puente de glúteos, con progresiones como el resto.'],
+    ['¿Lo puedo combinar con el gimnasio, correr o mi deporte?', 'Sí. Armamos el plan alrededor de lo que ya hacés para que sume y no te deje fundido.'],
+    ['¿Es normal que me duela el cuerpo los primeros días?', 'El dolor muscular de los primeros días es normal y se va en 2 o 3 días. Si te duele una articulación, se para y se cambia el ejercicio.'],
     ['¿Y si me duele algo?', 'Primero lo consultás con tu médico. Con su visto bueno, adaptamos el plan a eso.']
   ];
   document.getElementById('faqs').innerHTML = faqs.map(([q, r]) => `<details><summary>${q}</summary><p>${r}</p></details>`).join('');
