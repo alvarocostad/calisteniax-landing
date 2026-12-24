@@ -4,14 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>CalisteniaX · Fuerza a largo plazo</title>
-<meta name="description" content="Coaching online de calistenia 1 a 1: calibración física, 90 días en 3 bloques y seguimiento personal. Empezá con el diagnóstico 1 a 1 gratis.">
+<meta name="description" content="Coaching online de calistenia 1 a 1 con Álvaro Costa: un plan de 90 días desde las bases, hecho para tu cuerpo y tu semana real. Empezá con el diagnóstico gratis o accedé a los recursos gratis.">
 <link rel="icon" href="favicon.ico" sizes="any">
 <link rel="icon" type="image/svg+xml" href="img/favicon.svg">
 <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
-<meta name="theme-color" content="#07080d">
+<meta name="theme-color" content="#06070b">
 <link rel="canonical" href="https://alvarocx.online/">
 <meta property="og:title" content="CalisteniaX · Fuerza a largo plazo">
-<meta property="og:description" content="Coaching online de calistenia 1 a 1. Empezá con el diagnóstico gratis de 2 minutos.">
+<meta property="og:description" content="Coaching online de calistenia 1 a 1. Dejá de arrancar de cero cada lunes.">
 <meta property="og:image" content="https://alvarocx.online/img/alvaro.jpg">
 <meta property="og:url" content="https://alvarocx.online/">
 <link rel="preload" href="fonts/CreatoDisplay-Black.otf" as="font" type="font/otf" crossorigin>
@@ -21,365 +21,412 @@
 @font-face{font-family:Creato;src:url(fonts/CreatoDisplay-Medium.otf);font-weight:500;font-display:swap}
 @font-face{font-family:Creato;src:url(fonts/CreatoDisplay-Bold.otf);font-weight:700;font-display:swap}
 @font-face{font-family:Creato;src:url(fonts/CreatoDisplay-Black.otf);font-weight:900;font-display:swap}
-:root{color-scheme:dark;--bg:#07080d;--bg2:#0e1018;--card:#12141d;--ink:#f2f3f7;--soft:#9a9fb2;--line:#232634;--cel:#8db4ff;--azul:#00095c}
+:root{color-scheme:dark;--bg:#06070b;--bg2:#0b0d14;--card:#10131c;--ink:#f3f4f8;--soft:#9298ad;--dim:#5f6478;--line:rgba(255,255,255,.08);--line2:rgba(141,180,255,.22);--cel:#8db4ff;--azul:#00095c;--el:#3b63ff;--ease:cubic-bezier(.2,.7,.2,1)}
 *{box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:70px;-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.6 Creato,"Helvetica Neue",Arial,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+html{scroll-behavior:smooth;scroll-padding-top:76px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.62 Creato,"Helvetica Neue",Arial,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
 img{max-width:100%;display:block}
 a{color:inherit}
-h1,h2,h3{margin:0;font-weight:900;line-height:.98}
-h2{font-size:clamp(36px,5.4vw,68px);text-transform:uppercase;letter-spacing:-.02em}
-h3{font-size:20px;line-height:1.2}
+h1,h2,h3,h4{margin:0;font-weight:900;line-height:.96}
+h2{font-size:clamp(40px,6.2vw,88px);text-transform:uppercase;letter-spacing:-.035em}
+h2 em{font-style:normal;color:var(--cel)}
+h3{font-size:21px;line-height:1.18}
 p,ul,ol,figure,blockquote{margin:0}
 ul,ol{padding:0;list-style:none}
-.wrap{max-width:1180px;margin:0 auto;padding:0 clamp(20px,5vw,48px)}
-section{padding:clamp(80px,11vw,140px) 0;border-top:1px solid var(--line)}
+.wrap{max-width:1240px;margin:0 auto;padding:0 clamp(20px,5vw,56px)}
+section{padding:clamp(96px,13vw,176px) 0;position:relative}
 .alt{background:var(--bg2)}
 .soft{color:var(--soft)}
-.tag{display:inline-block;font-size:13px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--cel);margin-bottom:20px}
-.head{max-width:780px;margin-bottom:clamp(44px,6vw,72px)}
-.head p{font-size:19px;margin-top:20px;color:var(--soft);max-width:36em}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:56px;padding:0 30px;border-radius:999px;background:#fff;color:#07080d;font-weight:700;font-size:17px;text-decoration:none;border:1.5px solid #fff;transition:transform .15s,opacity .15s;text-align:center}
-.btn:hover{transform:translateY(-1px);opacity:.9}
-.btn.cel{background:var(--cel);border-color:var(--cel);color:#00095c}
-.btn.ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.35)}
-a:focus-visible,summary:focus-visible{outline:3px solid var(--cel);outline-offset:3px}
-.micro{font-size:14px;margin-top:16px;color:var(--soft)}
+.eye{display:inline-flex;align-items:center;gap:12px;font-size:12px;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:var(--cel);margin-bottom:26px}
+.eye::before{content:"";width:28px;height:1px;background:currentColor;opacity:.7}
+.head{max-width:900px;margin-bottom:clamp(52px,7vw,88px)}
+.head p{font-size:clamp(18px,1.6vw,21px);margin-top:26px;color:var(--soft);max-width:34em;line-height:1.55}
+.btn{position:relative;overflow:hidden;display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:58px;padding:0 32px;border-radius:999px;background:#fff;color:#06070b;font-weight:700;font-size:16.5px;letter-spacing:.01em;text-decoration:none;border:1px solid #fff;transition:transform .25s var(--ease),box-shadow .25s,background .25s;text-align:center}
+.btn:hover{transform:translateY(-2px)}
+.btn .ar{transition:transform .25s var(--ease)}
+.btn:hover .ar{transform:translateX(4px)}
+.btn::after{content:"";position:absolute;top:0;bottom:0;left:-60%;width:40%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.5),transparent);transform:skewX(-20deg);transition:left .7s}
+.btn:hover::after{left:130%}
+.btn.cel{background:var(--cel);border-color:var(--cel);color:var(--azul);box-shadow:0 18px 50px -18px rgba(141,180,255,.7)}
+.btn.ghost{background:rgba(255,255,255,.02);color:#fff;border-color:rgba(255,255,255,.22)}
+.btn.ghost:hover{border-color:var(--cel);background:rgba(141,180,255,.06)}
+.btn.wa{background:#25d366;border-color:#25d366;color:#062b14}
+a:focus-visible,summary:focus-visible,button:focus-visible{outline:2px solid var(--cel);outline-offset:3px}
+.micro{font-size:14px;margin-top:18px;color:var(--soft)}
+.micro i{font-style:normal;color:var(--cel);padding:0 6px}
 
+/* progreso */
+.prog{position:fixed;left:0;top:0;height:2px;width:100%;transform-origin:0 50%;transform:scaleX(0);background:linear-gradient(90deg,var(--el),var(--cel));z-index:50}
 /* barra */
-.top{position:sticky;top:0;z-index:20;background:rgba(7,8,13,.85);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
-.top .wrap{display:flex;align-items:center;gap:32px;min-height:66px}
-.brand{display:inline-flex;align-items:center;gap:10px;text-decoration:none;font-weight:900;font-size:19px}
-.brand img{height:22px;width:auto;flex:none;display:block}
-.brand span{line-height:1;display:block;padding-top:2px}
-.top nav{display:flex;gap:28px;margin-left:auto;font-size:15px;font-weight:500}
-.top nav a{text-decoration:none;color:var(--soft)}.top nav a:hover{color:#fff}
-.top .btn{min-height:42px;padding:0 20px;font-size:15px;white-space:nowrap}
-@media(max-width:900px){.top nav{display:none}.top .btn{margin-left:auto}}
+.top{position:fixed;left:0;right:0;top:0;z-index:40;transition:background .35s,border-color .35s;border-bottom:1px solid transparent}
+.top.on{background:rgba(6,7,11,.78);backdrop-filter:blur(16px) saturate(140%);-webkit-backdrop-filter:blur(16px) saturate(140%);border-bottom-color:var(--line)}
+.top .wrap{display:flex;align-items:center;gap:28px;min-height:72px}
+.brand{display:inline-flex;align-items:center;gap:10px;text-decoration:none;font-weight:900;font-size:19px;letter-spacing:-.01em}
+.brand img{height:22px;width:auto;flex:none}
+.brand span{line-height:1;padding-top:2px}
+.top nav{display:flex;gap:30px;margin-left:auto;font-size:14.5px;font-weight:500}
+.top nav a{text-decoration:none;color:var(--soft);transition:color .2s;position:relative}
+.top nav a::after{content:"";position:absolute;left:0;right:0;bottom:-6px;height:1px;background:var(--cel);transform:scaleX(0);transform-origin:left;transition:transform .3s var(--ease)}
+.top nav a:hover{color:#fff}.top nav a:hover::after{transform:none}
+.free{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:700;color:#fff;text-decoration:none;padding:9px 16px;border-radius:999px;border:1px solid var(--line2);background:rgba(141,180,255,.06);white-space:nowrap;transition:border-color .25s,background .25s}
+.free i{width:7px;height:7px;border-radius:50%;background:#25d366;box-shadow:0 0 0 0 rgba(37,211,102,.6);animation:ping 2s infinite}
+.free:hover{border-color:var(--cel);background:rgba(141,180,255,.12)}
+.top .btn{min-height:42px;padding:0 20px;font-size:14.5px;white-space:nowrap}
+@media(max-width:1000px){.top nav{display:none}.free{margin-left:auto}}
+@media(max-width:420px){.top .wrap{gap:10px}.brand span{display:none}.free{padding:8px 12px;font-size:13px}.top .btn{padding:0 16px}}
 
 /* portada */
-.hero{padding:0;border:0;position:relative;overflow:hidden}
-.hero .wrap{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(24px,4vw,56px);align-items:center;min-height:min(88vh,820px);padding-top:clamp(40px,6vw,72px);padding-bottom:clamp(40px,6vw,72px)}
-.hero h1{font-size:clamp(58px,9.2vw,132px);text-transform:uppercase;letter-spacing:-.035em;line-height:.88}
-.hero h1 em{font-style:normal;color:#fff;background:#00095c;padding:0 .1em .02em;margin-left:-.04em;border-radius:.06em;box-shadow:0 0 0 1px rgba(141,180,255,.18),0 18px 60px -12px rgba(0,9,92,.9);display:inline-block}
-.hero .bajada{font-size:clamp(19px,1.8vw,22px);line-height:1.45;color:#c7cad6;max-width:25em;margin:30px 0 36px}
+.hero{padding:0;min-height:100svh;display:flex;align-items:center;overflow:hidden}
+.hero::before{content:"";position:absolute;width:1100px;height:1100px;right:-300px;top:-420px;background:radial-gradient(closest-side,rgba(59,99,255,.24),transparent);pointer-events:none}
+.hero::after{content:"";position:absolute;width:900px;height:900px;left:-380px;bottom:-520px;background:radial-gradient(closest-side,rgba(0,9,92,.75),transparent);pointer-events:none}
+.hero .wrap{position:relative;z-index:1;width:100%;display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:clamp(28px,5vw,72px);align-items:center;padding-top:clamp(110px,14vw,150px);padding-bottom:clamp(64px,8vw,96px)}
+.hero h1{font-size:clamp(56px,8.6vw,132px);text-transform:uppercase;letter-spacing:-.045em;line-height:.84}
+.hero h1 .ln{display:block;overflow:hidden;padding-bottom:.05em;white-space:nowrap}
+.hero h1 .ln>span{display:inline-block}
+.hero h1 em{font-style:normal;color:#fff;background:var(--azul);padding:0 .1em .02em;margin-left:-.04em;border-radius:.05em;box-shadow:0 0 0 1px rgba(141,180,255,.22);display:inline-block}
+.hero .bajada{font-size:clamp(19px,1.7vw,22px);line-height:1.5;color:#c5c9d6;max-width:27em;margin:34px 0 38px}
+.hero .bajada b{color:#fff;font-weight:500}
 .hero .cta{display:flex;flex-wrap:wrap;gap:12px}
-.hero .photo{position:relative;aspect-ratio:4/5;border-radius:20px;overflow:hidden;background:#111}
-.hero .photo img{width:100%;height:100%;object-fit:cover;filter:grayscale(1) contrast(1.1)}
-.hero .photo figcaption{position:absolute;left:0;right:0;bottom:0;padding:60px 20px 18px;background:linear-gradient(transparent,rgba(0,0,0,.85));font-size:14px;color:#d9dbe4}
-.hero .photo figcaption b{display:block;color:#fff;font-size:17px}
-@media(max-width:900px){.hero .wrap{grid-template-columns:minmax(0,1fr);min-height:0}.hero .photo{aspect-ratio:1/1;max-width:520px}}
+.hero .photo{position:relative;aspect-ratio:4/5;border-radius:26px;overflow:hidden;background:#111;box-shadow:0 60px 140px -50px rgba(0,9,92,1),0 0 0 1px rgba(141,180,255,.14)}
+.hero .photo img{width:100%;height:100%;object-fit:cover;filter:grayscale(1) contrast(1.12) brightness(.95);transform:scale(1.06)}
+.tint::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(170deg,transparent 45%,rgba(0,9,92,.7)),linear-gradient(0deg,rgba(0,9,92,.10),rgba(0,9,92,.10))}
+.hero figcaption{position:absolute;left:20px;right:20px;bottom:20px;z-index:2;display:flex;justify-content:space-between;align-items:flex-end;gap:12px;font-size:13px;color:#d9dbe4}
+.hero figcaption b{display:block;color:#fff;font-size:17px}
+.glass{position:absolute;z-index:3;left:18px;top:18px;padding:14px 18px;border-radius:16px;background:rgba(10,13,30,.62);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid rgba(141,180,255,.25);box-shadow:0 20px 50px -20px rgba(0,0,0,.8);font-size:13px;color:#c5c9d6;animation:float 6s ease-in-out infinite}
+.glass b{display:block;font-size:24px;color:#fff;line-height:1.05}
+.hero .scroll{position:absolute;left:50%;bottom:22px;z-index:2;transform:translateX(-50%);width:22px;height:36px;border-radius:12px;border:1px solid rgba(255,255,255,.25)}
+.hero .scroll::after{content:"";position:absolute;left:50%;top:7px;width:3px;height:7px;margin-left:-1.5px;border-radius:2px;background:#fff;animation:wheel 1.8s infinite}
+@media(max-width:900px){.hero{min-height:0}.hero .wrap{grid-template-columns:minmax(0,1fr)}.hero .photo{aspect-ratio:1/1.05;max-width:560px}.hero .scroll{display:none}}
 @media(max-width:520px){.hero .cta .btn{width:100%}}
-.strip{border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+/* franja de datos */
+.strip{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:rgba(255,255,255,.012)}
 .strip ul{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
-.strip li{padding:26px 20px;border-left:1px solid var(--line);font-size:15px;color:var(--soft)}
+.strip li{padding:30px 24px;border-left:1px solid var(--line);font-size:14px;color:var(--soft)}
 .strip li:first-child{border-left:0;padding-left:0}
-.strip b{display:block;color:#fff;font-size:19px;font-weight:900;text-transform:uppercase;letter-spacing:.01em}
-@media(max-width:760px){.strip ul{grid-template-columns:repeat(2,minmax(0,1fr))}.strip li:nth-child(3){border-left:0;padding-left:0}.strip li:nth-child(n+3){border-top:1px solid var(--line)}}
+.strip b{display:block;color:#fff;font-size:clamp(22px,2.4vw,30px);font-weight:900;text-transform:uppercase;letter-spacing:-.02em;line-height:1.05;margin-bottom:4px}
+@media(max-width:760px){.strip ul{grid-template-columns:repeat(2,minmax(0,1fr))}.strip li:nth-child(3){border-left:0;padding-left:0}.strip li:nth-child(n+3){border-top:1px solid var(--line)}.strip li{padding:24px 16px}}
 
-/* problema */
-.myths{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
-.myth{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:28px}
-.myth s{display:block;font-size:20px;font-weight:700;color:var(--soft);text-decoration-color:var(--cel);text-decoration-thickness:2px;line-height:1.3}
-.myth p{margin-top:16px;color:#d4d6df;font-size:16px}
-@media(max-width:860px){.myths{grid-template-columns:minmax(0,1fr)}}
+/* te suena */
+.mirror{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
+.chip{all:unset;box-sizing:border-box;cursor:pointer;display:flex;gap:18px;align-items:flex-start;padding:24px 26px;border-radius:20px;border:1px solid var(--line);background:var(--card);font-size:18px;line-height:1.4;color:#d6d9e3;transition:border-color .3s,background .3s,transform .3s var(--ease)}
+.chip:hover{border-color:rgba(141,180,255,.35);transform:translateY(-2px)}
+.chip .bx{flex:none;width:26px;height:26px;border-radius:8px;border:1.5px solid rgba(255,255,255,.25);display:grid;place-items:center;margin-top:1px;transition:.25s}
+.chip .bx svg{opacity:0;transform:scale(.4);transition:.25s var(--ease)}
+.chip[aria-pressed=true]{border-color:var(--cel);background:linear-gradient(160deg,rgba(0,9,92,.55),rgba(16,19,28,1) 70%);color:#fff}
+.chip[aria-pressed=true] .bx{background:var(--cel);border-color:var(--cel)}
+.chip[aria-pressed=true] .bx svg{opacity:1;transform:none}
+.chip:focus-visible{outline:2px solid var(--cel);outline-offset:3px}
+.verdict{margin-top:28px;display:flex;flex-wrap:wrap;gap:12px 28px;align-items:center;justify-content:space-between;padding:26px 30px;border-radius:20px;border:1px dashed rgba(255,255,255,.14);min-height:96px;transition:border-color .3s,background .3s}
+.verdict p{font-size:clamp(18px,1.8vw,22px);font-weight:700;max-width:34em;line-height:1.3}
+.verdict p span{color:var(--soft);font-weight:400}
+.verdict.on{border-style:solid;border-color:var(--line2);background:rgba(0,9,92,.35)}
+.verdict .btn{display:none}.verdict.on .btn{display:inline-flex}
+@media(max-width:760px){.mirror{grid-template-columns:minmax(0,1fr)}.chip{padding:20px;font-size:17px}.verdict{padding:22px}.verdict .btn{width:100%}}
 
-/* semana */
-.week{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:8px}
-.day{border:1px solid var(--line);border-radius:14px;padding:14px 12px;background:var(--card);display:flex;flex-direction:column;gap:6px;min-height:160px}
-.day .d{font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--soft)}
-.day .ev{font-size:14px;color:var(--soft);line-height:1.35}
-.day .pl{margin-top:auto;font-weight:700;font-size:15px;display:flex;align-items:center;gap:6px}
-.day .pl i{width:11px;height:11px;border-radius:50%;flex:none}
-.day.rest{background:transparent;border-style:dashed}
-.g{background:#5fd39a}.y{background:#f2c14e}.r{background:#ff8a80}
-.wsum{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px;margin-top:20px}
-.wsum div{border-radius:16px;padding:22px 24px;font-size:16px}
-.wsum .sin{border:1px solid var(--line);color:var(--soft)}
-.wsum .con{background:#fff;color:#07080d}
-.wsum b{display:block;font-size:28px;font-weight:900;text-transform:uppercase;margin-bottom:4px}
-.rule{margin-top:18px;font-size:15px;color:var(--soft)}
-@media(max-width:860px){.week{grid-template-columns:repeat(2,minmax(0,1fr))}.day{min-height:0}.week .day:last-child{grid-column:1/-1}.wsum{grid-template-columns:minmax(0,1fr)}}
+/* costo */
+.cost{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid var(--line)}
+.cost li{padding:40px 36px 8px 0;border-right:1px solid var(--line)}
+.cost li+li{padding-left:36px}
+.cost li:last-child{border-right:0}
+.cost .w{display:block;font-size:clamp(36px,3.7vw,56px);font-weight:900;text-transform:uppercase;letter-spacing:-.04em;line-height:.9;color:transparent;-webkit-text-stroke:1.2px rgba(255,255,255,.55);margin-bottom:26px}
+.cost b{display:block;font-size:20px;margin-bottom:8px;line-height:1.3}
+.cost p{color:var(--soft);font-size:16.5px}
+.flip{margin-top:clamp(52px,7vw,88px);font-size:clamp(26px,3.4vw,46px);font-weight:900;text-transform:uppercase;letter-spacing:-.025em;line-height:1.02;max-width:20em}
+.flip em{font-style:normal;color:var(--cel)}
+@media(max-width:860px){.cost{grid-template-columns:minmax(0,1fr)}.cost li,.cost li+li{padding:32px 0;border-right:0;border-bottom:1px solid var(--line)}}
 
-/* 90 días */
-.blocks{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
-.blk{border-radius:20px;padding:30px 28px;background:var(--card);border:1px solid var(--line);display:flex;flex-direction:column;gap:12px}
-.blk .when{font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--cel)}
-.blk h3{font-size:30px;font-weight:900;text-transform:uppercase;line-height:1}
+/* mecanismo: peldaños */
+.mech{background:radial-gradient(70% 60% at 85% 10%,rgba(59,99,255,.16),transparent 60%),var(--bg)}
+.stairs-wrap{border-radius:30px;border:1px solid var(--line2);background:linear-gradient(170deg,rgba(0,9,92,.45),rgba(11,13,20,.9) 55%);padding:clamp(22px,4.5vw,56px);overflow:hidden}
+.stairs-top{display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-between;align-items:flex-end;margin-bottom:clamp(30px,4vw,48px)}
+.stairs-top h3{font-size:clamp(24px,2.6vw,34px);text-transform:uppercase;letter-spacing:-.02em}
+.stairs-top p{color:var(--soft);font-size:15px;max-width:26em}
+.stairs{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:10px;align-items:end;height:clamp(400px,42vw,480px)}
+.st{position:relative;height:calc(28% + var(--k)*12%);border-radius:16px 16px 6px 6px;border:1px solid rgba(141,180,255,.22);background:linear-gradient(180deg,rgba(59,99,255,.20),rgba(0,9,92,.25));padding:14px 12px;display:flex;flex-direction:column;gap:6px;transform-origin:bottom}
+.js .st{transform:scaleY(.15);opacity:0;transition:transform 1s var(--ease),opacity .6s,background .4s,border-color .4s;transition-delay:calc(var(--k)*110ms)}
+.js .stairs.in .st{transform:none;opacity:1}
+.st:hover{background:linear-gradient(180deg,rgba(59,99,255,.42),rgba(0,9,92,.35));border-color:var(--cel)}
+.st .n{font-size:28px;font-weight:900;color:var(--cel);line-height:1}
+.st b{font-size:15px;line-height:1.2}
+.st span{font-size:13px;color:#aeb6cf;line-height:1.3}
+.st.goal{background:linear-gradient(180deg,var(--cel),#5d86ff);border-color:var(--cel);color:var(--azul)}
+.st.goal .n,.st.goal span{color:var(--azul)}
+@media(max-width:900px){.stairs{grid-template-columns:minmax(0,1fr);height:auto;gap:8px}.st{height:auto;display:grid;grid-template-columns:42px minmax(0,1fr);column-gap:12px;row-gap:2px;margin-left:calc(var(--k)*4%);border-radius:14px}.js .st{opacity:0;transform:translateX(-20px)}.js .stairs.in .st{opacity:1;transform:none}.st .n{grid-row:1 / span 2;align-self:center;font-size:24px}}
+.prin{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,3vw,40px);margin-top:clamp(64px,8vw,104px)}
+.prin li{border-top:1px solid rgba(255,255,255,.5);padding-top:24px}
+.prin b{display:block;font-size:clamp(22px,2.2vw,28px);font-weight:900;text-transform:uppercase;line-height:1.02;letter-spacing:-.01em}
+.prin p{margin-top:14px;color:var(--soft);font-size:16px}
+@media(max-width:860px){.prin{grid-template-columns:minmax(0,1fr);gap:30px}}
+
+/* gimnasio vs calistenia */
+.cmp{border-radius:26px;border:1px solid var(--line2);overflow:hidden;background:var(--card)}
+.cmp .row{display:grid;grid-template-columns:minmax(0,.7fr) minmax(0,1fr) minmax(0,1.1fr)}
+.cmp .row>*{padding:22px 26px;border-top:1px solid var(--line)}
+.cmp .row:first-child>*{border-top:0}
+.cmp .hd>*{font-size:12px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--soft)}
+.cmp .hd .us{color:#fff;background:var(--azul)}
+.cmp .k{font-weight:700}
+.cmp .gy{color:var(--dim);text-decoration:line-through;text-decoration-color:rgba(255,255,255,.18)}
+.cmp .cx{background:rgba(0,9,92,.38);color:#fff;font-weight:500}
+.cmp .cx::before{content:"✓ ";color:var(--cel);font-weight:900}
+.nota{margin-top:26px;font-size:19px;max-width:40em;color:#d4d6df}
+@media(max-width:760px){.cmp .row{grid-template-columns:minmax(0,1fr);padding:14px 0;border-top:1px solid var(--line)}.cmp .row>*{border-top:0;padding:6px 20px}.cmp .row:first-child{display:none}.cmp .row:nth-child(2){border-top:0}.cmp .gy::before{content:"Gimnasio sin plan: ";display:block;font-size:12px;color:var(--dim)}.cmp .cx{margin:4px 12px 0;border-radius:12px;padding:12px 14px}.cmp .cx::before{content:"✓ CalisteniaX";display:block;font-size:12px}}
+
+/* pilares */
+.pil{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.pil li{position:relative;border-radius:22px;overflow:hidden;background:var(--card);border:1px solid var(--line);padding:28px 26px 30px;min-height:340px;display:flex;flex-direction:column;transition:transform .4s var(--ease),border-color .4s,box-shadow .4s}
+.pil li:hover{transform:translateY(-6px);border-color:var(--line2);box-shadow:0 30px 70px -36px rgba(59,99,255,.7)}
+.pil .big{font-size:clamp(26px,2.4vw,34px);font-weight:900;text-transform:uppercase;line-height:.9;letter-spacing:-.025em}
+.pil .num{position:absolute;right:14px;top:4px;font-size:130px;font-weight:900;line-height:1;color:rgba(255,255,255,.035)}
+.pil p{margin-top:auto;color:#cfd2dc;font-size:16px;padding-top:28px}
+.pil small{display:block;margin-top:12px;color:var(--cel);font-size:13.5px;font-weight:700}
+@media(max-width:960px){.pil{grid-template-columns:repeat(2,minmax(0,1fr))}.pil li{min-height:270px}}
+@media(max-width:520px){.pil{grid-template-columns:minmax(0,1fr)}.pil li{min-height:0}}
+
+/* historia */
+.story{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(36px,7vw,110px);align-items:start}
+.story .photo{position:sticky;top:104px;aspect-ratio:4/5;border-radius:26px;overflow:hidden;box-shadow:0 60px 140px -50px rgba(0,9,92,1),0 0 0 1px rgba(141,180,255,.14)}
+.story .photo img{width:100%;height:100%;object-fit:cover;filter:grayscale(1) contrast(1.08)}
+.story .photo figcaption{position:absolute;left:18px;bottom:16px;z-index:2;font-size:13px;color:#d9dbe4}
+.tl{margin-top:40px;padding-left:30px;display:grid;gap:30px;position:relative}
+.tl::before{content:"";position:absolute;left:0;top:0;width:1px;height:100%;background:var(--line)}
+.tl::after{content:"";position:absolute;left:0;top:0;width:1px;height:100%;background:linear-gradient(var(--cel),var(--el));transform-origin:top;transform:scaleY(var(--p,0))}
+.tl li{position:relative}
+.tl li::before{content:"";position:absolute;left:-36px;top:5px;width:13px;height:13px;border-radius:50%;background:var(--bg);border:1.5px solid var(--cel);z-index:1}
+.tl li.hit::before{background:var(--cel);box-shadow:0 0 18px var(--cel)}
+.tl .w{font-size:12px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--cel)}
+.tl b{display:block;font-size:21px;margin:6px 0 4px}
+.tl p{color:var(--soft);font-size:16.5px}
+.quote{margin-top:44px;padding-top:34px;border-top:1px solid var(--line);font-size:clamp(24px,2.6vw,34px);font-weight:700;line-height:1.22;letter-spacing:-.015em}
+.quote::before{content:"“";display:block;font-size:80px;line-height:.6;color:var(--cel);font-weight:900;margin-bottom:6px}
+.sign{margin-top:18px;font-size:14px;color:var(--soft)}
+@media(max-width:860px){.story{grid-template-columns:minmax(0,1fr)}.story .photo{position:relative;top:0;max-width:440px}}
+
+/* cinta */
+.marq{overflow:hidden;background:var(--azul);padding:24px 0;border-top:1px solid rgba(141,180,255,.2);border-bottom:1px solid rgba(141,180,255,.2)}
+.marq .tr{display:flex;width:max-content;animation:marq 40s linear infinite}
+.marq span{font-weight:900;text-transform:uppercase;font-size:clamp(22px,3vw,40px);letter-spacing:-.015em;white-space:nowrap;padding-right:52px;color:#fff}
+.marq span i{font-style:normal;color:var(--cel);padding-left:52px}
+
+/* prueba */
+.numbers{padding:clamp(64px,8vw,104px) 0}
+.proof{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.proof li{padding:clamp(32px,4vw,52px) 20px;border-left:1px solid var(--line);text-align:center}
+.proof li:first-child{border-left:0}
+.proof b{display:block;font-size:clamp(52px,5.8vw,88px);white-space:nowrap;font-weight:900;letter-spacing:-.05em;line-height:.9;background:linear-gradient(180deg,#fff 30%,var(--cel));-webkit-background-clip:text;background-clip:text;color:transparent}
+.proof span{display:block;margin-top:14px;color:var(--soft);font-size:15px}
+@media(max-width:760px){.proof{grid-template-columns:minmax(0,1fr)}.proof li{border-left:0;border-top:1px solid var(--line)}.proof li:first-child{border-top:0}}
+
+/* coaching: bloques */
+.blocks{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.blk{position:relative;border-radius:22px;padding:30px 28px 32px;background:var(--card);border:1px solid var(--line);display:flex;flex-direction:column;gap:12px;overflow:hidden;transition:transform .4s var(--ease),border-color .4s}
+.blk:hover{transform:translateY(-6px);border-color:var(--line2)}
+.blk .bar{display:block;height:3px;border-radius:2px;background:var(--line);margin-bottom:12px;overflow:hidden}
+.blk .bar i{display:block;height:100%;width:var(--w);background:linear-gradient(90deg,var(--el),var(--cel))}
+.blk .when{font-size:12px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--cel)}
+.blk h3{font-size:clamp(26px,2.6vw,32px);font-weight:900;text-transform:uppercase;letter-spacing:-.02em;line-height:1}
 .blk p{color:var(--soft);font-size:16px}
-.ends{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px;margin-top:16px}
-.ends div{border-radius:16px;padding:22px 24px;border:1px dashed var(--line);font-size:16px;color:var(--soft)}
+.ends{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px;margin-top:12px}
+.ends div{border-radius:18px;padding:22px 26px;border:1px dashed rgba(255,255,255,.14);font-size:16px;color:var(--soft)}
 .ends b{display:block;color:#fff;font-size:17px;margin-bottom:4px}
 @media(max-width:860px){.blocks,.ends{grid-template-columns:minmax(0,1fr)}}
 
-/* stack */
-.stack{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
-.it{border:1px solid var(--line);border-radius:18px;padding:26px;background:var(--card);display:flex;flex-direction:column;gap:10px}
-.it .n{font-size:13px;font-weight:700;color:var(--cel);letter-spacing:.12em}
-.it p{color:var(--soft);font-size:16px}
-.it.bono{border-style:dashed;background:transparent}
-.it.bono .n::after{content:" · Bono"}
-@media(max-width:960px){.stack{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:560px){.stack{grid-template-columns:minmax(0,1fr)}}
-.sub2{font-size:clamp(22px,2.4vw,30px);text-transform:uppercase;margin-top:clamp(56px,7vw,88px)}
-.ppsc{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:32px}
-.ppsc li{border-top:2px solid #fff;padding-top:16px}
-.ppsc .k{font-size:46px;font-weight:900;line-height:.9;color:var(--cel)}
-.ppsc b{display:block;font-size:18px;margin:8px 0 2px}
-.ppsc p{font-size:15px;color:var(--soft)}
-@media(max-width:760px){.ppsc{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:24px}}
+/* oferta */
+.offer{margin-top:clamp(56px,7vw,96px);border-radius:30px;border:1px solid var(--line2);background:linear-gradient(165deg,#0f1638 0%,#0a0c16 55%);overflow:hidden;box-shadow:0 60px 160px -80px rgba(59,99,255,.6)}
+.offer .o-top{display:flex;flex-wrap:wrap;gap:22px 36px;align-items:flex-end;justify-content:space-between;padding:clamp(26px,4vw,52px);border-bottom:1px solid rgba(141,180,255,.14)}
+.offer .o-top h3{font-size:clamp(32px,4vw,56px);font-weight:900;text-transform:uppercase;line-height:.92;letter-spacing:-.03em}
+.offer .o-top p{color:var(--soft);margin-top:14px;max-width:34em}
+.badge{display:inline-block;font-size:11.5px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--azul);background:var(--cel);border-radius:999px;padding:7px 13px;margin-bottom:18px}
+.cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+.cols>div{padding:clamp(24px,3vw,42px);border-left:1px solid rgba(141,180,255,.12)}
+.cols>div:first-child{border-left:0}
+.cols h4{margin:0 0 20px;font-size:12px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--cel)}
+.cols li{padding:15px 0 15px 32px;position:relative;border-top:1px solid rgba(255,255,255,.06)}
+.cols li:first-child{border-top:0;padding-top:0}
+.cols li::before{content:"";position:absolute;left:0;top:18px;width:18px;height:18px;border-radius:50%;background:rgba(141,180,255,.14) url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'><path d='M6 12.5l4 4 8-9' fill='none' stroke='%238db4ff' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/></svg>") center/12px no-repeat}
+.cols li:first-child::before{top:3px}
+.cols li b{display:block;font-size:17px}
+.cols li span{display:block;color:var(--soft);font-size:15px;margin-top:3px}
+.offer .o-foot{display:flex;flex-wrap:wrap;gap:16px 26px;align-items:center;justify-content:space-between;padding:26px clamp(26px,4vw,52px);background:rgba(141,180,255,.05);border-top:1px solid rgba(141,180,255,.14)}
+.offer .o-foot p{color:#d4d6df;max-width:36em}
+@media(max-width:900px){.cols{grid-template-columns:minmax(0,1fr)}.cols>div{border-left:0;border-top:1px solid rgba(141,180,255,.12)}.cols>div:first-child{border-top:0}}
+@media(max-width:560px){.offer .btn{width:100%}}
 
-/* cómo aplicar */
-.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;counter-reset:s}
-.steps li{counter-increment:s;border-radius:20px;padding:30px 28px;background:var(--card);border:1px solid var(--line)}
-.steps li::before{content:"0" counter(s);display:block;font-weight:900;font-size:56px;line-height:1;color:var(--cel);margin-bottom:22px}
-.steps p{margin-top:10px;color:var(--soft);font-size:16px}
-.steps .opts{margin-top:14px;display:grid;gap:6px;font-size:15px}
-.steps .opts span{display:block;padding:10px 14px;border-radius:12px;border:1px solid var(--line);color:#d4d6df}
-@media(max-width:860px){.steps{grid-template-columns:minmax(0,1fr)}}
-.apply{margin-top:28px;display:flex;flex-wrap:wrap;gap:16px 24px;align-items:center;justify-content:space-between;border-radius:20px;padding:26px 30px;background:var(--azul)}
-.apply p{font-size:18px;font-weight:500;max-width:30em}
-.apply p span{display:block;font-size:15px;color:#bfc9f2;font-weight:400}
-
-/* para quién */
-.fit{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
-.fit>div{border-radius:20px;padding:clamp(26px,3vw,40px);background:var(--card);border:1px solid var(--line)}
-.fit .no{background:transparent}
-.alt .fit .no{background:transparent}
-.fit h3{margin-bottom:16px;font-size:24px;text-transform:uppercase;font-weight:900}
-.fit li{padding:12px 0 12px 30px;position:relative;border-top:1px solid var(--line)}
+/* riesgo */
+.safe{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(36px,6vw,96px);align-items:center}
+.safe .photo{position:relative;aspect-ratio:4/5;border-radius:26px;overflow:hidden;box-shadow:0 0 0 1px rgba(141,180,255,.14)}
+.safe .photo img{width:100%;height:100%;object-fit:cover;filter:grayscale(1) contrast(1.08)}
+.safe h2{margin-bottom:34px}
+.promise{display:grid;gap:12px}
+.promise li{display:grid;grid-template-columns:52px minmax(0,1fr);gap:18px;align-items:start;padding:22px 24px;border-radius:20px;background:var(--card);border:1px solid var(--line)}
+.promise .ic{width:52px;height:52px;border-radius:15px;display:grid;place-items:center;background:var(--azul);border:1px solid rgba(141,180,255,.3);color:var(--cel)}
+.promise b{display:block;font-size:19px;margin-bottom:4px}
+.promise p{color:var(--soft);font-size:16px}
+@media(max-width:860px){.safe{grid-template-columns:minmax(0,1fr)}.safe .photo{max-width:420px;aspect-ratio:1/1}}
+@media(max-width:520px){.promise li{grid-template-columns:minmax(0,1fr);gap:14px}}
+.fit{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:clamp(64px,8vw,104px)}
+.fit>div{border-radius:24px;padding:clamp(26px,3vw,42px);border:1px solid var(--line)}
+.fit .si{background:linear-gradient(165deg,#0f1638,#0a0c16 60%);border-color:var(--line2)}
+.fit .no{border-style:dashed;border-color:rgba(255,255,255,.14)}
+.fit h3{margin-bottom:18px;font-size:24px;text-transform:uppercase;font-weight:900;display:flex;align-items:center;gap:12px}
+.fit h3 i{font-style:normal;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;font-size:17px;background:var(--azul);color:#fff;flex:none}
+.fit .no h3 i{background:transparent;border:1px solid rgba(255,255,255,.2);color:var(--soft)}
+.fit li{padding:13px 0 13px 30px;position:relative;border-top:1px solid var(--line)}
 .fit li:first-child{border-top:0}
-.fit li::before{position:absolute;left:0;top:11px;font-weight:900}
+.fit li::before{position:absolute;left:0;top:12px;font-weight:900}
 .fit .si li::before{content:"✓";color:var(--cel)}
 .fit .no li{color:var(--soft)}
-.fit .no li::before{content:"×";font-size:20px;top:7px}
+.fit .no li::before{content:"×";font-size:20px;top:8px}
 @media(max-width:760px){.fit{grid-template-columns:minmax(0,1fr)}}
 
-/* comunidad */
-.comm{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center}
-.comm ul{border-top:1px solid var(--line)}
-.comm li{padding:18px 0;border-bottom:1px solid var(--line);display:grid;grid-template-columns:150px minmax(0,1fr);gap:16px}
-.comm li span{color:var(--soft);font-size:16px}
-@media(max-width:860px){.comm{grid-template-columns:minmax(0,1fr)}.comm li{grid-template-columns:minmax(0,1fr);gap:2px}}
+/* pasos */
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;counter-reset:s;position:relative}
+.steps li{counter-increment:s;position:relative;border-radius:22px;padding:30px 28px;background:var(--card);border:1px solid var(--line)}
+.steps li::before{content:"0" counter(s);width:64px;height:64px;border-radius:50%;display:grid;place-items:center;font-weight:900;font-size:22px;background:var(--azul);color:#fff;border:1px solid rgba(141,180,255,.3);margin-bottom:26px;position:relative;z-index:1}
+.steps p{margin-top:10px;color:var(--soft);font-size:16px}
+.steps .opts{margin-top:16px;display:grid;gap:8px}
+.steps .opts a{display:flex;align-items:center;gap:10px;padding:12px 14px;border-radius:12px;border:1px solid var(--line);color:#fff;text-decoration:none;font-weight:700;font-size:15px;transition:border-color .25s,background .25s}
+.steps .opts a:hover{border-color:var(--cel);background:rgba(141,180,255,.06)}
+@media(min-width:861px){.steps::before{content:"";position:absolute;left:60px;right:60px;top:62px;height:1px;background:linear-gradient(90deg,var(--azul),var(--el),var(--azul))}}
+@media(max-width:860px){.steps{grid-template-columns:minmax(0,1fr)}}
+.apply{margin-top:14px;display:flex;flex-wrap:wrap;gap:16px 26px;align-items:center;justify-content:space-between;border-radius:22px;padding:28px 32px;background:linear-gradient(120deg,var(--azul),#0b1a7a);border:1px solid rgba(141,180,255,.3)}
+.apply p{font-size:20px;font-weight:700;max-width:30em}
+.apply p span{display:block;font-size:15px;color:#bfc9f2;font-weight:400}
+@media(max-width:560px){.apply{padding:24px}.apply .btn{width:100%}}
 
-/* quién soy */
-.yo .wrap{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(36px,6vw,96px);align-items:center}
-.yo .photo{aspect-ratio:4/5;border-radius:20px;overflow:hidden}
-.yo .photo img{width:100%;height:100%;object-fit:cover;filter:grayscale(1) contrast(1.05)}
-.yo blockquote{font-size:clamp(24px,2.7vw,34px);font-weight:700;line-height:1.25;letter-spacing:-.01em;margin-top:28px}
-.yo p{margin-top:22px;font-size:18px;color:var(--soft);max-width:32em}
-@media(max-width:860px){.yo .wrap{grid-template-columns:minmax(0,1fr)}.yo .photo{max-width:420px}}
+/* comunidad */
+.comm{border-radius:30px;border:1px solid var(--line2);background:radial-gradient(110% 120% at 100% 0%,rgba(59,99,255,.2),transparent 55%),var(--card);padding:clamp(24px,5vw,64px)}
+.live{display:inline-flex;align-items:center;gap:10px;font-size:12px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--cel)}
+.live i{width:8px;height:8px;border-radius:50%;background:#25d366;animation:ping 2s infinite}
+.comm h2{margin-top:22px}
+.c-name{font-weight:900;font-size:clamp(20px,2.2vw,26px);margin-top:18px}
+.c-lead{font-size:18px;margin-top:12px;max-width:44em}
+.c-sub{margin:48px 0 16px;font-size:12px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--soft)}
+.path{counter-reset:p;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.path li{counter-increment:p;padding:22px 20px;border-radius:18px;background:rgba(5,7,42,.7);border:1px solid #232a58;transition:transform .3s,border-color .3s}
+.path li:hover{transform:translateY(-4px);border-color:var(--cel)}
+.path li::before{content:"0" counter(p);display:block;font-weight:900;font-size:28px;color:var(--cel);margin-bottom:10px}
+.path b{display:block;font-size:18px;margin-bottom:6px}
+.path span{color:var(--soft);font-size:15px}
+.c-inc{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:28px;padding-top:28px;border-top:1px solid var(--line)}
+.c-inc b{display:flex;align-items:center;gap:10px;font-size:16px}
+.c-inc b::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--cel);box-shadow:0 0 12px var(--cel)}
+.c-inc span{display:block;color:var(--soft);font-size:15px;margin-top:4px}
+.c-wait{margin-top:36px;display:flex;flex-wrap:wrap;gap:20px 40px;align-items:center;justify-content:space-between;padding:26px 30px;border-radius:20px;background:linear-gradient(120deg,var(--azul),#0b1a7a);border:1px solid rgba(141,180,255,.35)}
+.c-wait b{display:block;font-size:22px;font-weight:900}
+.c-wait span{color:#d4d6df;font-size:16px}
+.c-wait .micro{color:#c9d2f6}
+@media(max-width:960px){.path,.c-inc{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.path,.c-inc{grid-template-columns:minmax(0,1fr)}.c-wait{padding:22px}.c-cta,.c-cta .btn{width:100%}}
+
+/* recursos gratis */
+.gift{background:radial-gradient(70% 100% at 100% 0%,rgba(37,211,102,.08),transparent 60%),radial-gradient(80% 120% at 0% 100%,rgba(59,99,255,.18),transparent 60%),linear-gradient(180deg,#05072a,#06070b);border-top:1px solid rgba(141,180,255,.14)}
+.gbox{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,6vw,88px);align-items:center}
+.pill{display:inline-flex;gap:8px;align-items:center;font-size:12px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:#062b14;background:#25d366;border-radius:999px;padding:7px 13px;margin-bottom:24px}
+.gbox .lead{font-size:19px;color:#d4d6df;margin:24px 0 32px;max-width:30em}
+.gbox .ctas{display:flex;flex-wrap:wrap;gap:12px}
+.folder{position:relative;margin-top:14px;padding:28px;border-radius:26px;background:linear-gradient(160deg,rgba(16,22,60,.9),rgba(8,10,24,.9));border:1px solid var(--line2);box-shadow:0 50px 120px -50px rgba(59,99,255,.6)}
+.folder::before{content:"";position:absolute;left:28px;top:-14px;width:120px;height:28px;border-radius:12px 12px 0 0;background:#141b48;border:1px solid var(--line2);border-bottom:0}
+.folder h4{font-size:13px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--cel);margin-bottom:16px}
+.folder ol{counter-reset:f;display:grid;gap:8px}
+.folder li{counter-increment:f;display:flex;gap:14px;align-items:center;padding:12px 14px;border-radius:12px;background:rgba(255,255,255,.03);border:1px solid rgba(255,255,255,.06);font-size:15.5px;transition:transform .3s var(--ease),border-color .3s}
+.folder li:hover{transform:translateX(6px);border-color:var(--line2)}
+.folder li::before{content:"0" counter(f);font-weight:900;color:var(--cel);font-size:15px;width:24px;flex:none}
+.folder li small{margin-left:auto;color:var(--dim);font-size:12px;white-space:nowrap}
+@media(max-width:860px){.gbox{grid-template-columns:minmax(0,1fr)}.gbox .ctas .btn{flex:1 1 100%}}
+@media(max-width:420px){.folder{padding:20px}.folder li small{display:none}}
 
 /* preguntas */
 .faq .wrap{display:grid;grid-template-columns:minmax(0,.75fr) minmax(0,1.25fr);gap:clamp(32px,6vw,96px)}
 details{border-bottom:1px solid var(--line)}
 details:first-child{border-top:1px solid var(--line)}
-summary{cursor:pointer;list-style:none;padding:22px 44px 22px 0;font-weight:700;font-size:18px;position:relative}
+summary{cursor:pointer;list-style:none;padding:24px 48px 24px 0;font-weight:700;font-size:18px;position:relative;transition:color .2s}
+summary:hover{color:var(--cel)}
 summary::-webkit-details-marker{display:none}
-summary::after{content:"+";position:absolute;right:4px;top:14px;font-size:28px;font-weight:400;color:var(--cel);transition:transform .2s}
+summary::after{content:"+";position:absolute;right:4px;top:16px;font-size:28px;font-weight:400;color:var(--cel);transition:transform .3s var(--ease)}
 details[open] summary::after{transform:rotate(45deg)}
-details p{padding:0 0 22px;color:var(--soft);max-width:38em}
+details p{padding:0 0 24px;color:var(--soft);max-width:38em}
 @media(max-width:860px){.faq .wrap{grid-template-columns:minmax(0,1fr)}}
 
 
-/* principios */
-.prin{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
-.prin li{border-top:2px solid #fff;padding-top:22px}
-.prin b{display:block;font-size:clamp(24px,2.4vw,30px);font-weight:900;text-transform:uppercase;line-height:1.02}
-.prin p{margin-top:14px;color:var(--soft);font-size:16px}
-@media(max-width:860px){.prin{grid-template-columns:minmax(0,1fr);gap:28px}}
-/* pilares */
-.pil{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
-.pil li{position:relative;border-radius:20px;overflow:hidden;background:var(--card);border:1px solid var(--line);padding:26px 24px 28px;min-height:330px;display:flex;flex-direction:column}
-.pil .big{font-size:clamp(26px,2.5vw,34px);font-weight:900;text-transform:uppercase;line-height:.9;letter-spacing:-.02em}
-.pil .num{position:absolute;right:16px;top:8px;font-size:120px;font-weight:900;line-height:1;color:rgba(255,255,255,.04)}
-.pil p{margin-top:auto;color:#d4d6df;font-size:16px;padding-top:28px}
-.pil small{display:block;margin-top:10px;color:var(--cel);font-size:14px;font-weight:700}
-@media(max-width:960px){.pil{grid-template-columns:repeat(2,minmax(0,1fr))}.pil li{min-height:260px}}
-@media(max-width:520px){.pil{grid-template-columns:minmax(0,1fr)}.pil li{min-height:0}}
-/* oferta premium */
-.offer{border-radius:28px;border:1px solid #2e3550;background:linear-gradient(160deg,#0f1530 0%,#0a0c16 55%);overflow:hidden}
-.offer .top2{display:flex;flex-wrap:wrap;gap:20px 32px;align-items:flex-end;justify-content:space-between;padding:clamp(28px,4vw,48px);border-bottom:1px solid #232a44}
-.offer .top2 h3{font-size:clamp(30px,3.6vw,48px);font-weight:900;text-transform:uppercase;line-height:.95}
-.offer .top2 p{color:var(--soft);margin-top:12px;max-width:34em}
-.badge2{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#00095c;background:var(--cel);border-radius:999px;padding:6px 12px;margin-bottom:16px}
-.cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
-.cols>div{padding:clamp(24px,3vw,40px);border-left:1px solid #232a44}
-.cols>div:first-child{border-left:0}
-.cols h4{margin:0 0 18px;font-size:13px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--cel)}
-.cols li{padding:14px 0 14px 30px;position:relative;border-top:1px solid #1c2238}
-.cols li:first-child{border-top:0;padding-top:0}
-.cols li:first-child::before{top:-1px}
-.cols li::before{content:"✓";position:absolute;left:0;top:13px;color:var(--cel);font-weight:900}
-.cols li b{display:block;font-size:17px}
-.cols li span{display:block;color:var(--soft);font-size:15px;margin-top:2px}
-.offer .foot{display:flex;flex-wrap:wrap;gap:16px 24px;align-items:center;justify-content:space-between;padding:24px clamp(28px,4vw,48px);background:rgba(141,180,255,.06);border-top:1px solid #232a44}
-.offer .foot p{color:#d4d6df;max-width:36em}
-@media(max-width:900px){.cols{grid-template-columns:minmax(0,1fr)}.cols>div{border-left:0;border-top:1px solid #232a44}.cols>div:first-child{border-top:0}}
-/* historia */
-.story{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(36px,6vw,96px);align-items:start}
-.story .photo{position:sticky;top:96px;aspect-ratio:4/5;border-radius:20px;overflow:hidden}
-.story .photo img{width:100%;height:100%;object-fit:cover;filter:grayscale(1) contrast(1.05)}
-.tl2{margin-top:36px;border-left:2px solid var(--line);padding-left:26px;display:grid;gap:26px}
-.tl2 li{position:relative}
-.tl2 li::before{content:"";position:absolute;left:-33px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--bg2);border:2px solid var(--cel)}
-.tl2 li.hit::before{background:var(--cel)}
-.tl2 .w{font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--cel)}
-.tl2 b{display:block;font-size:20px;margin:4px 0 4px}
-.tl2 p{color:var(--soft);font-size:16px}
-.story blockquote{margin-top:36px;font-size:clamp(22px,2.4vw,30px);font-weight:700;line-height:1.25}
-@media(max-width:860px){.story{grid-template-columns:minmax(0,1fr)}.story .photo{position:static;max-width:420px}}
+/* resultados de alumnos (se activa con permiso) */
+.res .grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.rcard{border-radius:24px;border:1px solid var(--line2,#2e3550);background:linear-gradient(180deg,rgba(59,99,255,.10),transparent 60%),var(--card);padding:28px;display:flex;flex-direction:column;gap:14px}
+.rcard .big{font-weight:900;font-size:clamp(36px,4vw,52px);line-height:.95;letter-spacing:-.03em;background:linear-gradient(180deg,#fff 30%,var(--cel));-webkit-background-clip:text;background-clip:text;color:transparent}
+.rcard p{color:var(--soft);margin:0}
+.rcard .who{margin-top:auto;padding-top:14px;border-top:1px solid var(--line);font-size:15px}
+.rcard .who b{color:#fff}
+.rcard img{width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:16px}
+.rcard blockquote{margin:0;font-size:17px;color:#e6e8f0}
+.rcard blockquote.pend{color:#f5c84c;font-size:14px;border:1px dashed #f5c84c;border-radius:10px;padding:8px 10px}
+.res .nota{margin-top:22px;font-size:14px;color:var(--soft)}
+@media(max-width:900px){.res .grid3{grid-template-columns:minmax(0,1fr)}}
 
 
-/* ===== animaciones ===== */
-@keyframes up{from{opacity:0;transform:translateY(40px)}to{opacity:1;transform:none}}
-@keyframes zoomin{from{opacity:0;transform:scale(1.08)}to{opacity:1;transform:none}}
-@keyframes glow{0%,100%{box-shadow:0 0 0 1px rgba(141,180,255,.18),0 18px 60px -12px rgba(0,9,92,.9)}50%{box-shadow:0 0 0 1px rgba(141,180,255,.4),0 18px 80px -8px rgba(59,99,255,.55)}}
-@keyframes marq{to{transform:translateX(-50%)}}
-@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(37,211,102,.55)}70%{box-shadow:0 0 0 16px rgba(37,211,102,0)}100%{box-shadow:0 0 0 0 rgba(37,211,102,0)}}
-.js .hero .tag,.js .hero h1 .ln,.js .hero .bajada,.js .hero .cta,.js .hero .micro{opacity:0;animation:up .9s cubic-bezier(.2,.7,.2,1) forwards}
-.hero h1 .ln{display:block}
-.js .hero h1 .ln:nth-child(1){animation-delay:.08s}.js .hero h1 .ln:nth-child(2){animation-delay:.2s}.js .hero h1 .ln:nth-child(3){animation-delay:.32s}
-.js .hero .tag{animation-delay:0s}.js .hero .bajada{animation-delay:.45s}.js .hero .cta{animation-delay:.58s}.js .hero .micro{animation-delay:.7s}
-.js .hero .photo{opacity:0;animation:zoomin 1.3s cubic-bezier(.2,.7,.2,1) .15s forwards}
-.hero h1 em{animation:glow 4s ease-in-out 1.2s infinite}
-.hero .photo img{transition:transform .2s linear;will-change:transform}
-.js .rv{opacity:0;transform:translateY(34px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1);transition-delay:calc(var(--i,0)*90ms)}
-.js .rv.in{opacity:1;transform:none}
-.pil li,.blk,.steps li,.fit>div,.offer,.cols li{transition:transform .35s cubic-bezier(.2,.7,.2,1),border-color .35s,box-shadow .35s}
-.pil li:hover,.blk:hover,.steps li:hover{transform:translateY(-6px);border-color:#3a4570;box-shadow:0 24px 60px -30px rgba(59,99,255,.6)}
-.btn{position:relative;overflow:hidden}
-.btn::after{content:"";position:absolute;top:0;bottom:0;left:-60%;width:40%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.45),transparent);transform:skewX(-20deg);transition:left .6s}
-.btn:hover::after{left:120%}
-.tl2{position:relative;border-left-color:transparent}
-.tl2::after{content:"";position:absolute;left:-2px;top:0;width:2px;height:100%;background:linear-gradient(var(--cel),#3b63ff);transform-origin:top;transform:scaleY(var(--prog,0));transition:transform .15s linear}
-.tl2::before{content:"";position:absolute;left:-2px;top:0;width:2px;height:100%;background:var(--line)}
-/* cinta */
-.marq{overflow:hidden;border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:#00095c;padding:22px 0}
-.marq .tr{display:flex;width:max-content;animation:marq 38s linear infinite}
-.marq span{font-weight:900;text-transform:uppercase;font-size:clamp(22px,3vw,38px);letter-spacing:-.01em;white-space:nowrap;padding-right:48px;color:#fff}
-.marq span i{font-style:normal;color:var(--cel);padding-left:48px}
-/* pasos con línea */
-.steps{position:relative}
-.steps li{position:relative;padding-top:34px}
-.steps li::before{width:64px;height:64px;border-radius:50%;display:grid;place-items:center;font-size:24px;background:#00095c;color:#fff;border:1px solid #2e3a7a;margin-bottom:24px}
-.steps .opts a{display:flex;align-items:center;gap:10px;padding:12px 14px;border-radius:12px;border:1px solid var(--line);color:#fff;text-decoration:none;font-weight:700;transition:border-color .25s,background .25s}
-.steps .opts a:hover{border-color:var(--cel);background:rgba(141,180,255,.06)}
-.steps .opts svg{flex:none}
-@media(min-width:861px){.steps::before{content:"";position:absolute;left:60px;right:60px;top:66px;height:2px;background:linear-gradient(90deg,#00095c,#3b63ff,#00095c);opacity:.7}}
-/* para quién, más premium */
-.fit .si{background:linear-gradient(160deg,#0f1530,#0a0c16 60%);border-color:#2e3550}
-.fit .no{border-style:dashed}
-.fit h3{display:flex;align-items:center;gap:12px}
-.fit h3 i{font-style:normal;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;font-size:18px;background:#00095c;color:#fff}
-.fit .no h3 i{background:transparent;border:1px solid var(--line);color:var(--soft)}
-/* comunidad en tarjeta */
-.comm{border-radius:28px;border:1px solid #2e3550;background:radial-gradient(120% 140% at 100% 0%,rgba(59,99,255,.18),transparent 55%),var(--card);padding:clamp(28px,5vw,64px)}
-.comm li b{display:flex;align-items:center;gap:10px}
-.comm li b::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--cel);box-shadow:0 0 12px var(--cel)}
-/* whatsapp */
-.btn.wa{background:#25d366;border-color:#25d366;color:#062b14}
-.wa-float{position:fixed;right:20px;bottom:20px;z-index:30;width:60px;height:60px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 12px 30px -8px rgba(0,0,0,.6);animation:pulse 2.4s infinite;transition:transform .2s}
-.wa-float:hover{transform:scale(1.08)}
-.wa-float span{position:absolute;right:72px;white-space:nowrap;background:#fff;color:#07080d;font-weight:700;font-size:14px;padding:8px 12px;border-radius:10px;opacity:0;transform:translateX(8px);transition:.25s;pointer-events:none}
-.wa-float:hover span{opacity:1;transform:none}
-.end .cta{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.js .rv,.js .hero *{opacity:1!important;transform:none!important}}
-
-
-/* gimnasio vs calistenia */
-.vs{background:radial-gradient(90% 120% at 0% 0%,rgba(0,9,92,.55),transparent 60%),var(--bg)}
-.cmp{border-radius:24px;border:1px solid #2e3550;overflow:hidden}
-.cmp .row{display:grid;grid-template-columns:minmax(0,.7fr) minmax(0,1fr) minmax(0,1.1fr)}
-.cmp .row>*{padding:20px 24px;border-top:1px solid var(--line)}
-.cmp .row:first-child>*{border-top:0}
-.cmp .hd>*{font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--soft)}
-.cmp .hd .us{color:#fff;background:#00095c}
-.cmp .k{font-weight:700}
-.cmp .gy{color:var(--soft)}
-.cmp .cx{background:rgba(0,9,92,.35);color:#fff;font-weight:500}
-.cmp .cx::before{content:"✓ ";color:var(--cel);font-weight:900}
-.vs .nota{margin-top:24px;font-size:19px;max-width:40em;color:#d4d6df}
-@media(max-width:760px){.cmp .row{grid-template-columns:minmax(0,1fr)}.cmp .row>*{border-top:0;padding:8px 20px}.cmp .row{border-top:1px solid var(--line);padding:12px 0}.cmp .row:first-child{display:none}.cmp .gy::before{content:"Gimnasio sin plan: ";color:#6f7488;font-size:13px;display:block}.cmp .cx::before{content:"✓ CalisteniaX: ";display:block;font-size:13px}}
-
-
-/* ===== nivel premium ===== */
-.top .free{font-size:14px;font-weight:700;color:var(--cel);text-decoration:none;margin-left:24px;padding:8px 14px;border-radius:999px;border:1px solid rgba(141,180,255,.35);transition:background .25s,border-color .25s;white-space:nowrap}
-.top .free:hover{background:rgba(141,180,255,.1);border-color:var(--cel)}
-@media(max-width:900px){.top .free{margin-left:auto;margin-right:8px;padding:7px 10px;font-size:13px}.top .free+.btn{margin-left:0}}
-@media(max-width:380px){.top .free{font-size:12px;padding:6px 8px}}
-/* fotos con tinte de marca */
-.hero .photo::before,.story .photo::after{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(165deg,rgba(0,9,92,.0) 30%,rgba(0,9,92,.55) 100%),linear-gradient(0deg,rgba(59,99,255,.10),rgba(59,99,255,.10))}
-.hero .photo figcaption{z-index:2}
-.story .photo{position:sticky}
-.hero .photo,.story .photo{box-shadow:0 40px 120px -40px rgba(0,9,92,.9),0 0 0 1px rgba(141,180,255,.12)}
-/* brillo de fondo en la portada */
-.hero::before{content:"";position:absolute;width:900px;height:900px;right:-260px;top:-320px;background:radial-gradient(closest-side,rgba(59,99,255,.22),transparent);pointer-events:none}
-.hero::after{content:"";position:absolute;width:700px;height:700px;left:-300px;bottom:-380px;background:radial-gradient(closest-side,rgba(0,9,92,.6),transparent);pointer-events:none}
-.hero .wrap{position:relative;z-index:1}
-/* grano sutil */
-body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:60;opacity:.05;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>")}
-/* recursos gratis */
-.free-sec{background:radial-gradient(80% 120% at 100% 0%,rgba(59,99,255,.20),transparent 60%),linear-gradient(180deg,#05072a,#07080d)}
-.rg{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center}
-.rg h2 em{font-style:normal;color:var(--cel)}
-.rg .lead{font-size:19px;color:#d4d6df;margin:22px 0 30px;max-width:30em}
-.rg .ctas{display:flex;flex-wrap:wrap;gap:12px}
-.rg ol{counter-reset:r;display:grid;gap:10px}
-.rg li{counter-increment:r;display:grid;grid-template-columns:52px minmax(0,1fr);gap:16px;align-items:center;padding:16px 18px;border-radius:16px;background:rgba(14,18,54,.7);border:1px solid #232a58;transition:transform .3s,border-color .3s}
-.rg li:hover{transform:translateX(6px);border-color:var(--cel)}
-.rg li::before{content:"0" counter(r);font-weight:900;font-size:22px;color:var(--cel)}
-.rg li::before{grid-row:1 / span 2;align-self:center}
-.rg li b,.rg li span{grid-column:2}
-.rg li{row-gap:2px}
-.rg li b{display:block;font-size:17px}
-.rg li span{color:var(--soft);font-size:15px}
-.rg .pill{display:inline-flex;gap:8px;align-items:center;font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#062b14;background:#25d366;border-radius:999px;padding:6px 12px;margin-bottom:20px}
-@media(max-width:860px){.rg{grid-template-columns:minmax(0,1fr)}}
-
-
-/* comunidad estilo ecosistema */
-.comm2{border-radius:28px;border:1px solid #2e3550;background:radial-gradient(110% 120% at 100% 0%,rgba(59,99,255,.20),transparent 55%),var(--card);padding:clamp(28px,5vw,64px)}
-.c-head{max-width:46em}
-.live{display:inline-flex;align-items:center;gap:10px;font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--cel)}
-.live i{width:8px;height:8px;border-radius:50%;background:#25d366;box-shadow:0 0 0 0 rgba(37,211,102,.6);animation:pulse 2s infinite}
-@keyframes pulse{70%{box-shadow:0 0 0 10px rgba(37,211,102,0)}100%{box-shadow:0 0 0 0 rgba(37,211,102,0)}}
-.c-name{font-weight:900;font-size:clamp(20px,2.4vw,26px);color:#fff;margin-top:14px}
-.c-lead{font-size:18px;margin:14px 0 0}
-.c-sub{margin:44px 0 16px;font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--soft)}
-.path{counter-reset:p;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;position:relative}
-.path li{counter-increment:p;position:relative;padding:22px 20px;border-radius:18px;background:rgba(5,7,42,.7);border:1px solid #232a58;transition:transform .3s,border-color .3s}
-.path li:hover{transform:translateY(-4px);border-color:var(--cel)}
-.path li::before{content:"0" counter(p);display:block;font-weight:900;font-size:28px;color:var(--cel);margin-bottom:10px}
-.path li b{display:block;font-size:18px;margin-bottom:6px}
-.path li span{color:var(--soft);font-size:15px}
-.c-inc{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:28px;padding-top:28px;border-top:1px solid var(--line)}
-.c-inc b{display:flex;align-items:center;gap:10px;font-size:16px}
-.c-inc b::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--cel);box-shadow:0 0 12px var(--cel)}
-.c-inc span{display:block;color:var(--soft);font-size:15px;margin-top:4px}
-.c-wait{margin-top:36px;display:flex;flex-wrap:wrap;gap:20px 40px;align-items:center;justify-content:space-between;padding:26px 28px;border-radius:20px;background:linear-gradient(120deg,#00095c,#0b1a7a);border:1px solid rgba(141,180,255,.35)}
-.c-wait b{display:block;font-size:22px;font-weight:900}
-.c-wait span{color:#d4d6df;font-size:16px}
-.c-wait .micro{margin-top:10px}
-@media(max-width:960px){.path,.c-inc{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:560px){.path,.c-inc{grid-template-columns:minmax(0,1fr)}.c-wait{padding:22px}.c-cta,.c-cta .btn{width:100%}.c-cta .btn{justify-content:center}}
+/* te suena: 10 avatares */
+.avs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.av{position:relative;border-radius:22px;padding:26px 26px 24px;background:linear-gradient(var(--card),var(--card)) padding-box,linear-gradient(140deg,rgba(141,180,255,.55),rgba(141,180,255,.06) 40%,rgba(59,99,255,.35)) border-box;border:1px solid transparent;transition:transform .35s,box-shadow .35s}
+.av:hover{transform:translateY(-4px);box-shadow:0 30px 80px -40px rgba(59,99,255,.7)}
+.av-n{position:absolute;top:22px;right:24px;font-weight:900;font-size:14px;letter-spacing:.14em;color:var(--cel);opacity:.7}
+.av h3{font-size:22px;margin:0 40px 12px 0;text-transform:uppercase;letter-spacing:-.01em}
+.av-q{font-size:18px;color:#e9ebf3;margin:0 0 14px;font-style:italic}
+.av-h,.av-r{font-size:15px;color:var(--soft);margin:0 0 8px}
+.av-h b,.av-r b{color:#fff}
+.av-r{margin:12px 0 0;padding-top:12px;border-top:1px solid var(--line)}
+.av-r b{color:var(--cel)}
+.tesuena .nota{margin-top:22px;font-size:14px;color:var(--soft);max-width:60em}
+.ts-cta{margin-top:30px;display:flex;flex-wrap:wrap;gap:14px 20px;align-items:center}
+@media(max-width:760px){.avs{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;margin:0 calc(-1 * clamp(20px,5vw,56px));padding:4px clamp(20px,5vw,56px) 14px;scrollbar-width:none}.avs::-webkit-scrollbar{display:none}.av{flex:0 0 84%;scroll-snap-align:center}}
+/* toque VIP: brillo que pasa por el botón principal */
+.btn.cel{position:relative;overflow:hidden}
+.btn.cel::after{content:"";position:absolute;top:0;bottom:0;width:40%;left:-60%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.55),transparent);transform:skewX(-20deg);animation:shine 5s ease-in-out infinite}
+@keyframes shine{0%,70%{left:-60%}100%{left:130%}}
+@media(prefers-reduced-motion:reduce){.btn.cel::after{animation:none;display:none}}
 
 /* cierre */
-.end{text-align:center;background:var(--azul);border:0}
-.end h2{font-size:clamp(46px,7.6vw,104px);letter-spacing:-.03em;line-height:.9}
-.end p{margin:24px auto 36px;max-width:30em;font-size:19px;color:#c9d2f6}
+.end{text-align:center;background:radial-gradient(60% 80% at 50% 0%,rgba(141,180,255,.25),transparent 70%),var(--azul);overflow:hidden}
+.end h2{font-size:clamp(52px,9vw,140px);letter-spacing:-.045em;line-height:.86}
+.end p{margin:28px auto 38px;max-width:30em;font-size:20px;color:#c9d2f6}
 .end .cta{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
 .end .micro{color:#aab5e8}
 .end .micro a{color:#fff;text-underline-offset:4px}
-footer{color:var(--soft);padding:32px 0;font-size:14px;border-top:1px solid var(--line)}
+@media(max-width:520px){.end .cta .btn{width:100%}}
+footer{color:var(--soft);padding:36px 0 100px;font-size:14px;border-top:1px solid var(--line)}
 footer .wrap{display:flex;flex-wrap:wrap;gap:16px 32px;align-items:center;justify-content:space-between}
-footer .brand{color:#fff}
 footer nav{display:flex;flex-wrap:wrap;gap:12px 24px}
 footer a{text-decoration:none}footer a:hover{color:#fff}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn,summary::after{transition:none}}
+
+/* whatsapp flotante */
+.wa-float{position:fixed;right:20px;bottom:20px;z-index:30;width:58px;height:58px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 14px 34px -10px rgba(0,0,0,.7);animation:pulse 2.6s infinite;transition:transform .25s}
+.wa-float:hover{transform:scale(1.08)}
+.wa-float span{position:absolute;right:70px;white-space:nowrap;background:#fff;color:#06070b;font-weight:700;font-size:14px;padding:8px 12px;border-radius:10px;opacity:0;transform:translateX(8px);transition:.25s;pointer-events:none}
+.wa-float:hover span{opacity:1;transform:none}
+
+/* grano */
+body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:60;opacity:.045;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>")}
+
+/* animaciones */
+@keyframes rise{from{transform:translateY(105%)}to{transform:none}}
+@keyframes up{from{opacity:0;transform:translateY(30px)}to{opacity:1;transform:none}}
+@keyframes zoomin{from{opacity:0;transform:scale(1.06)}to{opacity:1;transform:none}}
+@keyframes marq{to{transform:translateX(-50%)}}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+@keyframes wheel{0%{opacity:0;transform:translateY(0)}30%{opacity:1}100%{opacity:0;transform:translateY(12px)}}
+@keyframes ping{0%{box-shadow:0 0 0 0 rgba(37,211,102,.6)}70%{box-shadow:0 0 0 9px rgba(37,211,102,0)}100%{box-shadow:0 0 0 0 rgba(37,211,102,0)}}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(37,211,102,.5)}70%{box-shadow:0 0 0 16px rgba(37,211,102,0)}100%{box-shadow:0 0 0 0 rgba(37,211,102,0)}}
+.js .hero h1 .ln>span{transform:translateY(105%);animation:rise 1.1s var(--ease) forwards}
+.js .hero h1 .ln:nth-child(2)>span{animation-delay:.1s}.js .hero h1 .ln:nth-child(3)>span{animation-delay:.2s}
+.js .hero .eye,.js .hero .bajada,.js .hero .cta,.js .hero .micro{opacity:0;animation:up .9s var(--ease) forwards}
+.js .hero .eye{animation-delay:0s}.js .hero .bajada{animation-delay:.4s}.js .hero .cta{animation-delay:.52s}.js .hero .micro{animation-delay:.64s}
+.js .hero .photo{opacity:0;animation:zoomin 1.4s var(--ease) .15s forwards}
+.js .rv{opacity:0;transform:translateY(30px);transition:opacity 1s var(--ease),transform 1s var(--ease);transition-delay:calc(var(--i,0)*80ms)}
+.js .rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}.js .rv,.js .hero *,.js .st{opacity:1!important;transform:none!important}}
 </style>
 </head>
 <body>
+<div class="prog" aria-hidden="true"></div>
 
 <header class="top">
   <div class="wrap">
@@ -387,11 +434,11 @@ footer a{text-decoration:none}footer a:hover{color:#fff}
     <nav aria-label="Principal">
       <a href="#metodo">Método</a>
       <a href="#historia">Quién soy</a>
-      <a href="#incluye">Coaching 1 a 1</a>
+      <a href="#coaching">Coaching 1 a 1</a>
       <a href="#comunidad">Comunidad</a>
       <a href="#preguntas">Preguntas</a>
     </nav>
-    <a class="free" href="#recursos">Recursos gratis</a>
+    <a class="free" href="gratis/"><i></i>Recursos gratis</a>
     <a class="btn quiz" href="#">Aplicar</a>
   </div>
 </header>
@@ -401,54 +448,108 @@ footer a{text-decoration:none}footer a:hover{color:#fff}
 <section class="hero" id="inicio">
   <div class="wrap">
     <div>
-      <span class="tag">Coaching online de calistenia</span>
-      <h1><span class="ln">Fuerza</span><span class="ln">a largo</span><span class="ln"><em>plazo.</em></span></h1>
-      <p class="bajada">Coaching online de calistenia 1 a 1. Un plan de 90 días construido desde las bases, hecho para tu cuerpo y tu semana, y yo revisando cada paso con vos.</p>
+      <span class="eye">Coaching online de calistenia · Solo por aplicación</span>
+      <h1><span class="ln"><span>Fuerza</span></span><span class="ln"><span>a largo</span></span><span class="ln"><span><em>plazo.</em></span></span></h1>
+      <p class="bajada">Dejá de arrancar de cero cada lunes. Te armo un <b>plan de 90 días desde las bases</b>, hecho para tu cuerpo y tu semana real, y lo reviso con vos paso a paso.</p>
       <div class="cta">
-        <a class="btn cel quiz" href="#">Aplicar al coaching 1 a 1 →</a>
-        <a class="btn ghost" href="#comunidad">Ver la comunidad</a>
+        <a class="btn cel quiz" href="#">Aplicar al coaching 1 a 1 <span class="ar">→</span></a>
+        <a class="btn ghost" href="gratis/">Acceder a los recursos gratis</a>
       </div>
-      <p class="micro">Solo por aplicación. Empieza con un diagnóstico 1 a 1 gratis de 2 minutos.</p>
+      <p class="micro">Diagnóstico 1 a 1 gratis<i>·</i>2 minutos<i>·</i>sin compromiso</p>
     </div>
-    <figure class="photo">
-      <img src="img/alvaro.jpg" alt="Álvaro Costa, coach de CalisteniaX, en una barra de calistenia al aire libre" width="1000" height="1250" fetchpriority="high">
-      <figcaption><b>Álvaro Costa</b>Coach de calistenia · CalisteniaX</figcaption>
+    <figure class="photo tint">
+      <img src="img/alvaro.jpg" alt="Álvaro Costa, coach de CalisteniaX, haciendo fondos en las paralelas de una plaza" width="1000" height="1250" fetchpriority="high">
+      <div class="glass"><b>+60</b>personas ya empezaron conmigo</div>
+      <figcaption><span><b>Álvaro Costa</b>Coach de calistenia · CalisteniaX</span><span>@alvarocosta.fit</span></figcaption>
     </figure>
   </div>
+  <span class="scroll" aria-hidden="true"></span>
 </section>
 
 <div class="strip">
   <div class="wrap">
     <ul>
-      <li><b>+60 personas</b>Ya empezaron conmigo</li>
-      <li><b>+150.000</b>Me siguen en redes</li>
-      <li><b>90 días 1 a 1</b>Plan y seguimiento personal</li>
-      <li><b>Sin gimnasio</b>Barra, plaza o tu casa</li>
+      <li><b class="count">+60</b>Personas ya empezaron conmigo</li>
+      <li><b class="count">+150.000</b>Personas me siguen en redes</li>
+      <li><b>90 días</b>Plan y seguimiento 1 a 1</li>
+      <li><b>Sin gimnasio</b>Una barra, una plaza o tu casa</li>
     </ul>
   </div>
 </div>
 
-<section id="metodo" aria-labelledby="t-dolor">
+<section aria-labelledby="t-suena">
   <div class="wrap">
     <div class="head">
-      <span class="tag">Por qué no avanzás</span>
-      <h2 id="t-dolor">No te faltan ganas. Te faltan las bases.</h2>
-      <p>La mayoría entrena con rutinas sueltas, se apura y a las pocas semanas vuelve a cero. A mí me pasó. Por eso todo lo que hago con mis alumnos sale de tres principios.</p>
+      <span class="eye">¿Te suena?</span>
+      <h2 id="t-suena">Arrancás con todo. Y a las tres semanas, <em>otra vez a cero.</em></h2>
+      <p>Tocá las que te pasan. Es la forma más rápida de saber si esta página es para vos.</p>
+    </div>
+    <div class="mirror" id="mirror">
+      <button class="chip" type="button" aria-pressed="false"><span class="bx"><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="#00095c" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Arrancás fuerte el lunes y para el jueves la semana ya te ganó.</button>
+      <button class="chip" type="button" aria-pressed="false"><span class="bx"><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="#00095c" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Seguís rutinas de internet que no están hechas para tu nivel.</button>
+      <button class="chip" type="button" aria-pressed="false"><span class="bx"><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="#00095c" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>No te sale una dominada y sentís que esto no es para vos.</button>
+      <button class="chip" type="button" aria-pressed="false"><span class="bx"><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="#00095c" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Te apuraste, te dolió algo y tuviste que parar.</button>
+      <button class="chip" type="button" aria-pressed="false"><span class="bx"><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="#00095c" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Entrenás, pero no sabés si de verdad estás mejorando.</button>
+      <button class="chip" type="button" aria-pressed="false"><span class="bx"><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="#00095c" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Cada enero te prometés que este año sí.</button>
+    </div>
+    <div class="verdict" id="verdict" aria-live="polite">
+      <p id="vtext">Tocá las que te pasan. <span>Ninguna respuesta es mala.</span></p>
+      <a class="btn cel quiz" href="#">Ver qué me está frenando <span class="ar">→</span></a>
+    </div>
+  </div>
+</section>
+
+<section class="alt" aria-labelledby="t-costo">
+  <div class="wrap">
+    <div class="head">
+      <span class="eye">Lo que cuesta seguir igual</span>
+      <h2 id="t-costo">El problema no es este mes. Es repetirlo todos los años.</h2>
+    </div>
+    <ol class="cost">
+      <li><span class="w">Tiempo</span><b>Cada vez que volvés a cero, perdés lo que ya habías ganado.</b><p>Semanas de esfuerzo que se van porque el plan no aguantó una semana complicada.</p></li>
+      <li><span class="w">Cuerpo</span><b>Apurarte sin bases termina en dolor.</b><p>A mí me pasó: me lesioné por ego, primero el pie y después la mano, y estuve un año parado.</p></li>
+      <li><span class="w">Confianza</span><b>Cada abandono te convence de que no sos constante.</b><p>Y no es verdad. Nadie sostiene un plan que no está hecho para su vida.</p></li>
+    </ol>
+    <p class="flip">No te falta disciplina. <em>Te falta un sistema que aguante tus semanas malas.</em></p>
+  </div>
+</section>
+
+<section class="mech" id="metodo" aria-labelledby="t-bases">
+  <div class="wrap">
+    <div class="head">
+      <span class="eye">El método CalisteniaX</span>
+      <h2 id="t-bases">No te faltan ganas. Te faltan <em>las bases.</em></h2>
+      <p>Todo lo que hago sale de una idea simple: subir de a un peldaño. No pasás al siguiente hasta dominar el anterior. Así no te lesionás, no te estancás y lo que ganás se queda.</p>
+    </div>
+    <div class="stairs-wrap">
+      <div class="stairs-top">
+        <h3>Ejemplo real: tu primera dominada</h3>
+        <p>Siete peldaños, del primer día colgado de la barra a tu primera repetición limpia. Cada uno tiene una marca clara para pasar al siguiente.</p>
+      </div>
+      <ol class="stairs" id="stairs">
+        <li class="st" style="--k:0"><span class="n">1</span><b>Colgado pasivo</b><span>Pasás con 30 s sin soltarte</span></li>
+        <li class="st" style="--k:1"><span class="n">2</span><b>Dominadas escapulares</b><span>3 × 8 limpias</span></li>
+        <li class="st" style="--k:2"><span class="n">3</span><b>Remos australianos</b><span>3 × 10 con el cuerpo horizontal</span></li>
+        <li class="st" style="--k:3"><span class="n">4</span><b>Dominada sentado</b><span>3 × 8 usando poco las piernas</span></li>
+        <li class="st" style="--k:4"><span class="n">5</span><b>Aguante arriba</b><span>3 aguantes de 10 s</span></li>
+        <li class="st" style="--k:5"><span class="n">6</span><b>Negativas</b><span>3 × 5 bajadas de 3 a 5 s</span></li>
+        <li class="st goal" style="--k:6"><span class="n">7</span><b>Tu primera dominada</b><span>Una repetición limpia</span></li>
+      </ol>
     </div>
     <ul class="prin">
       <li><b>Técnica antes que acrobacia.</b><p>Primero aprendés a moverte bien. Después llegan los movimientos difíciles, y llegan para quedarse.</p></li>
-      <li><b>Progresión antes que ego.</b><p>Avanzás por peldaños: no pasás al siguiente hasta dominar el anterior. Así no te lesionás ni te estancás.</p></li>
-      <li><b>Un plan para tu vida real.</b><p>Tu entrenamiento se arma con tus horarios, tu lugar y tu nivel. Si la semana se complica, el plan se adapta.</p></li>
+      <li><b>Progresión antes que ego.</b><p>Avanzás por peldaños. Es exactamente lo que no hice yo, y por eso me lesioné.</p></li>
+      <li><b>Un plan para tu vida real.</b><p>Se arma con tus horarios, tu lugar y tu nivel. Si la semana se complica, el plan se achica, no se corta.</p></li>
     </ul>
   </div>
 </section>
 
-<section class="vs" aria-labelledby="t-vs">
+<section class="alt" aria-labelledby="t-vs">
   <div class="wrap">
     <div class="head">
-      <span class="tag">Por qué calistenia</span>
+      <span class="eye">Por qué calistenia</span>
       <h2 id="t-vs">El gimnasio no es el problema. Ir sin plan, sí.</h2>
-      <p>La mayoría paga la cuota, va dos semanas, hace máquinas sueltas y deja. No es falta de ganas: es que nadie te dijo qué hacer, ni te corrigió, ni te bajó la dosis cuando la semana se complicó.</p>
+      <p>La mayoría paga la cuota, va dos semanas, hace máquinas sueltas y deja. No es falta de ganas: nadie le dijo qué hacer, nadie la corrigió y nadie le bajó la dosis cuando la semana se complicó.</p>
     </div>
     <div class="cmp" role="table" aria-label="Gimnasio sin plan comparado con calistenia con CalisteniaX">
       <div class="row hd" role="row"><span role="columnheader"></span><span role="columnheader">Gimnasio sin plan</span><span class="us" role="columnheader">Calistenia con CalisteniaX</span></div>
@@ -462,12 +563,12 @@ footer a{text-decoration:none}footer a:hover{color:#fff}
   </div>
 </section>
 
-<section class="alt" aria-labelledby="t-pil">
+<section aria-labelledby="t-pil">
   <div class="wrap">
     <div class="head">
-      <span class="tag">El método CalisteniaX</span>
-      <h2 id="t-pil">Un método. Cuatro pilares.</h2>
-      <p>El resultado no sale solo del entrenamiento. Trabajamos las cuatro cosas que deciden si cambiás o no.</p>
+      <span class="eye">Cuatro pilares</span>
+      <h2 id="t-pil">El resultado no sale solo de entrenar.</h2>
+      <p>Trabajamos las cuatro cosas que deciden si cambiás o no.</p>
     </div>
     <ol class="pil">
       <li><span class="num">1</span><span class="big">Entrenar</span><p>Tu plan por peldaños, a partir de tus tests: empuje, tracción, piernas y core.<small>3 a 4 sesiones por semana</small></p></li>
@@ -478,36 +579,76 @@ footer a{text-decoration:none}footer a:hover{color:#fff}
   </div>
 </section>
 
-<section id="coaching" aria-labelledby="t-90">
+<section class="alt" id="historia" aria-labelledby="t-yo">
+  <div class="wrap story">
+    <figure class="photo tint"><img src="img/alvaro-parada-de-manos.jpg" alt="Álvaro Costa haciendo una parada de manos sobre paralelas de madera" width="1200" height="1500" loading="lazy"></figure>
+    <div>
+      <span class="eye">Quién te entrena</span>
+      <h2 id="t-yo">Soy Álvaro. Y también me salteé las bases.</h2>
+      <ol class="tl" id="tl">
+        <li><span class="w">Desde los 10 años</span><b>Rugby</b><p>Toda mi vida hice deporte.</p></li>
+        <li><span class="w">2020</span><b>Descubro la calistenia</b><p>Arranqué entrenando en grupo con amigos y me enganché.</p></li>
+        <li><span class="w">El error</span><b>Me lesioné por ego</b><p>Quise ir más rápido de lo que mi cuerpo podía. Primero el pie, después la mano.</p></li>
+        <li><span class="w">Un año parado</span><b>Mi peor momento físico</b><p>Casi 10 kilos de más, y me costaban hasta las versiones más fáciles de los ejercicios.</p></li>
+        <li><span class="w">La vuelta</span><b>Instructorado y método propio</b><p>Entendí qué me había fallado y armé un método por peldaños: técnica antes que acrobacia, progresión antes que ego.</p></li>
+        <li class="hit"><span class="w">Hoy</span><b>+60 personas ya empezaron conmigo</b><p>Y más de 150.000 personas me siguen en redes.</p></li>
+      </ol>
+      <p class="quote">No aparento perfección: muestro evolución. Armé CalisteniaX para que no pierdas el tiempo que perdí yo.</p>
+      <p class="sign">Álvaro Costa · Fundador de CalisteniaX</p>
+    </div>
+  </div>
+</section>
+
+<div class="marq" aria-hidden="true"><div class="tr"><span>Técnica antes que acrobacia<i>✕</i></span><span>Progresión antes que ego<i>✕</i></span><span>Fuerza a largo plazo<i>✕</i></span><span>Técnica antes que acrobacia<i>✕</i></span><span>Progresión antes que ego<i>✕</i></span><span>Fuerza a largo plazo<i>✕</i></span><span>Técnica antes que acrobacia<i>✕</i></span><span>Progresión antes que ego<i>✕</i></span><span>Fuerza a largo plazo<i>✕</i></span><span>Técnica antes que acrobacia<i>✕</i></span><span>Progresión antes que ego<i>✕</i></span><span>Fuerza a largo plazo<i>✕</i></span></div></div>
+
+
+
+
+<section class="tesuena" id="te-suena" aria-labelledby="t-ts">
   <div class="wrap">
     <div class="head">
-      <span class="tag">Coaching 1 a 1</span>
+      <span class="eye">¿Te suena?</span>
+      <h2 id="t-ts">Si te ves en alguno, <em>esto es para vos.</em></h2>
+      <p>Diez situaciones que escucho todas las semanas, y qué hacemos con cada una.</p>
+    </div>
+    <div class="avs">
+        <article class="av rv"><span class="av-n">01</span><h3>Oficina, 9 horas sentado</h3><p class="av-q">“Llegás a casa sin energía y el gimnasio te come dos horas que no tenés.”</p><p class="av-h"><b>Qué hacemos:</b> 3 sesiones de 45 minutos y 8.000 pasos por día, metidos en tu semana.</p><p class="av-r"><b>Lo posible en 90 días:</b> Más energía en el día y fuerza que sube cada semana.</p></article>
+        <article class="av rv"><span class="av-n">02</span><h3>Viajás por trabajo</h3><p class="av-q">“Cada viaje te corta la racha y volvés a empezar de cero.”</p><p class="av-h"><b>Qué hacemos:</b> Plan A, B y C: la versión que entra en un hotel, una plaza o 20 minutos.</p><p class="av-r"><b>Lo posible en 90 días:</b> Sostener 3 sesiones por semana aunque estés afuera.</p></article>
+        <article class="av rv"><span class="av-n">03</span><h3>Arrancás de cero</h3><p class="av-q">“No te sale ni una flexión y te da vergüenza empezar.”</p><p class="av-h"><b>Qué hacemos:</b> Arrancás en el escalón 1: pared, mesa, rodillas. Nadie salta pasos.</p><p class="av-r"><b>Lo posible en 90 días:</b> Subir 2 o 3 escalones en cada movimiento.</p></article>
+        <article class="av rv"><span class="av-n">04</span><h3>Siempre abandonás</h3><p class="av-q">“Arrancás con todo y a las 3 semanas lo dejás.”</p><p class="av-h"><b>Qué hacemos:</b> Un plan corto para la semana mala: bajás la dosis en vez de cortar.</p><p class="av-r"><b>Lo posible en 90 días:</b> 12 semanas seguidas sin volver a cero.</p></article>
+        <article class="av rv"><span class="av-n">05</span><h3>El gimnasio no te funcionó</h3><p class="av-q">“Pagaste meses, fuiste, y el espejo no cambió.”</p><p class="av-h"><b>Qué hacemos:</b> Cada semana un número a superar: repeticiones, segundos o escalón.</p><p class="av-r"><b>Lo posible en 90 días:</b> Ver en números cuánto avanzaste, semana a semana.</p></article>
+        <article class="av rv"><span class="av-n">06</span><h3>Te sobran kilos</h3><p class="av-q">“Hiciste dietas, sufriste y volviste al mismo peso.”</p><p class="av-h"><b>Qué hacemos:</b> Comida 80/20 medida con la mano, proteína y pasos. Sin contar calorías.</p><p class="av-r"><b>Lo posible en 90 días:</b> Bajar hasta 1 % de tu peso por semana: con 100 kg, hasta 4 kg en las primeras 4 semanas.</p></article>
+        <article class="av rv"><span class="av-n">07</span><h3>Pasaste los 40 y te duele algo</h3><p class="av-q">“Tenés miedo de lastimarte y por eso no arrancás.”</p><p class="av-h"><b>Qué hacemos:</b> Técnica antes que carga. Si un ejercicio molesta, se cambia.</p><p class="av-r"><b>Lo posible en 90 días:</b> Entrenar 3 veces por semana sin que el dolor te frene.</p></article>
+        <article class="av rv"><span class="av-n">08</span><h3>Querés tu primera dominada</h3><p class="av-q">“Te colgás de la barra y no subís ni un poco.”</p><p class="av-h"><b>Qué hacemos:</b> 7 escalones: colgarte, escápulas, negativas, isométricas, asistidas, completas.</p><p class="av-r"><b>Lo posible en 90 días:</b> Tu primera dominada, o los escalones que te dejan a un paso.</p></article>
+        <article class="av rv"><span class="av-n">09</span><h3>Padre, sin tiempo para vos</h3><p class="av-q">“Te ocupás de todos menos de vos.”</p><p class="av-h"><b>Qué hacemos:</b> Sesiones de 20 a 35 minutos en casa para los días imposibles.</p><p class="av-r"><b>Lo posible en 90 días:</b> Volver a tener un rato tuyo, 3 veces por semana.</p></article>
+        <article class="av rv"><span class="av-n">10</span><h3>Ya entrenás y te estancaste</h3><p class="av-q">“Hace meses que hacés lo mismo y no avanzás.”</p><p class="av-h"><b>Qué hacemos:</b> Calibración con 9 tests y un plan de habilidades: front, parada de manos, muscle up.</p><p class="av-r"><b>Lo posible en 90 días:</b> Salir del estancamiento y empezar tu primera habilidad.</p></article>
+    </div>
+    <p class="nota">Rangos de referencia, no promesas: dependen de tu punto de partida, tu comida y tu constancia. Para bajar grasa sin perder músculo se recomienda entre 0,5 y 1 % del peso por semana.</p>
+    <div class="ts-cta"><a class="btn cel quiz" href="#">Hacer el diagnóstico 1 a 1 <span class="ar">→</span></a><span class="micro">2 minutos. Ves cuál de estos sos y tu primer paso.</span></div>
+  </div>
+</section>
+
+<section class="alt" id="coaching" aria-labelledby="t-90">
+  <div class="wrap">
+    <div class="head">
+      <span class="eye">Coaching 1 a 1</span>
       <h2 id="t-90">Tus 90 días, en 3 bloques.</h2>
       <p>No es una rutina en PDF. Te veo entrenar, ajusto el plan y estoy del otro lado del WhatsApp.</p>
     </div>
     <ol class="blocks">
-      <li class="blk"><span class="when">Días 1 a 30</span><h3>Construir la base</h3><p>Técnica, dosis justa y hábito. Las dos primeras semanas confirmamos que el plan entra en tu vida real.</p></li>
-      <li class="blk"><span class="when">Días 31 a 60</span><h3>Progresar</h3><p>Subimos repeticiones, volumen o dificultad según cómo respondés.</p></li>
-      <li class="blk"><span class="when">Días 61 a 90</span><h3>Consolidar</h3><p>Fijamos lo logrado y medimos cuánto avanzaste en cada zona.</p></li>
+      <li class="blk"><span class="bar"><i style="--w:33%"></i></span><span class="when">Días 1 a 30</span><h3>Construir la base</h3><p>Técnica, dosis justa y hábito. Las dos primeras semanas confirmamos que el plan entra en tu vida real.</p></li>
+      <li class="blk"><span class="bar"><i style="--w:66%"></i></span><span class="when">Días 31 a 60</span><h3>Progresar</h3><p>Subimos repeticiones, volumen o dificultad según cómo respondés.</p></li>
+      <li class="blk"><span class="bar"><i style="--w:100%"></i></span><span class="when">Días 61 a 90</span><h3>Consolidar</h3><p>Fijamos lo logrado y medimos cuánto avanzaste en cada zona.</p></li>
     </ol>
     <div class="ends">
       <div><b>Antes del día 1</b>Calibración física: grabás 9 tests y en la llamada de inicio te explico tu plan.</div>
       <div><b>Después del día 90</b>Tu mapa de 6 a 12 meses. Seguir es la siguiente etapa, no empezar de nuevo.</div>
     </div>
-  </div>
-</section>
 
-<section class="alt" id="incluye" aria-labelledby="t-stack">
-  <div class="wrap">
-    <div class="head">
-      <span class="tag">Qué incluye</span>
-      <h2 id="t-stack">Todo lo que tenés en el coaching 1 a 1.</h2>
-      <p>No es una rutina en PDF. Es un sistema completo, armado para vos y revisado conmigo de principio a fin.</p>
-    </div>
-    <div class="offer">
-      <div class="top2">
-        <div><span class="badge2">Solo por aplicación</span><h3>Coaching 1 a 1<br>CalisteniaX</h3><p>90 días para construir tu base, progresar y consolidar, con alguien que mira lo que hacés.</p></div>
-        <a class="btn cel quiz" href="#">Aplicar →</a>
+    <div class="offer" id="incluye">
+      <div class="o-top">
+        <div><span class="badge">Solo por aplicación</span><h3>Coaching 1 a 1<br>CalisteniaX</h3><p>Todo lo que tenés en los 90 días, armado para vos y revisado conmigo de principio a fin.</p></div>
+        <a class="btn cel quiz" href="#">Aplicar <span class="ar">→</span></a>
       </div>
       <div class="cols">
         <div><h4>Tu punto de partida</h4><ul>
@@ -529,56 +670,24 @@ footer a{text-decoration:none}footer a:hover{color:#fff}
           <li><b>Mentalidad y hábitos</b><span>Bono: para que el cambio sea de identidad, no solo de kilos.</span></li>
         </ul></div>
       </div>
-      <div class="foot"><p>El objetivo final no es que dependas de mí: es que entiendas por qué hacés cada cosa y puedas entrenarte solo.</p><a class="btn quiz" href="#">Hacer el diagnóstico 1 a 1 →</a></div>
+      <div class="o-foot"><p>El objetivo final no es que dependas de mí: es que entiendas por qué hacés cada cosa y puedas entrenarte solo.</p><a class="btn quiz" href="#">Hacer el diagnóstico 1 a 1 <span class="ar">→</span></a></div>
     </div>
   </div>
 </section>
 
-<section id="historia" aria-labelledby="t-yo">
-  <div class="wrap story">
-    <figure class="photo"><img src="img/alvaro-parada-de-manos.jpg" alt="Álvaro Costa haciendo una parada de manos sobre paralelas de madera" width="1200" height="1500" loading="lazy"></figure>
-    <div>
-      <span class="tag">Quién te entrena</span>
-      <h2 id="t-yo">Soy Álvaro Costa. Y también me salteé las bases.</h2>
-      <ol class="tl2">
-        <li><span class="w">Desde los 10 años</span><b>Rugby</b><p>Toda mi vida hice deporte.</p></li>
-        <li><span class="w">2020</span><b>Descubro la calistenia</b><p>Arranqué entrenando en grupo con amigos y me enganché.</p></li>
-        <li><span class="w">El error</span><b>Me lesioné por ego</b><p>Quise ir más rápido de lo que mi cuerpo podía. Primero el pie, después la mano.</p></li>
-        <li><span class="w">Un año parado</span><b>Mi peor momento físico</b><p>Casi 10 kilos de más y me costaban hasta las versiones más fáciles de los ejercicios.</p></li>
-        <li><span class="w">La vuelta</span><b>Instructorado y método propio</b><p>Entendí qué me había fallado y armé un método por peldaños: técnica antes que acrobacia, progresión antes que ego.</p></li>
-        <li class="hit"><span class="w">Hoy</span><b>+60 personas ya empezaron conmigo</b><p>Y más de 150.000 personas me siguen en redes.</p></li>
-      </ol>
-      <blockquote>No aparento perfección: muestro evolución. Armé CalisteniaX para que no pierdas el tiempo que perdí yo.</blockquote>
-    </div>
-  </div>
-</section>
-
-<div class="marq" aria-hidden="true"><div class="tr"><span>Técnica antes que acrobacia<i>✕</i></span><span>Progresión antes que ego<i>✕</i></span><span>Fuerza a largo plazo<i>✕</i></span><span>Técnica antes que acrobacia<i>✕</i></span><span>Progresión antes que ego<i>✕</i></span><span>Fuerza a largo plazo<i>✕</i></span><span>Técnica antes que acrobacia<i>✕</i></span><span>Progresión antes que ego<i>✕</i></span><span>Fuerza a largo plazo<i>✕</i></span><span>Técnica antes que acrobacia<i>✕</i></span><span>Progresión antes que ego<i>✕</i></span><span>Fuerza a largo plazo<i>✕</i></span></div></div>
-
-<section class="alt" id="aplicar" aria-labelledby="t-pasos">
+<section aria-labelledby="t-safe">
   <div class="wrap">
-    <div class="head">
-      <span class="tag">Cómo aplicar</span>
-      <h2 id="t-pasos">Tres pasos y arrancás.</h2>
-      <p>Sin vueltas. Así llegás de esta página a tu primera semana de entrenamiento.</p>
-    </div>
-    <ol class="steps">
-      <li><h3>Hacés el diagnóstico 1 a 1</h3><p>2 minutos desde el celular. Al terminar ves qué te está frenando y cuál es tu primer paso. Es gratis.</p></li>
-      <li><h3>Hablamos</h3><p>Leo tus respuestas y, si encaja, elegís cómo seguir:</p><div class="opts"><a href="https://calendly.com/costaalvaromanuel/calisteniax">📅 Agendás una llamada conmigo</a><a class="wa-link" href="#"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 12 12 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.7-1.2s.2-1.1.1-1.2-.2-.1-.5-.3Z"/></svg> O me escribís por WhatsApp</a></div><p>Si no es para vos, te lo digo y te paso otra opción.</p></li>
-      <li><h3>Arrancás</h3><p>Grabás los 9 tests de la calibración, te explico tu plan en la llamada de inicio y empezás tu primer bloque.</p></li>
-    </ol>
-    <div class="apply">
-      <p>Empezá por el diagnóstico 1 a 1.<span>2 minutos, gratis y sin compromiso.</span></p>
-      <a class="btn cel quiz" href="#">Hacer el diagnóstico →</a>
-    </div>
-  </div>
-</section>
-
-<section aria-labelledby="t-fit">
-  <div class="wrap">
-    <div class="head">
-      <span class="tag">Respuesta honesta</span>
-      <h2 id="t-fit">No es para todos.</h2>
+    <div class="safe">
+      <figure class="photo tint"><img src="img/alvaro-cuclillas.jpg" alt="Álvaro Costa en cuclillas junto a sus paralelas de madera, mirando a cámara" width="1200" height="1500" loading="lazy"></figure>
+      <div>
+        <span class="eye">Sin riesgo de arrancar mal</span>
+        <h2 id="t-safe">Primero te escucho. Después decidimos.</h2>
+        <ul class="promise">
+          <li><span class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><div><b>El diagnóstico es gratis</b><p>2 minutos desde el celular. Ves qué te está frenando y no te compromete a nada.</p></div></li>
+          <li><span class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 1 1-4-7.5"/><path d="M8 12l3 3 9-9"/></svg></span><div><b>Si no es para vos, te lo digo</b><p>Tus respuestas las leo yo. Si el 1 a 1 no encaja, te paso otra opción, como los recursos gratis o la comunidad.</p></div></li>
+          <li><span class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 20h4v-4h4v-4h4V8h4V4"/></svg></span><div><b>No arrancás a ciegas</b><p>Antes del día 1 medimos tu punto de partida con 9 tests. El plan sale de ahí, no de una plantilla.</p></div></li>
+        </ul>
+      </div>
     </div>
     <div class="fit">
       <div class="si"><h3><i>✓</i>Es para vos si…</h3><ul>
@@ -598,15 +707,32 @@ footer a{text-decoration:none}footer a:hover{color:#fff}
   </div>
 </section>
 
-<section class="alt" id="comunidad" aria-labelledby="t-com">
+<section class="alt" id="aplicar" aria-labelledby="t-pasos">
   <div class="wrap">
-    <div class="comm2">
-      <div class="c-head">
-        <span class="live"><i></i>Lista de espera abierta</span>
-        <h2 id="t-com">¿Preferís entrenar por tu cuenta?</h2>
-        <p class="c-name">Comunidad CalisteniaX</p>
-        <p class="soft c-lead">Estoy creando lo que me hubiese encantado tener cuando empecé: un ecosistema que te guíe, te evite el estancamiento y que sea personal y cercano. Recibís un programa base y, con mi guía y un grupo en el mismo camino, aprendés a decidir tu propio entrenamiento.</p>
-      </div>
+    <div class="head">
+      <span class="eye">Cómo empezar</span>
+      <h2 id="t-pasos">Tres pasos y arrancás.</h2>
+      <p>Sin vueltas. Así llegás de esta página a tu primera semana de entrenamiento.</p>
+    </div>
+    <ol class="steps">
+      <li><h3>Hacés el diagnóstico 1 a 1</h3><p>2 minutos desde el celular. Al terminar ves qué te está frenando y cuál es tu primer paso. Es gratis.</p></li>
+      <li><h3>Hablamos</h3><p>Leo tus respuestas y, si encaja, elegís cómo seguir:</p><div class="opts"><a href="https://calendly.com/costaalvaromanuel/calisteniax">📅 Agendás una llamada conmigo</a><a class="wa-link" href="#"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 12 12 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.7-1.2s.2-1.1.1-1.2-.2-.1-.5-.3Z"/></svg> O me escribís por WhatsApp</a></div></li>
+      <li><h3>Arrancás</h3><p>Grabás los 9 tests de la calibración, te explico tu plan en la llamada de inicio y empezás tu primer bloque.</p></li>
+    </ol>
+    <div class="apply">
+      <p>Empezá por el diagnóstico 1 a 1.<span>2 minutos, gratis y sin compromiso.</span></p>
+      <a class="btn cel quiz" href="#">Hacer el diagnóstico <span class="ar">→</span></a>
+    </div>
+  </div>
+</section>
+
+<section id="comunidad" aria-labelledby="t-com">
+  <div class="wrap">
+    <div class="comm">
+      <span class="live"><i></i>Lista de espera abierta</span>
+      <h2 id="t-com">¿Preferís entrenar por tu cuenta?</h2>
+      <p class="c-name">Comunidad CalisteniaX</p>
+      <p class="soft c-lead">Estoy creando lo que me hubiese encantado tener cuando empecé: un lugar que te guíe, te evite el estancamiento y que sea personal y cercano. Recibís un programa base y, con mi guía y un grupo en el mismo camino, aprendés a decidir tu propio entrenamiento.</p>
       <p class="c-sub">El camino que vas a recorrer</p>
       <ol class="path">
         <li><b>Dominar los básicos</b><span>Flexiones, remos, sentadillas y plancha bien hechos, con la técnica que sostiene todo lo demás.</span></li>
@@ -621,42 +747,37 @@ footer a{text-decoration:none}footer a:hover{color:#fff}
         <div><b>Grupo privado</b><span>Gente en el mismo camino que vos.</span></div>
       </div>
       <div class="c-wait">
-        <div>
-          <b>Próxima comunidad</b>
-          <span>Abre por tandas. Los de la lista entran primero y te aviso antes que a nadie.</span>
-        </div>
-        <div class="c-cta">
-          <a class="btn cel espera" href="#">Unirme a la lista de espera →</a>
-          <p class="micro">1 minuto. Mientras tanto, entrás gratis a la comunidad de WhatsApp.</p>
-        </div>
+        <div><b>Próxima comunidad</b><span>Abre por tandas. Los de la lista entran primero y te aviso antes que a nadie.</span></div>
+        <div class="c-cta"><a class="btn cel espera" href="#">Unirme a la lista de espera <span class="ar">→</span></a><p class="micro">1 minuto. Mientras tanto, entrás gratis a la comunidad de WhatsApp.</p></div>
       </div>
     </div>
   </div>
 </section>
 
-
-
-<section class="free-sec" id="recursos" aria-labelledby="t-free">
+<section class="gift" id="recursos" aria-labelledby="t-free">
   <div class="wrap">
-    <div class="rg">
+    <div class="gbox">
       <div>
         <span class="pill">Gratis</span>
-        <h2 id="t-free">21 días de calistenia <em>sin improvisar.</em></h2>
-        <p class="lead">¿Todavía no es momento para el 1 a 1? Arrancá gratis. Encontrás tu nivel, seguís un plan de 3 sesiones por semana y entrás a mi comunidad de WhatsApp, donde nos mantenemos activos con retos, rutinas y respuestas a tus dudas.</p>
+        <h2 id="t-free">¿Todavía no es momento? <em>Arrancá gratis.</em></h2>
+        <p class="lead">La carpeta "21 días de calistenia sin improvisar": encontrás tu nivel, seguís un plan de 3 sesiones por semana y entrás a mi comunidad gratuita de WhatsApp, donde nos mantenemos activos con retos, rutinas y respuestas a tus dudas.</p>
         <div class="ctas">
-          <a class="btn cel" href="https://tally.so/r/9NdYeY?recurso=landing">Quiero los recursos gratis →</a>
-          <a class="btn ghost" href="recursos/">Ver qué incluye</a>
+          <a class="btn cel" href="gratis/">Acceder a los recursos gratis <span class="ar">→</span></a>
         </div>
-        <p class="micro">Dejás tu nombre y tu WhatsApp, y entrás directo a la comunidad, donde está la carpeta.</p>
+        <p class="micro">Dejás tu nombre, tu WhatsApp y tu email, y entrás directo a la comunidad, donde está la carpeta.</p>
       </div>
-      <ol>
-        <li><b>Encontrá tu nivel</b><span>Cinco pruebas para saber desde qué ejercicio arrancar.</span></li>
-        <li><b>Tu plan de 21 días</b><span>Tres sesiones por semana que se arman con tu test.</span></li>
-        <li><b>Tu escalera de flexiones</b><span>De la pared a las declinadas, en seis niveles.</span></li>
-        <li><b>Tu primera dominada</b><span>Siete escalones, de colgarte de la barra a subir limpio.</span></li>
-        <li><b>Bajar grasa con el 80/20</b><span>El plato armado con la mano, sin contar calorías.</span></li>
-        <li><b>Más pasos sin sacar tiempo</b><span>Cómo sumar movimiento en un día ocupado.</span></li>
-      </ol>
+      <div class="folder">
+        <h4>21 días sin improvisar</h4>
+        <ol>
+          <li>Encontrá tu nivel<small>Semana 1</small></li>
+          <li>Tu plan de 21 días<small>Semana 1</small></li>
+          <li>Tu escalera de flexiones<small>Semana 2</small></li>
+          <li>Tu primera dominada<small>Semana 2</small></li>
+          <li>Bajar grasa con el 80/20<small>Semana 3</small></li>
+          <li>Más pasos sin sacar tiempo<small>Semana 3</small></li>
+          <li>Planilla: día 1 contra día 21<small>Semana 3</small></li>
+        </ol>
+      </div>
     </div>
   </div>
 </section>
@@ -664,9 +785,9 @@ footer a{text-decoration:none}footer a:hover{color:#fff}
 <section class="faq" id="preguntas" aria-labelledby="t-faq">
   <div class="wrap">
     <div>
-      <span class="tag">Preguntas</span>
+      <span class="eye">Preguntas</span>
       <h2 id="t-faq">Antes de empezar.</h2>
-      <p class="soft" style="margin-top:20px">¿Otra duda? Escribime por <a class="wa-link" href="#">WhatsApp</a> o por <a href="https://www.instagram.com/alvarocosta.fit/">Instagram</a> y te respondo yo.</p>
+      <p class="soft" style="margin-top:22px">¿Otra duda? Escribime por <a class="wa-link" href="#">WhatsApp</a> o por <a href="https://www.instagram.com/alvarocosta.fit/">Instagram</a> y te respondo yo.</p>
     </div>
     <div id="faqs"></div>
   </div>
@@ -674,11 +795,11 @@ footer a{text-decoration:none}footer a:hover{color:#fff}
 
 <section class="end" aria-labelledby="t-fin">
   <div class="wrap">
-    <h2 id="t-fin">Fuerza a largo plazo.</h2>
+    <h2 id="t-fin">Fuerza a<br>largo plazo.</h2>
     <p>Empezá por saber dónde estás. En 2 minutos ves qué te frena y cuál es tu primer paso.</p>
     <div class="cta">
-      <a class="btn cel quiz" href="#">Hacer el diagnóstico 1 a 1 →</a>
-      <a class="btn wa wa-link" href="#"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 12 12 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7.5-.1 1.5-.6 1.7-1.2s.2-1.1.1-1.2-.2-.1-.5-.3Z"/></svg> Escribime por WhatsApp</a>
+      <a class="btn cel quiz" href="#">Hacer el diagnóstico 1 a 1 <span class="ar">→</span></a>
+      <a class="btn ghost" href="gratis/">Recursos gratis</a>
     </div>
     <p class="micro">¿Ya hablamos? <a href="https://calendly.com/costaalvaromanuel/calisteniax">Agendá tu llamada</a></p>
   </div>
@@ -691,6 +812,7 @@ footer a{text-decoration:none}footer a:hover{color:#fff}
   <div class="wrap">
     <a class="brand" href="#inicio" aria-label="CalisteniaX, inicio"><img src="img/logo-blanco.png" alt="" width="28" height="22"><span>CalisteniaX</span></a>
     <nav aria-label="Pie">
+      <a href="gratis/">Recursos gratis</a>
       <a href="https://www.instagram.com/alvarocosta.fit/">Instagram</a>
       <a href="#">Política de privacidad</a>
       <a href="#">Términos</a>
@@ -702,53 +824,72 @@ footer a{text-decoration:none}footer a:hover{color:#fff}
 <script>
 {
   const QUIZ = 'https://tally.so/r/PR0lP1';
-  const ESPERA = 'https://tally.so/r/Dqe0yl'; // lista de espera de la comunidad (Tally)
+  const ESPERA = 'https://tally.so/r/Dqe0yl';
+  const WA = 'https://wa.me/message/FP63SZPFXCGZG1';
   document.querySelectorAll('a.quiz').forEach(a => { a.href = QUIZ; });
   document.querySelectorAll('a.espera').forEach(a => { a.href = ESPERA; });
-  const WA = 'https://wa.me/message/FP63SZPFXCGZG1'; // WhatsApp directo de Álvaro (link de WhatsApp Business)
   document.querySelectorAll('a.wa-link').forEach(a => { a.href = WA; a.target = '_blank'; a.rel = 'noopener'; });
 
+  // ¿te suena?
+  const chips = [...document.querySelectorAll('#mirror .chip')], vt = document.getElementById('vtext'), vd = document.getElementById('verdict');
+  chips.forEach(c => c.addEventListener('click', () => {
+    c.setAttribute('aria-pressed', c.getAttribute('aria-pressed') === 'true' ? 'false' : 'true');
+    const n = chips.filter(x => x.getAttribute('aria-pressed') === 'true').length;
+    vd.classList.toggle('on', n > 0);
+    vt.innerHTML = n === 0 ? 'Tocá las que te pasan. <span>Ninguna respuesta es mala.</span>'
+      : n === 1 ? 'Te pasa 1 de 6. <span>Alcanza para que el año que viene se repita, si no cambia el sistema.</span>'
+      : `Te pasan ${n} de 6. <span>No es falta de ganas: es falta de un sistema hecho para vos.</span>`;
+  }));
+
   // aparición al hacer scroll
-  const sel = '.head,.prin li,.pil li,.blk,.ends>div,.offer,.cols li,.story .photo,.tl2 li,.story blockquote,.steps li,.apply,.fit>div,.comm>div,.comm li,.path li,.c-inc>div,.c-wait,.c-head,.cmp .row,.vs .nota,.rg li,.rg>div>*,.faq details,.end h2,.end p,.end .cta,.strip li';
+  const sel = '.head,.cost li,.flip,.stairs-wrap,.prin li,.cmp,.nota,.pil li,.story .photo,.tl li,.quote,.proof li,.blk,.ends>div,.offer,.safe .photo,.promise li,.fit>div,.steps li,.apply,.comm,.path li,.c-inc>div,.gbox>div,.folder li,.end h2,.end p,.end .cta,.strip li,.verdict';
+  const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), {rootMargin: '0px 0px -8% 0px'});
   document.querySelectorAll(sel).forEach(el => {
     el.classList.add('rv');
     const sib = [...el.parentElement.children].filter(x => x.matches(sel));
     el.style.setProperty('--i', Math.min(sib.indexOf(el), 6));
+    io.observe(el);
   });
-  const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), {rootMargin: '0px 0px -8% 0px'});
-  document.querySelectorAll('.rv').forEach(el => io.observe(el));
+  io.observe(document.getElementById('stairs'));
 
   // números que cuentan
+  const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
   const fmt = n => n.toLocaleString('es-AR');
   const cio = new IntersectionObserver(es => es.forEach(e => {
     if (!e.isIntersecting) return; cio.unobserve(e.target);
     const b = e.target, m = b.textContent.match(/^\+?([\d.]+)(.*)$/); if (!m) return;
-    const end = parseInt(m[1].replace(/\./g, '')), rest = m[2], t0 = performance.now(), d = 1400;
+    const end = parseInt(m[1].replace(/\./g, '')), rest = m[2], t0 = performance.now(), d = 1500;
     const step = t => { const k = Math.min((t - t0) / d, 1), v = Math.round(end * (1 - Math.pow(1 - k, 3))); b.textContent = '+' + fmt(v) + rest; if (k < 1) requestAnimationFrame(step); };
     requestAnimationFrame(step);
   }), {threshold: .6});
-  document.querySelectorAll('.strip b').forEach(b => { if (/^\+/.test(b.textContent)) cio.observe(b); });
+  if (!still) document.querySelectorAll('.count').forEach(b => cio.observe(b));
 
-  // línea de la historia y foto de portada
-  const tl = document.querySelector('.tl2'), ph = document.querySelector('.hero .photo img');
+  // scroll: barra, progreso, línea de la historia, foto de portada
+  const top = document.querySelector('.top'), prog = document.querySelector('.prog');
+  const tl = document.getElementById('tl'), ph = document.querySelector('.hero .photo img');
   const onScroll = () => {
-    if (tl) { const r = tl.getBoundingClientRect(), vh = innerHeight; tl.style.setProperty('--prog', Math.max(0, Math.min(1, (vh * .75 - r.top) / r.height))); }
-    if (ph && scrollY < 900) ph.style.transform = `scale(1.06) translateY(${scrollY * .05}px)`;
+    const y = scrollY, h = document.documentElement.scrollHeight - innerHeight;
+    top.classList.toggle('on', y > 20);
+    prog.style.transform = `scaleX(${h > 0 ? y / h : 0})`;
+    if (still) return;
+    if (tl) { const r = tl.getBoundingClientRect(); tl.style.setProperty('--p', Math.max(0, Math.min(1, (innerHeight * .7 - r.top) / r.height))); }
+    if (ph && y < 1000) ph.style.transform = `scale(1.06) translateY(${y * .05}px)`;
   };
-  if (!matchMedia('(prefers-reduced-motion: reduce)').matches) { addEventListener('scroll', onScroll, {passive: true}); onScroll(); }
+  addEventListener('scroll', onScroll, {passive: true}); onScroll();
 
   const faqs = [
     ['¿Qué es el diagnóstico 1 a 1?', 'Un test de 2 minutos sobre tu entrenamiento, tu descanso, tu comida y tu tiempo. Al terminar ves qué te está frenando y cuál es tu primer paso. Es gratis y no te compromete a nada.'],
-    ['No hago ni una dominada. ¿Llego?', 'Sí. Arrancás con variantes más fáciles y progresiones hasta llegar.'],
+    ['No hago ni una dominada. ¿Llego?', 'Sí. Arrancás en el peldaño que te corresponde y subís de a uno hasta llegar.'],
     ['¿Necesito gimnasio o equipo?', 'No. Alcanza con una barra, una plaza o tu casa. El plan se arma con lo que tengas.'],
     ['¿Cuánto tiempo le tengo que dedicar?', 'Entre 3 y 4 horas por semana. En semanas pesadas usás una versión corta del plan, de 25 a 35 minutos, o una mínima de 10 a 20.'],
     ['¿Tengo que contar calorías?', 'No hace falta. Armás cada plato con tu mano: una palma de proteína, un puño de carbohidratos, un pulgar de grasa y medio plato de verduras. Si más adelante querés más precisión, lo vemos juntos.'],
     ['¿Tengo que grabar videos?', 'Sí: los 9 tests de la calibración y los ejercicios que revisamos cada 2 semanas. Con el celular alcanza.'],
-    ['¿Qué diferencia hay entre el coaching y la comunidad?', 'En el coaching 1 a 1 te armo el plan a partir de tus tests y lo reviso con vos. En la comunidad aprendés a decidir tu propio entrenamiento con un programa base, clases y un grupo.'],
+    ['¿Qué diferencia hay entre el coaching, la comunidad y los recursos gratis?', 'En el coaching 1 a 1 te armo el plan a partir de tus tests y lo reviso con vos. En la comunidad aprendés a decidir tu propio entrenamiento con un programa base, clases y un grupo. Los recursos gratis son una carpeta de 21 días para arrancar por tu cuenta, dentro de la comunidad gratuita de WhatsApp.'],
     ['¿Y después de los 90 días?', 'Desde la llamada de inicio armamos tu mapa de 6 a 12 meses. Seguir es la siguiente etapa, no empezar de nuevo. El objetivo final es que aprendas a entrenarte solo.'],
     ['¿Y si me duele algo?', 'Primero lo consultás con tu médico. Con su visto bueno, adaptamos el plan a eso.']
   ];
   document.getElementById('faqs').innerHTML = faqs.map(([q, r]) => `<details><summary>${q}</summary><p>${r}</p></details>`).join('');
+  document.querySelectorAll('#faqs details').forEach((d, i) => { d.classList.add('rv'); d.style.setProperty('--i', Math.min(i, 6)); io.observe(d); });
 }
 </script>
 </body>
