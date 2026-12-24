@@ -451,6 +451,7 @@ h2 .l2{display:block;margin-top:.06em;font-weight:500;text-transform:none;letter
 .wk{height:12px;border-radius:99px;background:rgba(255,255,255,.08);overflow:hidden}
 .wk i{display:block;height:100%;background:linear-gradient(90deg,var(--cel),#3b63ff);border-radius:99px;transition:width .3s}
 .wk-t{margin:0;font-size:14px;color:var(--soft)}
+.tr{margin:0;padding:14px 16px;border-radius:14px;background:rgba(0,9,92,.45);border:1px solid rgba(141,180,255,.25);font-size:15px;color:#dfe6ff}.tr b{color:#fff}
 .tool select{grid-column:1/-1;width:100%;padding:12px 14px;border-radius:12px;background:#0b0e2e;color:#fff;border:1px solid rgba(141,180,255,.25);font:inherit;font-size:15px}
 .tool label b{color:#fff}
 .lvl-d{list-style:none;margin:12px 0 0;padding:0;display:grid;gap:6px;font-size:14px;color:#d4d6df}
@@ -686,6 +687,7 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:60;opa
         <label>Pasos por día (los que hacés hoy) <output id="o-p">4.000</output><input type="range" id="c-p" min="1000" max="12000" step="500" value="4000"></label>
         <div class="wk" aria-hidden="true"><i id="r-bar"></i></div>
         <p class="wk-t" id="r-wk"></p>
+        <p class="tr" id="r-tr"></p>
         <div class="res-grid">
           <div><b id="r-sem">2,5 h</b><span>por semana entrenando</span></div>
           <div><b id="r-pct">1,5 %</b><span>de las 168 horas de tu semana</span></div>
@@ -1079,7 +1081,9 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:60;opa
       $('r-ano').textContent = nf(sem * 52) + ' h';
       $('r-viaje').textContent = nf(d * v * 52 / 60) + ' h';
       $('r-bar').style.width = Math.max(1.5, sem / 168 * 100) + '%';
-      $('r-wk').textContent = 'Tu semana tiene 168 horas: dormís unas 56 y entrenás ' + nf(sem, 1) + '. Si vas al gimnasio, sumale ' + nf(d * v / 60, 1) + ' h de viaje por semana.';
+      const vs = d * v / 60, va = vs * 52, v5 = va * 5;
+      $('r-wk').textContent = 'Tu semana tiene 168 horas: dormís unas 56 y entrenás ' + nf(sem, 1) + '.';
+      $('r-tr').innerHTML = v > 0 ? 'Si intentás ir al gimnasio y no llegás, o viajás seguido, esto es lo que te come solo el traslado: <b>' + nf(vs, 1) + ' h por semana · ' + nf(va) + ' h al año · ' + nf(v5) + ' h en 5 años</b>, unos ' + nf(v5 / 24) + ' días enteros. Con calistenia entrenás donde estés: en casa, en una plaza o en el hotel. Por eso se sostiene a largo plazo.' : 'Sin traslados: entrenás donde estés, en casa, en una plaza o en el hotel cuando viajás. Por eso se sostiene a largo plazo.';
       const fuerza = d * m, out = [];
       if (fuerza > 60) out.push('Hacés ' + nf(fuerza) + ' minutos de fuerza por semana. Con 30 a 60 minutos ya se ve 10 a 20 % menos riesgo de muerte por cualquier causa; más que eso suma fuerza y músculo, aunque no está claro que sume más años.<small>Momma y otros, British Journal of Sports Medicine, 2022.</small>');
       else if (fuerza >= 30) out.push('Hacés ' + nf(fuerza) + ' minutos de fuerza por semana. Entre 30 y 60 minutos semanales se asocian con 10 a 20 % menos riesgo de muerte por cualquier causa.<small>Momma y otros, British Journal of Sports Medicine, 2022.</small>');
