@@ -420,6 +420,20 @@ h2 .l2{display:block;margin-top:.06em;font-weight:500;text-transform:none;letter
 .lvl p{margin:0;color:var(--soft);font-size:15px}
 #nivel .btn{align-self:flex-start}
 @media(max-width:900px){.tools{grid-template-columns:minmax(0,1fr)}.tool{padding:22px}}
+
+/* coaching presencial */
+.pres{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.pres li{border-radius:22px;padding:26px;background:var(--card);border:1px solid var(--line)}
+.pres .pn{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--cel);font-weight:700}
+.pres h3{font-size:22px;text-transform:uppercase;margin:10px 0 8px}
+.pres p{margin:0;color:var(--soft)}
+.pres-inc{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:22px}
+.pres-inc div{border-top:1px solid var(--line);padding-top:14px}
+.pres-inc b{display:block;color:#fff}.pres-inc span{color:var(--soft);font-size:15px}
+.pres-cta{margin-top:28px;border-radius:24px;padding:28px;display:flex;flex-wrap:wrap;gap:18px 28px;align-items:center;justify-content:space-between;background:linear-gradient(120deg,#00095c,#0b1a8f 60%,#16239e);border:1px solid rgba(141,180,255,.25)}
+.pres-cta b{display:block;font-size:20px}.pres-cta span{color:#cdd8ff}
+.pres-cta .ctas{display:flex;flex-wrap:wrap;gap:12px}
+@media(max-width:900px){.pres,.pres-inc{grid-template-columns:minmax(0,1fr)}.pres-cta .ctas{width:100%}.pres-cta .btn{width:100%;justify-content:center}}
 /* cierre */
 .end{text-align:center;background:radial-gradient(60% 80% at 50% 0%,rgba(141,180,255,.25),transparent 70%),var(--azul);overflow:hidden}
 .end h2{font-size:clamp(52px,9vw,140px);letter-spacing:-.045em;line-height:.86}
@@ -471,6 +485,7 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:60;opa
       <a href="#metodo">Método</a>
       <a href="#historia">Quién soy</a>
       <a href="#coaching">Coaching 1 a 1</a>
+      <a href="#presencial">Presencial</a>
       <a href="#comunidad">Comunidad</a>
       <a href="#preguntas">Preguntas</a>
     </nav>
@@ -751,6 +766,31 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:60;opa
         </ul></div>
       </div>
       <div class="o-foot"><p>El objetivo final no es que dependas de mí: es que entiendas por qué hacés cada cosa y puedas entrenarte solo.</p><a class="btn quiz" href="#">Hacer el diagnóstico 1 a 1 <span class="ar">→</span></a></div>
+    </div>
+  </div>
+</section>
+
+<section id="presencial" aria-labelledby="t-pres">
+  <div class="wrap">
+    <div class="head">
+      <span class="eye">Coaching presencial</span>
+      <h2 id="t-pres"><span class="l1">¿Preferís entrenar conmigo</span> <span class="l2">en persona?</span></h2>
+      <p>Clases en el parque, en grupo chico, con tu propia rutina. Te lo explico en 3 pasos.</p>
+    </div>
+    <ol class="pres">
+      <li class="rv"><span class="pn">Paso 1</span><h3>Veo en qué punto estás</h3><p>Recién arrancás o ya entrenás hace rato: primero testeamos tu nivel de hoy. Sin eso, cualquier rutina es adivinar.</p></li>
+      <li class="rv"><span class="pn">Paso 2</span><h3>Armo tu planificación</h3><p>Una rutina para vos, con ejercicios que te gustan y dificultad que sube semana a semana. Nada de que todos hagan lo mismo.</p></li>
+      <li class="rv"><span class="pn">Paso 3</span><h3>Entrenamos en el parque</h3><p>Venís con tu rutina y te corrijo en el momento. Así sabés que lo estás haciendo bien.</p></li>
+    </ol>
+    <div class="pres-inc">
+      <div><b>Clase inicial de testeo</b><span>Tu punto de partida con números.</span></div>
+      <div><b>Tu planilla personal</b><span>Anotás cada sesión y ves cómo avanzás.</span></div>
+      <div><b>Chequeo los sábados</b><span>Foto, cintura y qué ajustamos para la semana.</span></div>
+      <div><b>Clase de alimentación</b><span>80/20 explicado simple, sin dietas.</span></div>
+    </div>
+    <div class="pres-cta">
+      <div><b>Grupos chicos, en el parque</b><span>Lugar, días, horarios y cómo sumarte te los paso por privado.</span></div>
+      <div class="ctas"><a class="btn cel wa-link" href="#">Escribime "CLASE" por WhatsApp <span class="ar">→</span></a><a class="btn" href="https://ig.me/m/alvarocosta.fit" target="_blank" rel="noopener">O por Instagram</a></div>
     </div>
   </div>
 </section>
