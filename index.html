@@ -434,6 +434,34 @@ h2 .l2{display:block;margin-top:.06em;font-weight:500;text-transform:none;letter
 .pres-cta b{display:block;font-size:20px}.pres-cta span{color:#cdd8ff}
 .pres-cta .ctas{display:flex;flex-wrap:wrap;gap:12px}
 @media(max-width:900px){.pres,.pres-inc{grid-template-columns:minmax(0,1fr)}.pres-cta .ctas{width:100%}.pres-cta .btn{width:100%;justify-content:center}}
+/* método: contra, pro, qué hacer */
+.pcq{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:clamp(40px,5vw,64px)}
+.pcq>div{border-radius:20px;padding:24px;background:var(--card);border:1px solid var(--line)}
+.pcq span{display:block;font-size:12px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;margin-bottom:10px}
+.pcq p{margin:0;color:#d4d6df;font-size:16px}
+.pc-no span{color:#ff8f8f}.pc-si span{color:var(--cel)}
+.pc-do{background:linear-gradient(140deg,#00095c,#0b1a8f)!important;border-color:rgba(141,180,255,.3)!important}.pc-do span{color:#fff}
+/* gimnasio vs calistenia: evidencia */
+.gvc{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:16px;margin-top:22px}
+.gvc>div{border-radius:20px;padding:24px;background:var(--card);border:1px solid var(--line)}
+.gvc-us{background:rgba(0,9,92,.45)!important;border-color:rgba(141,180,255,.25)!important}
+.gvc-t{display:block;font-size:12px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--cel);margin-bottom:10px}
+.gvc p{margin:0;color:#e1e4ee}.gvc small{display:block;margin-top:10px;color:var(--soft);font-size:12px}
+/* calculadora: semana y test */
+.wk{height:12px;border-radius:99px;background:rgba(255,255,255,.08);overflow:hidden}
+.wk i{display:block;height:100%;background:linear-gradient(90deg,var(--cel),#3b63ff);border-radius:99px;transition:width .3s}
+.wk-t{margin:0;font-size:14px;color:var(--soft)}
+.tool select{grid-column:1/-1;width:100%;padding:12px 14px;border-radius:12px;background:#0b0e2e;color:#fff;border:1px solid rgba(141,180,255,.25);font:inherit;font-size:15px}
+.tool label b{color:#fff}
+.lvl-d{list-style:none;margin:12px 0 0;padding:0;display:grid;gap:6px;font-size:14px;color:#d4d6df}
+.lvl .lvl-d b{display:inline;font-size:12px;font-weight:700;letter-spacing:.14em;color:var(--cel);margin:0 6px 0 0}
+@media(max-width:900px){.pcq,.gvc{grid-template-columns:minmax(0,1fr)}}
+/* primero te escucho: foto a la altura del texto */
+@media(min-width:861px){.safe{align-items:stretch}.safe .photo{aspect-ratio:auto;height:100%;min-height:560px}.safe .photo img{object-position:40% 60%}.safe h2{font-size:clamp(40px,4.4vw,64px)}}
+/* newsletter */
+.news{display:flex;flex-wrap:wrap;gap:24px 40px;align-items:center;justify-content:space-between;border-radius:26px;padding:clamp(28px,4vw,48px);background:linear-gradient(120deg,#00095c,#0b1a8f 60%,#16239e);border:1px solid rgba(141,180,255,.25)}
+.news>div{flex:1 1 420px}.news p{margin:12px 0 0;color:#cdd8ff;max-width:36em}
+@media(max-width:900px){.news .btn{width:100%;justify-content:center}}
 /* cierre */
 .end{text-align:center;background:radial-gradient(60% 80% at 50% 0%,rgba(141,180,255,.25),transparent 70%),var(--azul);overflow:hidden}
 .end h2{font-size:clamp(52px,9vw,140px);letter-spacing:-.045em;line-height:.86}
@@ -569,7 +597,7 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:60;opa
   <div class="wrap">
     <div class="head">
       <span class="eye">El método CalisteniaX</span>
-      <h2 id="t-bases"><span class="l1">No te faltan ganas.</span> <span class="l2">Te faltan las bases.</span></h2>
+      <h2 id="t-bases"><span class="l1">Arrancar a lo loco no sirve.</span> <span class="l2">Subir paso a paso, sí.</span></h2>
       <p>Todo lo que hago sale de una idea simple: subir paso a paso. No pasás al siguiente hasta dominar el anterior. Así no te lesionás, no te estancás y lo que ganás se queda.</p>
     </div>
     <div class="stairs-wrap">
@@ -586,6 +614,11 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:60;opa
         <li class="st" style="--k:5"><span class="n">6</span><b>Negativas</b><span>3 × 5 bajadas de 3 a 5 s</span></li>
         <li class="st goal" style="--k:6"><span class="n">7</span><b>Tu primera dominada</b><span>Una repetición limpia</span></li>
       </ol>
+    </div>
+    <div class="pcq">
+      <div class="pc-no"><span>Lo que no funciona</span><p>Copiar la rutina de alguien más avanzado, hacer de más la primera semana y saltear pasos. Termina en dolor, en estancarte o en dejar.</p></div>
+      <div class="pc-si"><span>Lo que funciona</span><p>Hacer el paso que te toca, con una marca clara para pasar al siguiente. Menos riesgo de lesión y progreso que se mide semana a semana.</p></div>
+      <div class="pc-do"><span>Qué tenés que hacer</span><p>1. Medir tu punto de partida. 2. Entrenar el paso que te toca 3 veces por semana. 3. Pasar al siguiente recién cuando cumplís la marca.</p></div>
     </div>
     <ul class="prin">
       <li><b>Técnica antes que acrobacia.</b><p>Primero aprendés a moverte bien. Después llegan los movimientos difíciles, y llegan para quedarse.</p></li>
@@ -609,7 +642,12 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:60;opa
       <div class="row" role="row"><span class="k" role="cell">Quién te corrige</span><span class="gy" role="cell">Nadie, o un profe con 30 personas a la vez</span><span class="cx" role="cell">Yo, cada semana: en el chequeo con llamada reviso tus videos y te corrijo</span></div>
       <div class="row" role="row"><span class="k" role="cell">Qué comés</span><span class="gy" role="cell">Lo que salga, o una dieta que dejás a la semana</span><span class="cx" role="cell">Un plan de alimentación de una nutricionista, que te corrige 2 veces por semana</span></div>
       <div class="row" role="row"><span class="k" role="cell">Cuando la semana se complica</span><span class="gy" role="cell">Dejás de ir y volvés a cero</span><span class="cx" role="cell">Hacés la versión corta del plan, de 10 a 35 minutos</span></div>
+      <div class="row" role="row"><span class="k" role="cell">Qué más te da</span><span class="gy" role="cell">Fuerza en máquinas que guían el movimiento</span><span class="cx" role="cell">Coordinación, equilibrio y movilidad, porque tu cuerpo controla todo el movimiento</span></div>
       <div class="row" role="row"><span class="k" role="cell">Qué construís</span><span class="gy" role="cell">Músculos sueltos, sin saber si estás mejorando</span><span class="cx" role="cell">Fuerza con tu propio cuerpo que se nota y que medís</span></div>
+    </div>
+    <div class="gvc">
+      <div><span class="gvc-t">Lo bueno del gimnasio</span><p>Da resultados, y es más fácil cargar las piernas con peso y subir de a poco con kilos. Si te gusta y lo sostenés, es una gran opción.</p></div>
+      <div class="gvc-us"><span class="gvc-t">Lo que suma la calistenia</span><p>La misma fuerza y el mismo músculo: en estudios, las flexiones con progresión dieron resultados parecidos al press de banca. Además entrenás coordinación, control del cuerpo y movilidad, porque te movés con recorridos completos. Y para muchos es más divertido: cada mes desbloqueás un movimiento nuevo.</p><small>Kikuchi y Nakazato, 2017 · Kotarsky y otros, 2018 · Afonso y otros, 2021.</small></div>
     </div>
     <p class="nota">Si ya vas al gimnasio y te funciona, seguí. Si lo dejaste más de una vez, el problema no eras vos: era no tener un plan hecho para tu vida.</p>
   </div>
@@ -641,11 +679,13 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:60;opa
     <div class="tools">
       <div class="tool rv" id="calc">
         <h3>Calculadora de tiempo</h3>
-        <label>Días por semana <output id="o-d">3</output><input type="range" id="c-d" min="2" max="5" value="3"></label>
-        <label>Minutos por sesión <output id="o-m">40</output><input type="range" id="c-m" min="15" max="60" step="5" value="40"></label>
+        <label>Días por semana <output id="o-d">3</output><input type="range" id="c-d" min="1" max="6" value="3"></label>
+        <label>Minutos por sesión <output id="o-m">40</output><input type="range" id="c-m" min="15" max="100" step="5" value="40"></label>
         <label>Minutos de movilidad por sesión <output id="o-mv">10</output><input type="range" id="c-mv" min="0" max="20" step="5" value="10"></label>
         <label>Ida y vuelta al gimnasio (min) <output id="o-v">40</output><input type="range" id="c-v" min="0" max="90" step="5" value="40"></label>
-        <label>Pasos que hacés hoy por día <output id="o-p">4.000</output><input type="range" id="c-p" min="1000" max="12000" step="500" value="4000"></label>
+        <label>Pasos por día (los que hacés hoy) <output id="o-p">4.000</output><input type="range" id="c-p" min="1000" max="12000" step="500" value="4000"></label>
+        <div class="wk" aria-hidden="true"><i id="r-bar"></i></div>
+        <p class="wk-t" id="r-wk"></p>
         <div class="res-grid">
           <div><b id="r-sem">2,5 h</b><span>por semana entrenando</span></div>
           <div><b id="r-pct">1,5 %</b><span>de las 168 horas de tu semana</span></div>
@@ -657,14 +697,15 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:60;opa
       </div>
       <div class="tool rv" id="nivel">
         <h3>Test de nivel</h3>
-        <p class="soft">Hacelo hoy, con descanso entre cada uno. Contá solo repeticiones bien hechas.</p>
-        <label>Flexiones seguidas (en el piso) <output id="o-f">5</output><input type="range" id="n-f" min="0" max="40" value="5"></label>
-        <label>Sentadillas seguidas <output id="o-s">20</output><input type="range" id="n-s" min="0" max="60" value="20"></label>
-        <label>Plancha (segundos) <output id="o-pl">30</output><input type="range" id="n-pl" min="0" max="120" step="5" value="30"></label>
-        <label>Dominadas seguidas <output id="o-dm">0</output><input type="range" id="n-dm" min="0" max="15" value="0"></label>
-        <div class="lvl"><span class="lvl-n" id="n-n">Nivel 1</span><b id="n-t">Base</b><p id="n-p"></p></div>
+        <p class="soft">En cada grupo elegí el ejercicio más difícil que te sale <b>limpio y controlado</b>, varias repeticiones seguidas. Si dudás, elegí el de abajo.</p>
+        <label>Empuje<select id="t-empuje"><option value="0">Todavía ninguno</option><option value="1" selected>Flexiones con rodillas o inclinadas</option><option value="2">Flexiones en el piso y flexiones pica</option><option value="3">Fondos en paralelas, flexiones diamante o declinadas</option><option value="4">Flexiones arqueras, con aplauso o en vertical asistida</option></select></label>
+        <label>Tracción<select id="t-traccion"><option value="0">Todavía ninguno</option><option value="1" selected>Remos australianos y colgarme de la barra</option><option value="2">Negativas de dominada y remos con pies elevados</option><option value="3">Dominadas completas, pronas o supinas</option><option value="4">Dominadas explosivas o en L</option></select></label>
+        <label>Piernas<select id="t-piernas"><option value="0">Todavía ninguno</option><option value="1" selected>Sentadillas y puente de glúteo</option><option value="2">Sentadilla búlgara y sentadilla con salto</option><option value="3">Sentadilla a una pierna asistida</option><option value="4">Sentadilla a una pierna o sissy asistida</option></select></label>
+        <label>Core<select id="t-core"><option value="0">Todavía ninguno</option><option value="1" selected>Plancha y plancha lateral</option><option value="2">Rodillas al pecho en paralelas</option><option value="3">Elevaciones de piernas colgado</option><option value="4">Pies a la barra o L-sit</option></select></label>
+        <div class="lvl"><span class="lvl-n" id="n-n">Nivel 1</span><b id="n-t">Arranque</b><p id="n-p"></p>
+          <ul class="lvl-d" id="n-d"></ul></div>
         <a class="btn cel quiz" href="#">Ver mi diagnóstico completo <span class="ar">→</span></a>
-        <p class="fuente">Es orientativo. En el coaching medimos 9 tests en video.</p>
+        <p class="fuente">Es orientativo. Tu nivel es el de tu grupo más flojo, porque ahí está lo que más rápido te hace avanzar. En el coaching lo medimos con 9 tests en video.</p>
       </div>
     </div>
   </div>
@@ -680,7 +721,7 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:60;opa
         <li><span class="w">Desde los 10 años</span><b>Rugby</b><p>Toda mi vida hice deporte.</p></li>
         <li><span class="w">2020</span><b>Descubro la calistenia</b><p>Arranqué entrenando en grupo con amigos y me enganché.</p></li>
         <li><span class="w">El error</span><b>Me lesioné por ego</b><p>Quise ir más rápido de lo que mi cuerpo podía. Primero el pie, después la mano.</p></li>
-        <li><span class="w">Un año parado</span><b>Mi peor momento físico</b><p>Casi 10 kilos de más, y me costaban hasta las versiones más fáciles de los ejercicios.</p></li>
+        <li><span class="w">Un año parado</span><b>Mi peor momento físico</b><p>Casi 7 kilos de más, y me costaban hasta las versiones más fáciles de los ejercicios.</p></li>
         <li><span class="w">La vuelta</span><b>Instructorado y método propio</b><p>Entendí qué me había fallado y armé un método paso a paso: técnica antes que acrobacia, progresión antes que ego.</p></li>
         <li class="hit"><span class="w">Hoy</span><b>+60 personas ya empezaron conmigo</b><p>Y más de 150.000 personas me siguen en redes.</p></li>
       </ol>
@@ -915,6 +956,19 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:60;opa
   </div>
 </section>
 
+<section id="newsletter" aria-labelledby="t-news">
+  <div class="wrap">
+    <div class="news">
+      <div>
+        <span class="eye">Newsletter</span>
+        <h2 id="t-news"><span class="l1">Un mail por semana.</span> <span class="l2">Tres minutos de lectura.</span></h2>
+        <p>Lo que me sirve a mí y a mis alumnos: entrenamiento, comida y hábitos para ponerte fuerte sin vivir en el gimnasio. Gratis, y te das de baja cuando quieras.</p>
+      </div>
+      <a class="btn cel" href="https://tally.so/r/5X2pKZ" target="_blank" rel="noopener">Quiero recibirla <span class="ar">→</span></a>
+    </div>
+  </div>
+</section>
+
 <section class="faq" id="preguntas" aria-labelledby="t-faq">
   <div class="wrap">
     <div>
@@ -976,7 +1030,7 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:60;opa
   }));
 
   // aparición al hacer scroll
-  const sel = '.head,.cost li,.flip,.stairs-wrap,.prin li,.cmp,.nota,.pil li,.story .photo,.tl li,.quote,.proof li,.blk,.ends>div,.offer,.safe .photo,.promise li,.fit>div,.steps li,.apply,.comm,.path li,.c-inc>div,.gbox>div,.folder li,.end h2,.end p,.end .cta,.strip li,.verdict';
+  const sel = '.head,.cost li,.flip,.stairs-wrap,.prin li,.pcq>div,.gvc>div,.cmp,.nota,.pil li,.story .photo,.tl li,.quote,.proof li,.blk,.ends>div,.offer,.safe .photo,.promise li,.fit>div,.steps li,.apply,.comm,.path li,.c-inc>div,.gbox>div,.folder li,.end h2,.end p,.end .cta,.strip li,.verdict';
   const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), {rootMargin: '0px 0px -8% 0px'});
   document.querySelectorAll(sel).forEach(el => {
     el.classList.add('rv');
@@ -1024,6 +1078,8 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:60;opa
       $('r-pct').textContent = nf(sem / 168 * 100, 1) + ' %';
       $('r-ano').textContent = nf(sem * 52) + ' h';
       $('r-viaje').textContent = nf(d * v * 52 / 60) + ' h';
+      $('r-bar').style.width = Math.max(1.5, sem / 168 * 100) + '%';
+      $('r-wk').textContent = 'Tu semana tiene 168 horas: dormís unas 56 y entrenás ' + nf(sem, 1) + '. Si vas al gimnasio, sumale ' + nf(d * v / 60, 1) + ' h de viaje por semana.';
       const fuerza = d * m, out = [];
       if (fuerza > 60) out.push('Hacés ' + nf(fuerza) + ' minutos de fuerza por semana. Con 30 a 60 minutos ya se ve 10 a 20 % menos riesgo de muerte por cualquier causa; más que eso suma fuerza y músculo, aunque no está claro que sume más años.<small>Momma y otros, British Journal of Sports Medicine, 2022.</small>');
       else if (fuerza >= 30) out.push('Hacés ' + nf(fuerza) + ' minutos de fuerza por semana. Entre 30 y 60 minutos semanales se asocian con 10 a 20 % menos riesgo de muerte por cualquier causa.<small>Momma y otros, British Journal of Sports Medicine, 2022.</small>');
@@ -1031,25 +1087,32 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:60;opa
       if (p < 7000) { const f = 7000 - p; out.push('Te faltan ' + nf(f) + ' pasos por día para llegar a 7.000, unos ' + nf(f / 100) + ' minutos de caminata. Pasar de 2.000 a 7.000 pasos se asoció con 47 % menos riesgo de muerte.<small>Ding y otros, The Lancet Public Health, 2025.</small>'); }
       else out.push('Ya superás los 7.000 pasos por día, donde los estudios ven la mayor parte del beneficio.<small>Ding y otros, The Lancet Public Health, 2025.</small>');
       if (sem * 60 / 7 >= 15) out.push('Sumás ' + nf(sem * 60 / 7) + ' minutos de actividad por día. Con 15 minutos diarios, un estudio con 416.000 personas vio 3 años más de esperanza de vida.<small>Wen y otros, The Lancet, 2011.</small>');
+      if (mv > 0) out.push('Con ' + nf(mv) + ' minutos de movilidad por sesión ganás rango de movimiento. Y entrenar fuerza con recorrido completo también lo mejora, tanto como estirar.<small>Afonso y otros, Healthcare, 2021.</small>');
+      else out.push('Sin movilidad igual ganás rango: la fuerza con recorrido completo mejora la flexibilidad tanto como estirar. Sumarle 5 a 10 minutos lo acelera.<small>Afonso y otros, Healthcare, 2021.</small>');
       out.push('La fuerza te cuida de lesiones: quienes la entrenan tienen menos de un tercio de lesiones deportivas. La movilidad te da rango de movimiento, pero sola no las previene.<small>Lauersen y otros, British Journal of Sports Medicine, 2014.</small>');
       $('r-ret').innerHTML = out.map(t => '<li>' + t + '</li>').join('');
     };
     const L = [
-      ['Nivel 1', 'Base', 'Arrancás con flexiones inclinadas, sentadilla a un banco y colgarte de la barra. En pocas semanas pasás al nivel 2.'],
-      ['Nivel 2', 'Construcción', 'Flexiones en el piso, remos y negativas de dominada. Es donde más rápido se nota el cambio.'],
-      ['Nivel 3', 'Fuerza', 'Dominadas completas, fondos y piernas a una pierna. Ya podés empezar a sumar habilidades.'],
-      ['Nivel 4', 'Habilidades', 'Tenés base para front lever, parada de manos o muscle up, con progresiones bien armadas.']
+      ['Nivel 1', 'Arranque', 'Reaprendés los movimientos básicos con tu propio cuerpo. Se progresa rápido porque todo es nuevo.'],
+      ['Nivel 2', 'Base', 'Ya dominás lo básico con tu peso. Ahora sumás dificultad: flexiones completas, negativas y una pierna.'],
+      ['Nivel 3', 'Fuerza', 'Buscás control y tensión: dominadas y fondos completos, y las primeras posiciones de palanca.'],
+      ['Nivel 4', 'Avanzado', 'Control fino y primeras habilidades: parada de manos, front lever y muscle up con progresiones.']
     ];
+    const NX = {
+      empuje: ['Flexiones inclinadas en una mesa', 'Flexiones en el piso', 'Fondos en paralelas', 'Flexiones arqueras', 'Flexiones en vertical asistida'],
+      traccion: ['Colgarte de la barra 20 a 30 s', 'Negativas de dominada', 'Dominadas completas', 'Dominadas explosivas', 'Front lever agrupado'],
+      piernas: ['Sentadillas a un banco', 'Sentadilla búlgara', 'Sentadilla a una pierna asistida', 'Sentadilla a una pierna con brazo', 'Sentadilla sissy con peso'],
+      core: ['Plancha 20 s', 'Rodillas al pecho en paralelas', 'Elevaciones de piernas colgado', 'Pies a la barra', 'L-sit completo']
+    };
+    const NM = {empuje: 'Empuje', traccion: 'Tracción', piernas: 'Piernas', core: 'Core'};
     const nivel = () => {
-      const f = +$('n-f').value, s = +$('n-s').value, pl = +$('n-pl').value, dm = +$('n-dm').value;
-      $('o-f').textContent = f; $('o-s').textContent = s; $('o-pl').textContent = pl; $('o-dm').textContent = dm;
-      const pts = (f >= 25 ? 3 : f >= 12 ? 2 : f >= 5 ? 1 : 0) + (s >= 40 ? 3 : s >= 25 ? 2 : s >= 10 ? 1 : 0) + (pl >= 90 ? 3 : pl >= 60 ? 2 : pl >= 30 ? 1 : 0) + (dm >= 8 ? 3 : dm >= 3 ? 2 : dm >= 1 ? 1 : 0);
-      let i = pts >= 10 ? 3 : pts >= 6 ? 2 : pts >= 3 ? 1 : 0;
-      if (dm === 0 && i > 1) i = 1;
+      const v = {}; Object.keys(NX).forEach(k => v[k] = +$('t-' + k).value);
+      const i = Math.max(0, Math.min(...Object.values(v)) - 1);
       $('n-n').textContent = L[i][0]; $('n-t').textContent = L[i][1]; $('n-p').textContent = L[i][2];
+      $('n-d').innerHTML = Object.keys(NX).map(k => '<li><b>' + NM[k] + '</b> nivel ' + Math.max(1, v[k]) + ' · próximo paso: ' + NX[k][v[k]] + '</li>').join('');
     };
     ['c-d','c-m','c-mv','c-v','c-p'].forEach(id => $(id).addEventListener('input', calc));
-    ['n-f','n-s','n-pl','n-dm'].forEach(id => $(id).addEventListener('input', nivel));
+    Object.keys(NX).forEach(k => $('t-' + k).addEventListener('change', nivel));
     calc(); nivel();
   }
   const faqs = [
@@ -1066,6 +1129,9 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:60;opa
     ['¿Y las piernas?', 'También se entrenan sin máquinas: sentadillas, estocadas, sentadilla búlgara y puente de glúteos, con progresiones como el resto.'],
     ['¿Lo puedo combinar con el gimnasio, correr o mi deporte?', 'Sí. Armamos el plan alrededor de lo que ya hacés para que sume y no te deje fundido.'],
     ['¿Es normal que me duela el cuerpo los primeros días?', 'El dolor muscular de los primeros días es normal y se va en 2 o 3 días. Si te duele una articulación, se para y se cambia el ejercicio.'],
+    ['¿Estirar antes de entrenar previene lesiones?', 'No, según los estudios. Lo que sí las reduce es entrenar fuerza: quienes la entrenan tienen menos de un tercio de lesiones. Por eso arrancamos con una entrada en calor que mueve las articulaciones y te prepara, no con estiramientos largos.'],
+    ['¿Haciendo abdominales bajo la panza?', 'No se puede bajar grasa de una sola zona. La panza baja cuando bajás grasa en todo el cuerpo: con comida, pasos y fuerza. Los abdominales sirven para tener un core fuerte, no para quemar esa grasa.'],
+    ['¿Cuántos pasos tengo que hacer por día?', 'No hacen falta 10.000. Un estudio grande vio que la mayor parte del beneficio aparece cerca de los 7.000 pasos por día. Si hoy hacés 3.000, subimos de a poco.'],
     ['¿Y si me duele algo?', 'Primero lo consultás con tu médico. Con su visto bueno, adaptamos el plan a eso.']
   ];
   document.getElementById('faqs').innerHTML = faqs.map(([q, r]) => `<details><summary>${q}</summary><p>${r}</p></details>`).join('');
