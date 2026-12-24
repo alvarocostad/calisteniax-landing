@@ -398,6 +398,28 @@ h2 .l2{display:block;margin-top:.06em;font-weight:500;text-transform:none;letter
 .swipe{display:none;font-size:13px;letter-spacing:.08em;color:var(--cel);margin:0 0 10px}
 @media(max-width:760px){.c-more ul{grid-template-columns:minmax(0,1fr)}.swipe{display:block}}
 @media(max-width:900px){.hero .photo .glass{display:none}.hero .photo img{object-position:50% 20%}}
+
+/* herramientas: calculadora y test */
+.tools{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:18px}
+.tool{border-radius:24px;padding:30px;background:linear-gradient(var(--card),var(--card)) padding-box,linear-gradient(140deg,rgba(141,180,255,.5),rgba(141,180,255,.06) 40%,rgba(59,99,255,.3)) border-box;border:1px solid transparent;display:flex;flex-direction:column;gap:16px}
+.tool h3{font-size:24px;text-transform:uppercase;margin:0 0 4px}
+.tool label{display:grid;grid-template-columns:1fr auto;gap:8px 12px;font-size:15px;color:var(--soft)}
+.tool output{color:#fff;font-weight:700}
+.tool input[type=range]{grid-column:1/-1;width:100%;accent-color:var(--cel);height:28px}
+.res-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:6px}
+.res-grid div{border-radius:16px;background:rgba(0,9,92,.45);border:1px solid rgba(141,180,255,.18);padding:16px}
+.res-grid b{display:block;font-size:clamp(26px,3vw,36px);font-weight:900;letter-spacing:-.02em;color:#fff}
+.res-grid span{font-size:13px;color:var(--soft)}
+.ret{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.ret li{position:relative;padding-left:22px;font-size:15px;color:#e1e4ee}.ret li::before{content:"✓";position:absolute;left:0;color:var(--cel);font-weight:900}
+.ret li small{display:block;color:var(--soft);font-size:12px}
+.fuente{font-size:12px;color:var(--soft);margin:0}
+.lvl{border-radius:16px;background:rgba(0,9,92,.45);border:1px solid rgba(141,180,255,.18);padding:18px}
+.lvl-n{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--cel)}
+.lvl b{display:block;font-size:30px;font-weight:900;text-transform:uppercase;margin:4px 0 6px}
+.lvl p{margin:0;color:var(--soft);font-size:15px}
+#nivel .btn{align-self:flex-start}
+@media(max-width:900px){.tools{grid-template-columns:minmax(0,1fr)}.tool{padding:22px}}
 /* cierre */
 .end{text-align:center;background:radial-gradient(60% 80% at 50% 0%,rgba(141,180,255,.25),transparent 70%),var(--azul);overflow:hidden}
 .end h2{font-size:clamp(52px,9vw,140px);letter-spacing:-.045em;line-height:.86}
@@ -591,6 +613,45 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:60;opa
       <li><span class="num">3</span><span class="big">Recuperar</span><p>Sueño y movimiento diario, porque el cuerpo progresa cuando descansa.<small>7 a 9 h de sueño · 8.000 a 10.000 pasos</small></p></li>
       <li><span class="num">4</span><span class="big">Sostener</span><p>Una versión corta del plan para las semanas difíciles. Bajás la dosis en vez de cortar.<small>Sesiones de 10 a 35 min si hace falta</small></p></li>
     </ol>
+  </div>
+</section>
+
+<section id="numeros" aria-labelledby="t-num">
+  <div class="wrap">
+    <div class="head">
+      <span class="eye">Hacé la cuenta</span>
+      <h2 id="t-num"><span class="l1">Cuánto te cuesta.</span> <span class="l2">Cuánto te devuelve.</span></h2>
+      <p>Mové los números con tu semana real. Y después fijate en qué nivel arrancás.</p>
+    </div>
+    <div class="tools">
+      <div class="tool rv" id="calc">
+        <h3>Calculadora de tiempo</h3>
+        <label>Días por semana <output id="o-d">3</output><input type="range" id="c-d" min="2" max="5" value="3"></label>
+        <label>Minutos por sesión <output id="o-m">40</output><input type="range" id="c-m" min="15" max="60" step="5" value="40"></label>
+        <label>Minutos de movilidad por sesión <output id="o-mv">10</output><input type="range" id="c-mv" min="0" max="20" step="5" value="10"></label>
+        <label>Ida y vuelta al gimnasio (min) <output id="o-v">40</output><input type="range" id="c-v" min="0" max="90" step="5" value="40"></label>
+        <label>Pasos que hacés hoy por día <output id="o-p">4.000</output><input type="range" id="c-p" min="1000" max="12000" step="500" value="4000"></label>
+        <div class="res-grid">
+          <div><b id="r-sem">2,5 h</b><span>por semana entrenando</span></div>
+          <div><b id="r-pct">1,5 %</b><span>de las 168 horas de tu semana</span></div>
+          <div><b id="r-ano">130 h</b><span>al año invertidas en vos</span></div>
+          <div><b id="r-viaje">104 h</b><span>al año que no gastás yendo al gimnasio</span></div>
+        </div>
+        <ul class="ret" id="r-ret"></ul>
+        <p class="fuente">Datos de estudios con cientos de miles de personas. Muestran asociaciones, no promesas individuales.</p>
+      </div>
+      <div class="tool rv" id="nivel">
+        <h3>Test de nivel</h3>
+        <p class="soft">Hacelo hoy, con descanso entre cada uno. Contá solo repeticiones bien hechas.</p>
+        <label>Flexiones seguidas (en el piso) <output id="o-f">5</output><input type="range" id="n-f" min="0" max="40" value="5"></label>
+        <label>Sentadillas seguidas <output id="o-s">20</output><input type="range" id="n-s" min="0" max="60" value="20"></label>
+        <label>Plancha (segundos) <output id="o-pl">30</output><input type="range" id="n-pl" min="0" max="120" step="5" value="30"></label>
+        <label>Dominadas seguidas <output id="o-dm">0</output><input type="range" id="n-dm" min="0" max="15" value="0"></label>
+        <div class="lvl"><span class="lvl-n" id="n-n">Nivel 1</span><b id="n-t">Base</b><p id="n-p"></p></div>
+        <a class="btn cel quiz" href="#">Ver mi diagnóstico completo <span class="ar">→</span></a>
+        <p class="fuente">Es orientativo. En el coaching medimos 9 tests en video.</p>
+      </div>
+    </div>
   </div>
 </section>
 
@@ -910,6 +971,47 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:60;opa
   };
   addEventListener('scroll', onScroll, {passive: true}); onScroll();
 
+
+  /* calculadora y test de nivel */
+  {
+    const $ = id => document.getElementById(id);
+    const nf = (n, d=0) => n.toLocaleString('es-AR', {maximumFractionDigits: d, minimumFractionDigits: 0});
+    const calc = () => {
+      const d = +$('c-d').value, m = +$('c-m').value, mv = +$('c-mv').value, v = +$('c-v').value, p = +$('c-p').value;
+      $('o-d').textContent = d; $('o-m').textContent = m; $('o-mv').textContent = mv; $('o-v').textContent = v; $('o-p').textContent = nf(p);
+      const sem = d * (m + mv) / 60;
+      $('r-sem').textContent = nf(sem, 1) + ' h';
+      $('r-pct').textContent = nf(sem / 168 * 100, 1) + ' %';
+      $('r-ano').textContent = nf(sem * 52) + ' h';
+      $('r-viaje').textContent = nf(d * v * 52 / 60) + ' h';
+      const fuerza = d * m, out = [];
+      if (fuerza > 60) out.push('Hacés ' + nf(fuerza) + ' minutos de fuerza por semana. Con 30 a 60 minutos ya se ve 10 a 20 % menos riesgo de muerte por cualquier causa; más que eso suma fuerza y músculo, aunque no está claro que sume más años.<small>Momma y otros, British Journal of Sports Medicine, 2022.</small>');
+      else if (fuerza >= 30) out.push('Hacés ' + nf(fuerza) + ' minutos de fuerza por semana. Entre 30 y 60 minutos semanales se asocian con 10 a 20 % menos riesgo de muerte por cualquier causa.<small>Momma y otros, British Journal of Sports Medicine, 2022.</small>');
+      else out.push('Con 30 minutos de fuerza por semana ya entrás en el rango donde los estudios ven beneficio.<small>Momma y otros, British Journal of Sports Medicine, 2022.</small>');
+      if (p < 7000) { const f = 7000 - p; out.push('Te faltan ' + nf(f) + ' pasos por día para llegar a 7.000, unos ' + nf(f / 100) + ' minutos de caminata. Pasar de 2.000 a 7.000 pasos se asoció con 47 % menos riesgo de muerte.<small>Ding y otros, The Lancet Public Health, 2025.</small>'); }
+      else out.push('Ya superás los 7.000 pasos por día, donde los estudios ven la mayor parte del beneficio.<small>Ding y otros, The Lancet Public Health, 2025.</small>');
+      if (sem * 60 / 7 >= 15) out.push('Sumás ' + nf(sem * 60 / 7) + ' minutos de actividad por día. Con 15 minutos diarios, un estudio con 416.000 personas vio 3 años más de esperanza de vida.<small>Wen y otros, The Lancet, 2011.</small>');
+      out.push('La fuerza te cuida de lesiones: quienes la entrenan tienen menos de un tercio de lesiones deportivas. La movilidad te da rango de movimiento, pero sola no las previene.<small>Lauersen y otros, British Journal of Sports Medicine, 2014.</small>');
+      $('r-ret').innerHTML = out.map(t => '<li>' + t + '</li>').join('');
+    };
+    const L = [
+      ['Nivel 1', 'Base', 'Arrancás con flexiones inclinadas, sentadilla a un banco y colgarte de la barra. En pocas semanas pasás al nivel 2.'],
+      ['Nivel 2', 'Construcción', 'Flexiones en el piso, remos y negativas de dominada. Es donde más rápido se nota el cambio.'],
+      ['Nivel 3', 'Fuerza', 'Dominadas completas, fondos y piernas a una pierna. Ya podés empezar a sumar habilidades.'],
+      ['Nivel 4', 'Habilidades', 'Tenés base para front lever, parada de manos o muscle up, con progresiones bien armadas.']
+    ];
+    const nivel = () => {
+      const f = +$('n-f').value, s = +$('n-s').value, pl = +$('n-pl').value, dm = +$('n-dm').value;
+      $('o-f').textContent = f; $('o-s').textContent = s; $('o-pl').textContent = pl; $('o-dm').textContent = dm;
+      const pts = (f >= 25 ? 3 : f >= 12 ? 2 : f >= 5 ? 1 : 0) + (s >= 40 ? 3 : s >= 25 ? 2 : s >= 10 ? 1 : 0) + (pl >= 90 ? 3 : pl >= 60 ? 2 : pl >= 30 ? 1 : 0) + (dm >= 8 ? 3 : dm >= 3 ? 2 : dm >= 1 ? 1 : 0);
+      let i = pts >= 10 ? 3 : pts >= 6 ? 2 : pts >= 3 ? 1 : 0;
+      if (dm === 0 && i > 1) i = 1;
+      $('n-n').textContent = L[i][0]; $('n-t').textContent = L[i][1]; $('n-p').textContent = L[i][2];
+    };
+    ['c-d','c-m','c-mv','c-v','c-p'].forEach(id => $(id).addEventListener('input', calc));
+    ['n-f','n-s','n-pl','n-dm'].forEach(id => $(id).addEventListener('input', nivel));
+    calc(); nivel();
+  }
   const faqs = [
     ['¿Qué es el diagnóstico 1 a 1?', 'Un test de 2 minutos sobre tu entrenamiento, tu descanso, tu comida y tu tiempo. Al terminar ves qué te está frenando y cuál es tu primer paso. Es gratis y no te compromete a nada.'],
     ['No hago ni una dominada. ¿Llego?', 'Sí. Arrancás en el paso que te corresponde y subís de a uno hasta llegar.'],
