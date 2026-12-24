@@ -254,8 +254,8 @@ a:focus-visible,summary:focus-visible,button:focus-visible{outline:2px solid var
 @media(max-width:560px){.offer .btn{width:100%}}
 
 /* riesgo */
-.safe{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(36px,6vw,96px);align-items:center}
-.safe .photo{position:relative;aspect-ratio:4/5;border-radius:26px;overflow:hidden;box-shadow:0 0 0 1px rgba(141,180,255,.14)}
+.safe{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(36px,6vw,96px);align-items:center}
+.safe .photo{position:relative;aspect-ratio:4/3;border-radius:26px;overflow:hidden;box-shadow:0 0 0 1px rgba(141,180,255,.14)}
 .safe .photo img{width:100%;height:100%;object-fit:cover;filter:grayscale(1) contrast(1.08)}
 .safe h2{margin-bottom:34px}
 .promise{display:grid;gap:12px}
@@ -263,7 +263,7 @@ a:focus-visible,summary:focus-visible,button:focus-visible{outline:2px solid var
 .promise .ic{width:52px;height:52px;border-radius:15px;display:grid;place-items:center;background:var(--azul);border:1px solid rgba(141,180,255,.3);color:var(--cel)}
 .promise b{display:block;font-size:19px;margin-bottom:4px}
 .promise p{color:var(--soft);font-size:16px}
-@media(max-width:860px){.safe{grid-template-columns:minmax(0,1fr)}.safe .photo{max-width:420px;aspect-ratio:1/1}}
+@media(max-width:860px){.safe{grid-template-columns:minmax(0,1fr)}.safe .photo{max-width:560px;aspect-ratio:4/3}}
 @media(max-width:520px){.promise li{grid-template-columns:minmax(0,1fr);gap:14px}}
 .fit{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:clamp(64px,8vw,104px)}
 .fit>div{border-radius:24px;padding:clamp(26px,3vw,42px);border:1px solid var(--line)}
@@ -384,6 +384,15 @@ details p{padding:0 0 24px;color:var(--soft);max-width:38em}
 @keyframes shine{0%,70%{left:-60%}100%{left:130%}}
 @media(prefers-reduced-motion:reduce){.btn.cel::after{animation:none;display:none}}
 
+
+/* títulos en dos líneas: mayúscula gruesa arriba, fina con degradé abajo */
+h2{font-size:clamp(34px,5vw,72px)}
+h2 .l1{display:block}
+h2 .l2{display:block;margin-top:.06em;font-weight:500;text-transform:none;letter-spacing:-.03em;font-size:1.02em;line-height:1.02;padding-bottom:.06em;background:linear-gradient(95deg,#cfe0ff 0%,var(--cel) 45%,#5b7dff 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.head{position:relative}
+.head::before{content:"";position:absolute;left:-8%;top:-30%;width:60%;height:160%;background:radial-gradient(closest-side,rgba(59,99,255,.16),transparent);pointer-events:none;z-index:-1}
+.eye{letter-spacing:.32em}
+
 /* cierre */
 .end{text-align:center;background:radial-gradient(60% 80% at 50% 0%,rgba(141,180,255,.25),transparent 70%),var(--azul);overflow:hidden}
 .end h2{font-size:clamp(52px,9vw,140px);letter-spacing:-.045em;line-height:.86}
@@ -481,7 +490,7 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:60;opa
   <div class="wrap">
     <div class="head">
       <span class="eye">¿Te suena?</span>
-      <h2 id="t-suena">Arrancás con todo. Y a las tres semanas, <em>otra vez a cero.</em></h2>
+      <h2 id="t-suena"><span class="l1">Arrancás con todo.</span> <span class="l2">Y a las tres semanas, otra vez a cero.</span></h2>
       <p>Tocá las que te pasan. Es la forma más rápida de saber si esta página es para vos.</p>
     </div>
     <div class="mirror" id="mirror">
@@ -503,7 +512,7 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:60;opa
   <div class="wrap">
     <div class="head">
       <span class="eye">Lo que cuesta seguir igual</span>
-      <h2 id="t-costo">El problema no es este mes. Es repetirlo todos los años.</h2>
+      <h2 id="t-costo"><span class="l1">El problema no es este mes.</span> <span class="l2">Es repetirlo todos los años.</span></h2>
     </div>
     <ol class="cost">
       <li><span class="w">Tiempo</span><b>Cada vez que volvés a cero, perdés lo que ya habías ganado.</b><p>Semanas de esfuerzo que se van porque el plan no aguantó una semana complicada.</p></li>
@@ -518,13 +527,13 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:60;opa
   <div class="wrap">
     <div class="head">
       <span class="eye">El método CalisteniaX</span>
-      <h2 id="t-bases">No te faltan ganas. Te faltan <em>las bases.</em></h2>
-      <p>Todo lo que hago sale de una idea simple: subir de a un peldaño. No pasás al siguiente hasta dominar el anterior. Así no te lesionás, no te estancás y lo que ganás se queda.</p>
+      <h2 id="t-bases"><span class="l1">No te faltan ganas.</span> <span class="l2">Te faltan las bases.</span></h2>
+      <p>Todo lo que hago sale de una idea simple: subir paso a paso. No pasás al siguiente hasta dominar el anterior. Así no te lesionás, no te estancás y lo que ganás se queda.</p>
     </div>
     <div class="stairs-wrap">
       <div class="stairs-top">
         <h3>Ejemplo real: tu primera dominada</h3>
-        <p>Siete peldaños, del primer día colgado de la barra a tu primera repetición limpia. Cada uno tiene una marca clara para pasar al siguiente.</p>
+        <p>Siete pasos, del primer día colgado de la barra a tu primera repetición limpia. Cada uno tiene una marca clara para pasar al siguiente.</p>
       </div>
       <ol class="stairs" id="stairs">
         <li class="st" style="--k:0"><span class="n">1</span><b>Colgado pasivo</b><span>Pasás con 30 s sin soltarte</span></li>
@@ -538,7 +547,7 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:60;opa
     </div>
     <ul class="prin">
       <li><b>Técnica antes que acrobacia.</b><p>Primero aprendés a moverte bien. Después llegan los movimientos difíciles, y llegan para quedarse.</p></li>
-      <li><b>Progresión antes que ego.</b><p>Avanzás por peldaños. Es exactamente lo que no hice yo, y por eso me lesioné.</p></li>
+      <li><b>Progresión antes que ego.</b><p>Avanzás paso a paso. Es exactamente lo que no hice yo, y por eso me lesioné.</p></li>
       <li><b>Un plan para tu vida real.</b><p>Se arma con tus horarios, tu lugar y tu nivel. Si la semana se complica, el plan se achica, no se corta.</p></li>
     </ul>
   </div>
@@ -548,14 +557,15 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:60;opa
   <div class="wrap">
     <div class="head">
       <span class="eye">Por qué calistenia</span>
-      <h2 id="t-vs">El gimnasio no es el problema. Ir sin plan, sí.</h2>
+      <h2 id="t-vs"><span class="l1">El gimnasio no es el problema.</span> <span class="l2">Ir sin plan, sí.</span></h2>
       <p>La mayoría paga la cuota, va dos semanas, hace máquinas sueltas y deja. No es falta de ganas: nadie le dijo qué hacer, nadie la corrigió y nadie le bajó la dosis cuando la semana se complicó.</p>
     </div>
     <div class="cmp" role="table" aria-label="Gimnasio sin plan comparado con calistenia con CalisteniaX">
       <div class="row hd" role="row"><span role="columnheader"></span><span role="columnheader">Gimnasio sin plan</span><span class="us" role="columnheader">Calistenia con CalisteniaX</span></div>
       <div class="row" role="row"><span class="k" role="cell">Dónde entrenás</span><span class="gy" role="cell">Donde está el gimnasio, en su horario y con el viaje</span><span class="cx" role="cell">En una barra, una plaza o tu casa, cuando te queda bien</span></div>
-      <div class="row" role="row"><span class="k" role="cell">Qué hacés cada día</span><span class="gy" role="cell">Máquinas sueltas o una rutina de internet</span><span class="cx" role="cell">Un plan por peldaños armado a partir de tus tests</span></div>
-      <div class="row" role="row"><span class="k" role="cell">Quién te corrige</span><span class="gy" role="cell">Nadie, o un profe con 30 personas a la vez</span><span class="cx" role="cell">Yo, revisando tus videos cada 2 semanas</span></div>
+      <div class="row" role="row"><span class="k" role="cell">Qué hacés cada día</span><span class="gy" role="cell">Máquinas sueltas o una rutina de internet</span><span class="cx" role="cell">Un plan paso a paso armado a partir de tus tests</span></div>
+      <div class="row" role="row"><span class="k" role="cell">Quién te corrige</span><span class="gy" role="cell">Nadie, o un profe con 30 personas a la vez</span><span class="cx" role="cell">Yo, cada semana: en el chequeo con llamada reviso tus videos y te corrijo</span></div>
+      <div class="row" role="row"><span class="k" role="cell">Qué comés</span><span class="gy" role="cell">Lo que salga, o una dieta que dejás a la semana</span><span class="cx" role="cell">Un plan de alimentación de una nutricionista, que te corrige 2 veces por semana</span></div>
       <div class="row" role="row"><span class="k" role="cell">Cuando la semana se complica</span><span class="gy" role="cell">Dejás de ir y volvés a cero</span><span class="cx" role="cell">Hacés la versión corta del plan, de 10 a 35 minutos</span></div>
       <div class="row" role="row"><span class="k" role="cell">Qué construís</span><span class="gy" role="cell">Músculos sueltos, sin saber si estás mejorando</span><span class="cx" role="cell">Fuerza con tu propio cuerpo que se nota y que medís</span></div>
     </div>
@@ -567,11 +577,11 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:60;opa
   <div class="wrap">
     <div class="head">
       <span class="eye">Cuatro pilares</span>
-      <h2 id="t-pil">El resultado no sale solo de entrenar.</h2>
+      <h2 id="t-pil"><span class="l1">El resultado no sale</span> <span class="l2">solo de entrenar.</span></h2>
       <p>Trabajamos las cuatro cosas que deciden si cambiás o no.</p>
     </div>
     <ol class="pil">
-      <li><span class="num">1</span><span class="big">Entrenar</span><p>Tu plan por peldaños, a partir de tus tests: empuje, tracción, piernas y core.<small>3 a 4 sesiones por semana</small></p></li>
+      <li><span class="num">1</span><span class="big">Entrenar</span><p>Tu plan paso a paso, a partir de tus tests: empuje, tracción, piernas y core.<small>3 a 4 sesiones por semana</small></p></li>
       <li><span class="num">2</span><span class="big">Comer</span><p>Comida real medida con tu mano, sin contar calorías ni prohibir nada.<small>80% real · 20% flexible</small></p></li>
       <li><span class="num">3</span><span class="big">Recuperar</span><p>Sueño y movimiento diario, porque el cuerpo progresa cuando descansa.<small>7 a 9 h de sueño · 8.000 a 10.000 pasos</small></p></li>
       <li><span class="num">4</span><span class="big">Sostener</span><p>Una versión corta del plan para las semanas difíciles. Bajás la dosis en vez de cortar.<small>Sesiones de 10 a 35 min si hace falta</small></p></li>
@@ -584,13 +594,13 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:60;opa
     <figure class="photo tint"><img src="img/alvaro-parada-de-manos.jpg" alt="Álvaro Costa haciendo una parada de manos sobre paralelas de madera" width="1200" height="1500" loading="lazy"></figure>
     <div>
       <span class="eye">Quién te entrena</span>
-      <h2 id="t-yo">Soy Álvaro. Y también me salteé las bases.</h2>
+      <h2 id="t-yo"><span class="l1">Soy Álvaro.</span> <span class="l2">Y también me salteé las bases.</span></h2>
       <ol class="tl" id="tl">
         <li><span class="w">Desde los 10 años</span><b>Rugby</b><p>Toda mi vida hice deporte.</p></li>
         <li><span class="w">2020</span><b>Descubro la calistenia</b><p>Arranqué entrenando en grupo con amigos y me enganché.</p></li>
         <li><span class="w">El error</span><b>Me lesioné por ego</b><p>Quise ir más rápido de lo que mi cuerpo podía. Primero el pie, después la mano.</p></li>
         <li><span class="w">Un año parado</span><b>Mi peor momento físico</b><p>Casi 10 kilos de más, y me costaban hasta las versiones más fáciles de los ejercicios.</p></li>
-        <li><span class="w">La vuelta</span><b>Instructorado y método propio</b><p>Entendí qué me había fallado y armé un método por peldaños: técnica antes que acrobacia, progresión antes que ego.</p></li>
+        <li><span class="w">La vuelta</span><b>Instructorado y método propio</b><p>Entendí qué me había fallado y armé un método paso a paso: técnica antes que acrobacia, progresión antes que ego.</p></li>
         <li class="hit"><span class="w">Hoy</span><b>+60 personas ya empezaron conmigo</b><p>Y más de 150.000 personas me siguen en redes.</p></li>
       </ol>
       <p class="quote">No aparento perfección: muestro evolución. Armé CalisteniaX para que no pierdas el tiempo que perdí yo.</p>
@@ -608,18 +618,18 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:60;opa
   <div class="wrap">
     <div class="head">
       <span class="eye">¿Te suena?</span>
-      <h2 id="t-ts">Si te ves en alguno, <em>esto es para vos.</em></h2>
+      <h2 id="t-ts"><span class="l1">Si te ves en alguno,</span> <span class="l2">esto es para vos.</span></h2>
       <p>Diez situaciones que escucho todas las semanas, y qué hacemos con cada una.</p>
     </div>
     <div class="avs">
         <article class="av rv"><span class="av-n">01</span><h3>Oficina, 9 horas sentado</h3><p class="av-q">“Llegás a casa sin energía y el gimnasio te come dos horas que no tenés.”</p><p class="av-h"><b>Qué hacemos:</b> 3 sesiones de 45 minutos y 8.000 pasos por día, metidos en tu semana.</p><p class="av-r"><b>Lo posible en 90 días:</b> Más energía en el día y fuerza que sube cada semana.</p></article>
         <article class="av rv"><span class="av-n">02</span><h3>Viajás por trabajo</h3><p class="av-q">“Cada viaje te corta la racha y volvés a empezar de cero.”</p><p class="av-h"><b>Qué hacemos:</b> Plan A, B y C: la versión que entra en un hotel, una plaza o 20 minutos.</p><p class="av-r"><b>Lo posible en 90 días:</b> Sostener 3 sesiones por semana aunque estés afuera.</p></article>
-        <article class="av rv"><span class="av-n">03</span><h3>Arrancás de cero</h3><p class="av-q">“No te sale ni una flexión y te da vergüenza empezar.”</p><p class="av-h"><b>Qué hacemos:</b> Arrancás en el escalón 1: pared, mesa, rodillas. Nadie salta pasos.</p><p class="av-r"><b>Lo posible en 90 días:</b> Subir 2 o 3 escalones en cada movimiento.</p></article>
+        <article class="av rv"><span class="av-n">03</span><h3>Arrancás de cero</h3><p class="av-q">“No te sale ni una flexión y te da vergüenza empezar.”</p><p class="av-h"><b>Qué hacemos:</b> Arrancás en el paso 1: pared, mesa, rodillas. Nadie se saltea ninguno.</p><p class="av-r"><b>Lo posible en 90 días:</b> Subir 2 o 3 pasos en cada movimiento.</p></article>
         <article class="av rv"><span class="av-n">04</span><h3>Siempre abandonás</h3><p class="av-q">“Arrancás con todo y a las 3 semanas lo dejás.”</p><p class="av-h"><b>Qué hacemos:</b> Un plan corto para la semana mala: bajás la dosis en vez de cortar.</p><p class="av-r"><b>Lo posible en 90 días:</b> 12 semanas seguidas sin volver a cero.</p></article>
-        <article class="av rv"><span class="av-n">05</span><h3>El gimnasio no te funcionó</h3><p class="av-q">“Pagaste meses, fuiste, y el espejo no cambió.”</p><p class="av-h"><b>Qué hacemos:</b> Cada semana un número a superar: repeticiones, segundos o escalón.</p><p class="av-r"><b>Lo posible en 90 días:</b> Ver en números cuánto avanzaste, semana a semana.</p></article>
+        <article class="av rv"><span class="av-n">05</span><h3>El gimnasio no te funcionó</h3><p class="av-q">“Pagaste meses, fuiste, y el espejo no cambió.”</p><p class="av-h"><b>Qué hacemos:</b> Cada semana un número a superar: repeticiones, segundos o paso.</p><p class="av-r"><b>Lo posible en 90 días:</b> Ver en números cuánto avanzaste, semana a semana.</p></article>
         <article class="av rv"><span class="av-n">06</span><h3>Te sobran kilos</h3><p class="av-q">“Hiciste dietas, sufriste y volviste al mismo peso.”</p><p class="av-h"><b>Qué hacemos:</b> Comida 80/20 medida con la mano, proteína y pasos. Sin contar calorías.</p><p class="av-r"><b>Lo posible en 90 días:</b> Bajar hasta 1 % de tu peso por semana: con 100 kg, hasta 4 kg en las primeras 4 semanas.</p></article>
         <article class="av rv"><span class="av-n">07</span><h3>Pasaste los 40 y te duele algo</h3><p class="av-q">“Tenés miedo de lastimarte y por eso no arrancás.”</p><p class="av-h"><b>Qué hacemos:</b> Técnica antes que carga. Si un ejercicio molesta, se cambia.</p><p class="av-r"><b>Lo posible en 90 días:</b> Entrenar 3 veces por semana sin que el dolor te frene.</p></article>
-        <article class="av rv"><span class="av-n">08</span><h3>Querés tu primera dominada</h3><p class="av-q">“Te colgás de la barra y no subís ni un poco.”</p><p class="av-h"><b>Qué hacemos:</b> 7 escalones: colgarte, escápulas, negativas, isométricas, asistidas, completas.</p><p class="av-r"><b>Lo posible en 90 días:</b> Tu primera dominada, o los escalones que te dejan a un paso.</p></article>
+        <article class="av rv"><span class="av-n">08</span><h3>Querés tu primera dominada</h3><p class="av-q">“Te colgás de la barra y no subís ni un poco.”</p><p class="av-h"><b>Qué hacemos:</b> 7 pasos: colgarte, escápulas, negativas, isométricas, asistidas, completas.</p><p class="av-r"><b>Lo posible en 90 días:</b> Tu primera dominada, o quedarte a un paso de lograrla.</p></article>
         <article class="av rv"><span class="av-n">09</span><h3>Padre, sin tiempo para vos</h3><p class="av-q">“Te ocupás de todos menos de vos.”</p><p class="av-h"><b>Qué hacemos:</b> Sesiones de 20 a 35 minutos en casa para los días imposibles.</p><p class="av-r"><b>Lo posible en 90 días:</b> Volver a tener un rato tuyo, 3 veces por semana.</p></article>
         <article class="av rv"><span class="av-n">10</span><h3>Ya entrenás y te estancaste</h3><p class="av-q">“Hace meses que hacés lo mismo y no avanzás.”</p><p class="av-h"><b>Qué hacemos:</b> Calibración con 9 tests y un plan de habilidades: front, parada de manos, muscle up.</p><p class="av-r"><b>Lo posible en 90 días:</b> Salir del estancamiento y empezar tu primera habilidad.</p></article>
     </div>
@@ -632,8 +642,8 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:60;opa
   <div class="wrap">
     <div class="head">
       <span class="eye">Coaching 1 a 1</span>
-      <h2 id="t-90">Tus 90 días, en 3 bloques.</h2>
-      <p>No es una rutina en PDF. Te veo entrenar, ajusto el plan y estoy del otro lado del WhatsApp.</p>
+      <h2 id="t-90"><span class="l1">Tus 90 días,</span> <span class="l2">en 3 bloques.</span></h2>
+      <p>No es una rutina en PDF. Te llevamos de la mano: yo con tu entrenamiento y una nutricionista con tu alimentación, con un chequeo cada semana.</p>
     </div>
     <ol class="blocks">
       <li class="blk"><span class="bar"><i style="--w:33%"></i></span><span class="when">Días 1 a 30</span><h3>Construir la base</h3><p>Técnica, dosis justa y hábito. Las dos primeras semanas confirmamos que el plan entra en tu vida real.</p></li>
@@ -641,7 +651,7 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:60;opa
       <li class="blk"><span class="bar"><i style="--w:100%"></i></span><span class="when">Días 61 a 90</span><h3>Consolidar</h3><p>Fijamos lo logrado y medimos cuánto avanzaste en cada zona.</p></li>
     </ol>
     <div class="ends">
-      <div><b>Antes del día 1</b>Calibración física: grabás 9 tests y en la llamada de inicio te explico tu plan.</div>
+      <div><b>Antes del día 1</b>Calibración física con 9 tests, llamada de inicio conmigo y sesión con la nutricionista. Primero los datos, después el plan.</div>
       <div><b>Después del día 90</b>Tu mapa de 6 a 12 meses. Seguir es la siguiente etapa, no empezar de nuevo.</div>
     </div>
 
@@ -653,19 +663,22 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:60;opa
       <div class="cols">
         <div><h4>Tu punto de partida</h4><ul>
           <li><b>Calibración física</b><span>9 tests en video para medir tu nivel real en pecho, espalda, tríceps, piernas y core.</span></li>
-          <li><b>Llamada de inicio conmigo</b><span>Te explico tu plan y el porqué de cada decisión.</span></li>
+          <li><b>Llamada de inicio conmigo</b><span>Objetivos con fecha y tu calendario: qué días, a qué hora y dónde entrenás. Te explico el porqué de cada decisión.</span></li>
+          <li><b>Sesión con la nutricionista</b><span>Arma tu plan de alimentación con opciones para cada comida, con lo que ya te gusta.</span></li>
           <li><b>Tu mapa de 6 a 12 meses</b><span>Desde el día 1 sabés hacia dónde vamos.</span></li>
         </ul></div>
         <div><h4>Tu plan</h4><ul>
-          <li><b>Programa de 90 días</b><span>3 bloques de 4 semanas con tus ejercicios, series y descansos.</span></li>
-          <li><b>Progresiones por peldaños</b><span>Desde tu primera flexión bien hecha hasta tu primera dominada, sin saltarte pasos.</span></li>
-          <li><b>Plan para semanas difíciles</b><span>Versiones de 25 a 35 y de 10 a 20 minutos para no cortar nunca.</span></li>
-          <li><b>Alimentación 80/20</b><span>Platos armados con tu mano, sin balanza ni prohibiciones.</span></li>
+          <li><b>Tu planilla de 90 días</b><span>3 bloques de 4 semanas con tus ejercicios, series, repeticiones y descansos, calculados con tus tests.</span></li>
+          <li><b>Progresiones paso a paso</b><span>Desde tu primera flexión bien hecha hasta tu primera dominada, sin saltarte ninguno.</span></li>
+          <li><b>Plan B y Plan C</b><span>Versiones de 25 a 35 y de 10 a 20 minutos para las semanas difíciles o de viaje.</span></li>
+          <li><b>Plan de alimentación</b><span>Hecho por la nutricionista, 80/20 y con porciones medidas con tu mano.</span></li>
+          <li><b>Hábitos</b><span>Pasos diarios y sueño, con metas claras para cada semana.</span></li>
           <li><b>Biblioteca del movimiento</b><span>Cada ejercicio explicado en un solo lugar.</span></li>
         </ul></div>
         <div><h4>Tu seguimiento</h4><ul>
-          <li><b>Revisión de técnica cada 2 semanas</b><span>Miro tus videos, te corrijo y ajusto el plan.</span></li>
-          <li><b>WhatsApp directo conmigo</b><span>Para tus dudas entre una revisión y la siguiente.</span></li>
+          <li><b>Chequeo semanal con llamada</b><span>Cada semana: peso, medidas, fotos y tus videos. Te corrijo la técnica y ajusto el plan en el momento.</span></li>
+          <li><b>Nutricionista 2 veces por semana</b><span>Revisa lo que comiste y te corrige para que no te salgas del plan.</span></li>
+          <li><b>WhatsApp con tu equipo</b><span>Yo y la nutricionista, para tus dudas entre un chequeo y el siguiente.</span></li>
           <li><b>Medición al final de cada bloque</b><span>Repetimos los tests y ves cuánto avanzaste.</span></li>
           <li><b>Mentalidad y hábitos</b><span>Bono: para que el cambio sea de identidad, no solo de kilos.</span></li>
         </ul></div>
@@ -678,10 +691,10 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:60;opa
 <section aria-labelledby="t-safe">
   <div class="wrap">
     <div class="safe">
-      <figure class="photo tint"><img src="img/alvaro-cuclillas.jpg" alt="Álvaro Costa en cuclillas junto a sus paralelas de madera, mirando a cámara" width="1200" height="1500" loading="lazy"></figure>
+      <figure class="photo tint"><img src="img/alvaro-flexion-paralelas.jpg" alt="Álvaro Costa haciendo una flexión sobre paralelas de madera" width="1600" height="1200" loading="lazy"></figure>
       <div>
         <span class="eye">Sin riesgo de arrancar mal</span>
-        <h2 id="t-safe">Primero te escucho. Después decidimos.</h2>
+        <h2 id="t-safe"><span class="l1">Primero te escucho.</span> <span class="l2">Después decidimos.</span></h2>
         <ul class="promise">
           <li><span class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><div><b>El diagnóstico es gratis</b><p>2 minutos desde el celular. Ves qué te está frenando y no te compromete a nada.</p></div></li>
           <li><span class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 1 1-4-7.5"/><path d="M8 12l3 3 9-9"/></svg></span><div><b>Si no es para vos, te lo digo</b><p>Tus respuestas las leo yo. Si el 1 a 1 no encaja, te paso otra opción, como los recursos gratis o la comunidad.</p></div></li>
@@ -711,7 +724,7 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:60;opa
   <div class="wrap">
     <div class="head">
       <span class="eye">Cómo empezar</span>
-      <h2 id="t-pasos">Tres pasos y arrancás.</h2>
+      <h2 id="t-pasos"><span class="l1">Tres pasos</span> <span class="l2">y arrancás.</span></h2>
       <p>Sin vueltas. Así llegás de esta página a tu primera semana de entrenamiento.</p>
     </div>
     <ol class="steps">
@@ -730,7 +743,7 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:60;opa
   <div class="wrap">
     <div class="comm">
       <span class="live"><i></i>Lista de espera abierta</span>
-      <h2 id="t-com">¿Preferís entrenar por tu cuenta?</h2>
+      <h2 id="t-com"><span class="l1">¿Preferís entrenar</span> <span class="l2">por tu cuenta?</span></h2>
       <p class="c-name">Comunidad CalisteniaX</p>
       <p class="soft c-lead">Estoy creando lo que me hubiese encantado tener cuando empecé: un lugar que te guíe, te evite el estancamiento y que sea personal y cercano. Recibís un programa base y, con mi guía y un grupo en el mismo camino, aprendés a decidir tu propio entrenamiento.</p>
       <p class="c-sub">El camino que vas a recorrer</p>
@@ -759,7 +772,7 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:60;opa
     <div class="gbox">
       <div>
         <span class="pill">Gratis</span>
-        <h2 id="t-free">¿Todavía no es momento? <em>Arrancá gratis.</em></h2>
+        <h2 id="t-free"><span class="l1">¿Todavía no es momento?</span> <span class="l2">Arrancá gratis.</span></h2>
         <p class="lead">La carpeta "21 días de calistenia sin improvisar": encontrás tu nivel, seguís un plan de 3 sesiones por semana y entrás a mi comunidad gratuita de WhatsApp, donde nos mantenemos activos con retos, rutinas y respuestas a tus dudas.</p>
         <div class="ctas">
           <a class="btn cel" href="gratis/">Acceder a los recursos gratis <span class="ar">→</span></a>
@@ -786,7 +799,7 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:60;opa
   <div class="wrap">
     <div>
       <span class="eye">Preguntas</span>
-      <h2 id="t-faq">Antes de empezar.</h2>
+      <h2 id="t-faq"><span class="l1">Antes de</span> <span class="l2">empezar.</span></h2>
       <p class="soft" style="margin-top:22px">¿Otra duda? Escribime por <a class="wa-link" href="#">WhatsApp</a> o por <a href="https://www.instagram.com/alvarocosta.fit/">Instagram</a> y te respondo yo.</p>
     </div>
     <div id="faqs"></div>
@@ -795,7 +808,7 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:60;opa
 
 <section class="end" aria-labelledby="t-fin">
   <div class="wrap">
-    <h2 id="t-fin">Fuerza a<br>largo plazo.</h2>
+    <h2 id="t-fin"><span class="l1">Fuerza a largo</span> <span class="l2">plazo.</span></h2>
     <p>Empezá por saber dónde estás. En 2 minutos ves qué te frena y cuál es tu primer paso.</p>
     <div class="cta">
       <a class="btn cel quiz" href="#">Hacer el diagnóstico 1 a 1 <span class="ar">→</span></a>
@@ -879,11 +892,11 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:60;opa
 
   const faqs = [
     ['¿Qué es el diagnóstico 1 a 1?', 'Un test de 2 minutos sobre tu entrenamiento, tu descanso, tu comida y tu tiempo. Al terminar ves qué te está frenando y cuál es tu primer paso. Es gratis y no te compromete a nada.'],
-    ['No hago ni una dominada. ¿Llego?', 'Sí. Arrancás en el peldaño que te corresponde y subís de a uno hasta llegar.'],
+    ['No hago ni una dominada. ¿Llego?', 'Sí. Arrancás en el paso que te corresponde y subís de a uno hasta llegar.'],
     ['¿Necesito gimnasio o equipo?', 'No. Alcanza con una barra, una plaza o tu casa. El plan se arma con lo que tengas.'],
     ['¿Cuánto tiempo le tengo que dedicar?', 'Entre 3 y 4 horas por semana. En semanas pesadas usás una versión corta del plan, de 25 a 35 minutos, o una mínima de 10 a 20.'],
-    ['¿Tengo que contar calorías?', 'No hace falta. Armás cada plato con tu mano: una palma de proteína, un puño de carbohidratos, un pulgar de grasa y medio plato de verduras. Si más adelante querés más precisión, lo vemos juntos.'],
-    ['¿Tengo que grabar videos?', 'Sí: los 9 tests de la calibración y los ejercicios que revisamos cada 2 semanas. Con el celular alcanza.'],
+    ['¿Tengo que contar calorías?', 'No hace falta. Armás cada plato con tu mano: una palma de proteína, un puño de carbohidratos, un pulgar de grasa y medio plato de verduras. La nutricionista te arma el plan y lo revisa con vos 2 veces por semana.'],
+    ['¿Tengo que grabar videos?', 'Sí: los 9 tests de la calibración y los ejercicios que revisamos cada semana en el chequeo. Con el celular alcanza.'],
     ['¿Qué diferencia hay entre el coaching, la comunidad y los recursos gratis?', 'En el coaching 1 a 1 te armo el plan a partir de tus tests y lo reviso con vos. En la comunidad aprendés a decidir tu propio entrenamiento con un programa base, clases y un grupo. Los recursos gratis son una carpeta de 21 días para arrancar por tu cuenta, dentro de la comunidad gratuita de WhatsApp.'],
     ['¿Y después de los 90 días?', 'Desde la llamada de inicio armamos tu mapa de 6 a 12 meses. Seguir es la siguiente etapa, no empezar de nuevo. El objetivo final es que aprendas a entrenarte solo.'],
     ['¿Y si me duele algo?', 'Primero lo consultás con tu médico. Con su visto bueno, adaptamos el plan a eso.']
