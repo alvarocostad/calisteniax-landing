@@ -101,11 +101,11 @@ a:focus-visible,summary:focus-visible,button:focus-visible{outline:2px solid var
 
 /* franja de datos */
 .strip{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:rgba(255,255,255,.012)}
-.strip ul{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+.strip ul{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
 .strip li{padding:30px 24px;border-left:1px solid var(--line);font-size:14px;color:var(--soft)}
 .strip li:first-child{border-left:0;padding-left:0}
 .strip b{display:block;color:#fff;font-size:clamp(22px,2.4vw,30px);font-weight:900;text-transform:uppercase;letter-spacing:-.02em;line-height:1.05;margin-bottom:4px}
-@media(max-width:760px){.strip ul{grid-template-columns:repeat(2,minmax(0,1fr))}.strip li:nth-child(3){border-left:0;padding-left:0;grid-column:1/-1}.strip li:nth-child(n+3){border-top:1px solid var(--line)}.strip li{padding:24px 16px}}
+@media(max-width:760px){.strip ul{grid-template-columns:repeat(2,minmax(0,1fr))}.strip li:nth-child(3){border-left:0;padding-left:0}.strip li:nth-child(n+3){border-top:1px solid var(--line)}.strip li{padding:24px 16px}}
 
 /* te suena */
 .mirror{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
@@ -539,6 +539,7 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:60;opa
     </div>
     <figure class="photo tint">
       <img src="img/alvaro.jpg" alt="Álvaro Costa, coach de CalisteniaX, haciendo fondos en las paralelas de una plaza" width="1000" height="1250" fetchpriority="high">
+      <div class="glass"><b>+60</b>personas ya empezaron conmigo</div>
       <figcaption><span><b>Álvaro Costa</b>Coach de calistenia · CalisteniaX</span><span>@alvarocosta.fit</span></figcaption>
     </figure>
   </div>
@@ -548,7 +549,8 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:60;opa
 <div class="strip">
   <div class="wrap">
     <ul>
-      <li><b class="count">+97.000</b>Personas me siguen en Instagram</li>
+      <li><b class="count">+60</b>Personas ya empezaron conmigo</li>
+      <li><b class="count">+150.000</b>Personas me siguen en redes</li>
       <li><b>90 días</b>Plan y seguimiento 1 a 1</li>
       <li><b>Sin gimnasio</b>Una barra, una plaza o tu casa</li>
     </ul>
@@ -723,7 +725,7 @@ body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:60;opa
         <li><span class="w">El error</span><b>Me lesioné por ego</b><p>Quise ir más rápido de lo que mi cuerpo podía. Primero el pie, después la mano.</p></li>
         <li><span class="w">Un año parado</span><b>Mi peor momento físico</b><p>Casi 7 kilos de más, y me costaban hasta las versiones más fáciles de los ejercicios.</p></li>
         <li><span class="w">La vuelta</span><b>Instructorado y método propio</b><p>Entendí qué me había fallado y armé un método paso a paso: técnica antes que acrobacia, progresión antes que ego.</p></li>
-        <li class="hit"><span class="w">Hoy</span><b>Entreno gente online y en el parque</b><p>Y más de 97.000 personas me siguen en Instagram.</p></li>
+        <li class="hit"><span class="w">Hoy</span><b>+60 personas ya empezaron conmigo</b><p>Y más de 150.000 personas me siguen en redes.</p></li>
       </ol>
       <p class="quote">No aparento perfección: muestro evolución. Armé CalisteniaX para que no pierdas el tiempo que perdí yo.</p>
       <p class="sign">Álvaro Costa · Fundador de CalisteniaX</p>
