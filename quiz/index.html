@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Qué te está frenando · CalisteniaX</title>
+<meta name="description" content="2 minutos. Descubrí qué es lo que realmente te está frenando y llevate la hoja de ruta para arreglarlo.">
+<link rel="icon" href="favicon.ico" sizes="any"><link rel="icon" type="image/svg+xml" href="img/favicon.svg"><link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<meta name="theme-color" content="#06070b">
+<link rel="canonical" href="https://alvarocx.online/quiz/">
+<meta property="og:title" content="Qué te está frenando · CalisteniaX">
+<meta property="og:description" content="2 minutos y una hoja de ruta hecha con tus respuestas.">
+<meta property="og:image" content="https://alvarocx.online/img/alvaro.jpg">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<div id="barra" role="progressbar" aria-label="Avance" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><i></i></div>
+<header><a href="https://alvarocx.online/" aria-label="CalisteniaX, ir a la página"><img src="img/logo-blanco.png" alt="" width="28" height="22">CalisteniaX</a></header>
+
+<main>
+<section class="p on" id="inicio">
+  <p class="eye">No podés solucionar el problema equivocado</p>
+  <h1><em>2 minutos.</em> Descubrí qué te está frenando de verdad.</h1>
+  <p class="sub">12 preguntas simples. Al final recibís una lectura honesta de lo que te frena y una hoja de ruta con tu entrenamiento, tu comida, tu descanso y tus pasos.</p>
+  <button class="btn" data-ir="antes">Empezar</button>
+  <p class="mini">Gratis. Sin vueltas.</p>
+</section>
+
+<section class="p" id="antes">
+  <p class="eye">Antes de empezar</p>
+  <blockquote>Contestá pensando en tu semana normal. No en la mejor, ni en la que pensás arrancar el lunes. El reporte es tan bueno como lo sincero que seas. Nadie te va a juzgar.</blockquote>
+  <button class="btn" id="arrancar">Listo, vamos</button>
+</section>
+
+<section class="p" id="quiz">
+  <p class="cuenta" id="cuenta"></p>
+  <h2 id="preg" tabindex="-1"></h2>
+  <p class="ayuda" id="ayuda"></p>
+  <div id="ops"></div>
+  <div class="nav"><button class="volver" id="volver">← Volver</button><button class="btn" id="seguir">Seguir</button></div>
+</section>
+
+<section class="p" id="datos">
+  <p class="eye">Último paso</p>
+  <h2>Tu hoja de ruta está lista.</h2>
+  <p class="sub" id="datosSub"></p>
+  <form id="form" novalidate>
+    <label>Nombre<input id="nombre" autocomplete="given-name" maxlength="60" required></label>
+    <label>Email<input id="email" type="email" autocomplete="email" maxlength="120" required></label>
+    <label>WhatsApp <span>(opcional)</span><input id="wa" type="tel" autocomplete="tel" maxlength="30" placeholder="+54 9 ..."></label>
+    <label class="trampa" aria-hidden="true">Web<input id="web" tabindex="-1" autocomplete="off"></label>
+    <label class="tilde"><input type="checkbox" id="mayor" required><span>Tengo 18 años o más y acepto que Álvaro use mis respuestas para armar mi reporte y contactarme. <a href="privacidad.html" target="_blank" rel="noopener">Privacidad</a></span></label>
+    <label class="tilde"><input type="checkbox" id="news"><span>Quiero recibir también el mail semanal con ideas para entrenar. Me puedo dar de baja cuando quiera.</span></label>
+    <p class="error" id="error" role="alert"></p>
+    <button class="btn ancho" type="submit" id="enviar">Quiero mi hoja de ruta</button>
+  </form>
+</section>
+
+<section class="p centro" id="carga"><div class="giro" aria-hidden="true"></div><p id="linea" role="status">Leyendo tus respuestas...</p></section>
+
+<section class="p ancha" id="final">
+  <p class="enviado" id="enviado"><b aria-hidden="true">✓</b><span></span></p>
+  <h1 class="chico" id="finTitulo" tabindex="-1"></h1>
+  <p class="sub" id="finSub"></p>
+  <div id="video"></div>
+  <div class="accion"><p id="accionTxt"></p><a class="btn" id="accionBtn" target="_blank" rel="noopener"></a></div>
+  <iframe id="agenda" title="Elegir un horario con Álvaro" hidden></iframe>
+  <details id="reporteCaja"><summary>Leer mi reporte acá</summary><article id="reporte"></article></details>
+  <p class="mini" id="spam"></p>
+</section>
+</main>
+
+<footer>
+  <details><summary>Avisos</summary>
+    <h3>Resultados</h3><p>Los resultados varían. Dependen de tu constancia, tu esfuerzo, tu punto de partida y tu situación personal. No se garantiza un resultado.</p>
+    <h3>Salud</h3><p>CalisteniaX ofrece coaching de entrenamiento y hábitos con fines educativos. No da consejo médico, diagnósticos ni tratamientos, y no reemplaza a un médico ni a un licenciado en nutrición. Consultá con tu médico antes de empezar un programa de ejercicio o cambiar tu alimentación, sobre todo si tenés una condición previa.</p>
+    <h3>Plataformas</h3><p>Este sitio no está afiliado ni respaldado por LinkedIn, YouTube, Google ni Meta (Facebook, Instagram y WhatsApp). Las marcas mencionadas son de sus dueños.</p>
+  </details>
+  <p>© 2027 CalisteniaX · <a href="privacidad.html">Privacidad</a></p>
+</footer>
+<script src="config.js"></script><script src="logica.js"></script><script src="app.js"></script>
+</body>
+</html>
